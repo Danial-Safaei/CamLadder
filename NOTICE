@@ -1,0 +1,13 @@
+CamLadder - notices
+
+1. ISU-Challenge starter kit (https://github.com/isu-challenge/Starterkit-ICSE-2027), MIT License,
+   Copyright (c) 2026 ISU-Challenge Organizers. CamLadder implements the translator interface of the starter kit,
+   and the experiment scripts call its loader and metric code. The starter kit is not included here.
+
+2. System under test: Qwen2.5-VL-3B-Instruct. Its weights are not included. The Dockerfile downloads them from
+   Hugging Face at a pinned revision. They are subject to the licence stated on the model card.
+
+3. The other models of the transfer study are likewise not included. Only their text answers are stored here.
+
+4. No challenge data, real photos or generated images are included. The public Track A data are available from
+   the organisers under the terms stated in the starter kit.

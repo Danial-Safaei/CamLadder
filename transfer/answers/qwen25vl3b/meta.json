@@ -1,0 +1,14 @@
+{
+ "slug": "qwen25vl3b",
+ "repo": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision_requested": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "sha": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "kind": "kitqwen",
+ "gpu": "NVIDIA L40",
+ "transformers": "4.57.6",
+ "torch": "2.6.0+cu124",
+ "load_seconds": 9.2,
+ "batch_size": 1,
+ "seconds": 1004.0,
+ "answered": 352
+}

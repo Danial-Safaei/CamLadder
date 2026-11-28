@@ -1,0 +1,14 @@
+{
+ "slug": "smolvlm2_2b",
+ "repo": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+ "revision_requested": null,
+ "sha": "be92141c8d0ceb98596a923c308ac2bbb4a7c466",
+ "kind": "generic",
+ "gpu": "NVIDIA L40",
+ "transformers": "4.57.6",
+ "torch": "2.6.0+cu124",
+ "load_seconds": 17.6,
+ "batch_size": 1,
+ "seconds": 987.5,
+ "answered": 352
+}

@@ -1,0 +1,654 @@
+{
+ "v4_div_b125": {
+  "complete": true,
+  "policy": {
+   "field": 1.0,
+   "hist": 1.0,
+   "rules": [
+    {
+     "when": {
+      "driver_tshirt_color": "WHITE"
+     },
+     "do": [
+      {
+       "op": "shirt"
+      }
+     ]
+    },
+    {
+     "when": {
+      "driver_safety_belt": "NO"
+     },
+     "do": [
+      {
+       "op": "shade",
+       "on": "driver",
+       "ev": -1.6
+      }
+     ]
+    },
+    {
+     "when": {},
+     "do": [
+      {
+       "op": "shade",
+       "on": "babyseat",
+       "ev": -1.6
+      }
+     ]
+    }
+   ],
+   "search": {
+    "enabled": true,
+    "threshold": 0.85,
+    "token_budget": 560,
+    "max_scene_s": 60.0,
+    "target_s": 24.0,
+    "slow_budget": 350,
+    "ladder": [
+     [
+      "base",
+      []
+     ],
+     [
+      "shirt",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       }
+      ]
+     ],
+     [
+      "blur2.5",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "finish",
+        "blur": 2.5
+       }
+      ]
+     ],
+     [
+      "haze",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "haze",
+        "on": "driver",
+        "amount": 0.5
+       }
+      ]
+     ],
+     [
+      "shade1.0",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "shade",
+        "on": "driver",
+        "ev": -1.0
+       }
+      ]
+     ],
+     [
+      "hazeblur",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "haze",
+        "on": "driver",
+        "amount": 0.6
+       },
+       {
+        "op": "finish",
+        "blur": 2.0
+       }
+      ]
+     ],
+     [
+      "shade1.6",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "shade",
+        "on": "driver",
+        "ev": -1.6
+       }
+      ]
+     ]
+    ],
+    "seat_steps": [
+     [
+      "seatcolour",
+      [
+       {
+        "op": "recolor",
+        "on": "babyseat_shell",
+        "target": "seat"
+       }
+      ]
+     ],
+     [
+      "seatcolour+seatshade1.6",
+      [
+       {
+        "op": "recolor",
+        "on": "babyseat_shell",
+        "target": "seat"
+       },
+       {
+        "op": "shade",
+        "on": "babyseat",
+        "ev": -1.6
+       }
+      ]
+     ]
+    ]
+   },
+   "finish": {
+    "blur": 1.25
+   },
+   "diversity": {
+    "enabled": true,
+    "theta": 1.0,
+    "warm": 4
+   }
+  },
+  "total_seconds": 314.46656669999356,
+  "load_seconds": 12.71613129999605,
+  "scenes": 30,
+  "seconds_per_scene_official_way": 10.482218889999785,
+  "per_scene": {
+   "sample_00000": 15.324908900001901,
+   "sample_00001": 13.097204799996689,
+   "sample_00002": 11.931180600004154,
+   "sample_00003": 12.86292620000313,
+   "sample_00004": 11.685018400006811,
+   "sample_00005": 38.084855099994456,
+   "sample_00006": 0.6017289999872446,
+   "sample_00007": 0.7715457000012975,
+   "sample_00008": 0.6771871999953873,
+   "sample_00009": 0.675158800004283,
+   "sample_00010": 0.7698872000037227,
+   "sample_00011": 27.413956399992458,
+   "sample_00012": 0.6627420000004349,
+   "sample_00013": 0.5098741999972844,
+   "sample_00014": 0.5761079000076279,
+   "sample_00015": 0.5937861999991583,
+   "sample_00016": 0.630079399998067,
+   "sample_00017": 0.5286309000075562,
+   "sample_00018": 35.33738799999992,
+   "sample_00019": 0.5814774999889778,
+   "sample_00020": 0.6656607000040822,
+   "sample_00021": 16.436530899998615,
+   "sample_00022": 0.5843981999933021,
+   "sample_00023": 13.258162099999026,
+   "sample_00024": 11.80014019999362,
+   "sample_00025": 13.604560599997058,
+   "sample_00026": 9.94426730000123,
+   "sample_00027": 10.882512500000303,
+   "sample_00028": 32.19028549999348,
+   "sample_00029": 15.288652999995975
+  },
+  "search": true,
+  "deterministic": {
+   "sample_00000": true,
+   "sample_00001": true,
+   "sample_00002": true
+  },
+  "oracle_calls": 75,
+  "oracle_generated_tokens": 3927,
+  "oracle_seconds": 308.07331410000916,
+  "oracle_model_load_seconds": 7.677780099998927,
+  "oracle_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "oracle_error": null
+ },
+ "v4_div": {
+  "complete": true,
+  "policy": {
+   "field": 1.0,
+   "hist": 1.0,
+   "rules": [
+    {
+     "when": {
+      "driver_tshirt_color": "WHITE"
+     },
+     "do": [
+      {
+       "op": "shirt"
+      }
+     ]
+    },
+    {
+     "when": {
+      "driver_safety_belt": "NO"
+     },
+     "do": [
+      {
+       "op": "shade",
+       "on": "driver",
+       "ev": -1.6
+      }
+     ]
+    },
+    {
+     "when": {},
+     "do": [
+      {
+       "op": "shade",
+       "on": "babyseat",
+       "ev": -1.6
+      }
+     ]
+    }
+   ],
+   "search": {
+    "enabled": true,
+    "threshold": 0.85,
+    "token_budget": 560,
+    "max_scene_s": 60.0,
+    "target_s": 24.0,
+    "slow_budget": 350,
+    "ladder": [
+     [
+      "base",
+      []
+     ],
+     [
+      "shirt",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       }
+      ]
+     ],
+     [
+      "blur2.5",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "finish",
+        "blur": 2.5
+       }
+      ]
+     ],
+     [
+      "haze",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "haze",
+        "on": "driver",
+        "amount": 0.5
+       }
+      ]
+     ],
+     [
+      "shade1.0",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "shade",
+        "on": "driver",
+        "ev": -1.0
+       }
+      ]
+     ],
+     [
+      "hazeblur",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "haze",
+        "on": "driver",
+        "amount": 0.6
+       },
+       {
+        "op": "finish",
+        "blur": 2.0
+       }
+      ]
+     ],
+     [
+      "shade1.6",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "shade",
+        "on": "driver",
+        "ev": -1.6
+       }
+      ]
+     ]
+    ],
+    "seat_steps": [
+     [
+      "seatcolour",
+      [
+       {
+        "op": "recolor",
+        "on": "babyseat_shell",
+        "target": "seat"
+       }
+      ]
+     ],
+     [
+      "seatcolour+seatshade1.6",
+      [
+       {
+        "op": "recolor",
+        "on": "babyseat_shell",
+        "target": "seat"
+       },
+       {
+        "op": "shade",
+        "on": "babyseat",
+        "ev": -1.6
+       }
+      ]
+     ]
+    ]
+   },
+   "diversity": {
+    "enabled": true,
+    "theta": 1.0,
+    "warm": 4
+   }
+  },
+  "total_seconds": 299.3940459000005,
+  "load_seconds": 7.5343671000009635,
+  "scenes": 30,
+  "seconds_per_scene_official_way": 9.979801530000016,
+  "per_scene": {
+   "sample_00000": 15.447131599998102,
+   "sample_00001": 11.640442899995833,
+   "sample_00002": 9.428100899996934,
+   "sample_00003": 24.78418220000458,
+   "sample_00004": 12.65420279999671,
+   "sample_00005": 37.04406340001151,
+   "sample_00006": 0.5926335999974981,
+   "sample_00007": 0.7272299000032945,
+   "sample_00008": 0.9317137000034563,
+   "sample_00009": 0.6418526000052225,
+   "sample_00010": 0.6854339999990771,
+   "sample_00011": 27.401972100007697,
+   "sample_00012": 0.5526786999980686,
+   "sample_00013": 0.552886600009515,
+   "sample_00014": 0.6939761999965413,
+   "sample_00015": 0.6429553999914788,
+   "sample_00016": 0.6872229000000516,
+   "sample_00017": 0.7940401999949245,
+   "sample_00018": 20.610075799995684,
+   "sample_00019": 0.39750989999447484,
+   "sample_00020": 0.38418819999787956,
+   "sample_00021": 11.444203799997922,
+   "sample_00022": 0.6296430999937002,
+   "sample_00023": 11.705287299992051,
+   "sample_00024": 12.767181899995194,
+   "sample_00025": 12.996609299996635,
+   "sample_00026": 12.412921499999356,
+   "sample_00027": 16.261927999992622,
+   "sample_00028": 26.512968799986993,
+   "sample_00029": 15.783043100003852
+  },
+  "search": true,
+  "deterministic": {
+   "sample_00000": true,
+   "sample_00001": true,
+   "sample_00002": true
+  },
+  "oracle_calls": 71,
+  "oracle_generated_tokens": 3872,
+  "oracle_seconds": 297.9655210000492,
+  "oracle_model_load_seconds": 7.530159999994794,
+  "oracle_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "oracle_error": null
+ },
+ "v4_b125": {
+  "complete": true,
+  "policy": {
+   "field": 1.0,
+   "hist": 1.0,
+   "rules": [
+    {
+     "when": {
+      "driver_tshirt_color": "WHITE"
+     },
+     "do": [
+      {
+       "op": "shirt"
+      }
+     ]
+    },
+    {
+     "when": {
+      "driver_safety_belt": "NO"
+     },
+     "do": [
+      {
+       "op": "shade",
+       "on": "driver",
+       "ev": -1.6
+      }
+     ]
+    },
+    {
+     "when": {},
+     "do": [
+      {
+       "op": "shade",
+       "on": "babyseat",
+       "ev": -1.6
+      }
+     ]
+    }
+   ],
+   "search": {
+    "enabled": true,
+    "threshold": 0.85,
+    "token_budget": 560,
+    "max_scene_s": 60.0,
+    "target_s": 24.0,
+    "slow_budget": 350,
+    "ladder": [
+     [
+      "base",
+      []
+     ],
+     [
+      "shirt",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       }
+      ]
+     ],
+     [
+      "blur2.5",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "finish",
+        "blur": 2.5
+       }
+      ]
+     ],
+     [
+      "haze",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "haze",
+        "on": "driver",
+        "amount": 0.5
+       }
+      ]
+     ],
+     [
+      "shade1.0",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "shade",
+        "on": "driver",
+        "ev": -1.0
+       }
+      ]
+     ],
+     [
+      "hazeblur",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "haze",
+        "on": "driver",
+        "amount": 0.6
+       },
+       {
+        "op": "finish",
+        "blur": 2.0
+       }
+      ]
+     ],
+     [
+      "shade1.6",
+      [
+       {
+        "op": "shirt",
+        "only": "WHITE"
+       },
+       {
+        "op": "shade",
+        "on": "driver",
+        "ev": -1.6
+       }
+      ]
+     ]
+    ],
+    "seat_steps": [
+     [
+      "seatcolour",
+      [
+       {
+        "op": "recolor",
+        "on": "babyseat_shell",
+        "target": "seat"
+       }
+      ]
+     ],
+     [
+      "seatcolour+seatshade1.6",
+      [
+       {
+        "op": "recolor",
+        "on": "babyseat_shell",
+        "target": "seat"
+       },
+       {
+        "op": "shade",
+        "on": "babyseat",
+        "ev": -1.6
+       }
+      ]
+     ]
+    ]
+   },
+   "finish": {
+    "blur": 1.25
+   }
+  },
+  "total_seconds": 662.8182035000063,
+  "load_seconds": 7.3988204000052065,
+  "scenes": 30,
+  "seconds_per_scene_official_way": 22.09394011666688,
+  "per_scene": {
+   "sample_00000": 16.77735920000123,
+   "sample_00001": 13.058445100003155,
+   "sample_00002": 12.632447700001649,
+   "sample_00003": 12.185420399997383,
+   "sample_00004": 12.896383200000855,
+   "sample_00005": 36.63055300000997,
+   "sample_00006": 12.100375399997574,
+   "sample_00007": 36.110977200005436,
+   "sample_00008": 35.63632829999551,
+   "sample_00009": 16.20710610000242,
+   "sample_00010": 14.06323230000271,
+   "sample_00011": 27.87581599999976,
+   "sample_00012": 27.282395499991253,
+   "sample_00013": 27.33670169999823,
+   "sample_00014": 15.400745300008566,
+   "sample_00015": 38.11463700000604,
+   "sample_00016": 36.251667400007136,
+   "sample_00017": 12.65630709999823,
+   "sample_00018": 36.024571200003265,
+   "sample_00019": 19.183945400000084,
+   "sample_00020": 37.52031690000149,
+   "sample_00021": 15.874090899989824,
+   "sample_00022": 38.76592320000054,
+   "sample_00023": 13.819809699998586,
+   "sample_00024": 13.015395599999465,
+   "sample_00025": 10.192760899997666,
+   "sample_00026": 9.339475500004482,
+   "sample_00027": 9.94758350000484,
+   "sample_00028": 28.614564400006202,
+   "sample_00029": 12.067619800000102
+  },
+  "search": true,
+  "deterministic": {
+   "sample_00000": true,
+   "sample_00001": true,
+   "sample_00002": true
+  },
+  "oracle_calls": 150,
+  "oracle_generated_tokens": 8155,
+  "oracle_seconds": 626.7401863998966,
+  "oracle_model_load_seconds": 7.3886985999997705,
+  "oracle_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "oracle_error": null
+ }
+}

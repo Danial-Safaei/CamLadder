@@ -1,0 +1,20 @@
+{
+ "slug": "qwen3vl8b",
+ "repo": "Qwen/Qwen3-VL-8B-Instruct",
+ "revision_requested": null,
+ "sha": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+ "kind": "generic",
+ "gpu": "NVIDIA L40",
+ "transformers": "4.57.6",
+ "torch": "2.6.0+cu124",
+ "load_seconds": 24.3,
+ "batch_test": {
+  "identical": 8,
+  "of": 8,
+  "single_s": 46.7,
+  "batch_s": 13.5
+ },
+ "batch_size": 8,
+ "seconds": 443.5,
+ "answered": 352
+}

@@ -1,0 +1,315 @@
+Output of hpc_transfer\transfer_tests.py and analyse_transfer.py on the L40 transfer results (results_20261128_085609).
+Run by Claude on Sat 28 Nov 2026 in its sandbox. Python 3, SciPy. Second version (about 10:00 UK): per-step tests added.
+
+=== transfer_tests.py, starter-kit rule (a missing answer counts as wrong) ===
+rule: starter kit (missing = wrong)
+model          real plain  D  B  C random | matched D (P) | matched B (P) | McNemar B/plain
+qwen25vl3b      261     8 17 21 14   13.7 |  13.6 (0.0290) |  13.8 (0.00015) | 13/0 p=0.0002
+qwen25vl7b      280     8 12 13 12   11.2 |  10.6 (0.2825) |  10.9 (0.18021) | 5/0 p=0.0625
+qwen3vl4b       232     7  5  6  5    9.4 |   7.8 (0.9945) |   8.7 (0.98328) | 1/2 p=1.0000
+qwen3vl8b       292     3  4  4  4    5.0 |   4.5 (0.7855) |   4.9 (0.84775) | 1/0 p=1.0000
+internvl3_2b    279    11 12 13 11   14.0 |  13.3 (0.9588) |  14.7 (0.96496) | 2/0 p=0.5000
+internvl3_8b    261    17 18 17 19   16.9 |  17.0 (0.3567) |  16.3 (0.44849) | 2/2 p=1.0000
+internvl3_14b   258    13 15 15 15   16.4 |  14.6 (0.5312) |  16.4 (0.89549) | 3/1 p=0.6250
+llava_ov_7b     286     9 12 15 10   13.2 |  11.7 (0.5542) |  12.6 (0.10452) | 8/2 p=0.1094
+pixtral12b      242     9 11 14 11   14.9 |  10.6 (0.5143) |  13.5 (0.50481) | 6/1 p=0.1250
+moondream2      129     6  7  7  7    6.5 |   5.7 (0.2425) |   5.5 (0.21876) | 2/1 p=1.0000
+idefics3_8b     217    19 20 19 20   18.8 |  19.4 (0.4800) |  18.9 (0.60819) | 3/3 p=1.0000
+smolvlm2_2b     134     7  9  8  8   10.2 |   9.4 (0.8622) |  10.2 (0.98910) | 2/1 p=1.0000
+
+pooled over 9 readable models
+  D: 20 new failures, 7 repairs, +0.43 failing models per scene, Wilcoxon vs plain p=0.0586; vs matched random +0.2 model-scene failures, Wilcoxon p=1.000
+  B: 30 new failures, 9 repairs, +0.70 failing models per scene, Wilcoxon vs plain p=0.0073; vs matched random +0.4 model-scene failures, Wilcoxon p=0.931
+  conditional B: on edited scenes, other models newly fail 18/80 = 0.225 where the SUT newly fails vs 12/64 = 0.188 where it does not; stratified permutation p=0.3947
+  conditional D: on edited scenes, other models newly fail 10/58 = 0.172 where the SUT newly fails vs 10/42 = 0.238 where it does not; stratified permutation p=0.8339
+
+pooled over all 11 non-SUT models
+  D: 24 new failures, 8 repairs, +0.53 failing models per scene, Wilcoxon vs plain p=0.0278; vs matched random +0.4 model-scene failures, Wilcoxon p=0.978
+  B: 35 new failures, 13 repairs, +0.73 failing models per scene, Wilcoxon vs plain p=0.0057; vs matched random -1.8 model-scene failures, Wilcoxon p=0.741
+  conditional B: on edited scenes, other models newly fail 22/96 = 0.229 where the SUT newly fails vs 13/75 = 0.173 where it does not; stratified permutation p=0.2564
+  conditional D: on edited scenes, other models newly fail 14/70 = 0.200 where the SUT newly fails vs 10/50 = 0.200 where it does not; stratified permutation p=0.5982
+
+per single step, 9 readable models: failing scenes with the step vs the plain image on the same scenes
+  shirt                        scenes 13: other models  3.78 vs  3.56 plain; SUT  4 vs  4; Wilcoxon p=0.78125, Holm p=0.7812
+  blur2.5                      scenes 30: other models 13.11 vs  9.22 plain; SUT 14 vs  8; Wilcoxon p=0.00020, Holm p=0.0016
+  haze                         scenes 30: other models 10.33 vs  9.22 plain; SUT  7 vs  8; Wilcoxon p=0.09446, Holm p=0.2834
+  shade1.0                     scenes 30: other models 10.33 vs  9.22 plain; SUT 14 vs  8; Wilcoxon p=0.11381, Holm p=0.2834
+  hazeblur                     scenes 30: other models 13.67 vs  9.22 plain; SUT 13 vs  8; Wilcoxon p=0.00024, Holm p=0.0017
+  shade1.6                     scenes 30: other models 10.89 vs  9.22 plain; SUT 18 vs  8; Wilcoxon p=0.03109, Holm p=0.1244
+  seat:seatcolour              scenes 19: other models  9.44 vs  6.44 plain; SUT 13 vs  7; Wilcoxon p=0.00034, Holm p=0.0020
+  seat:seatcolour+seatshade1.6 scenes 19: other models 10.89 vs  6.44 plain; SUT 13 vs  7; Wilcoxon p=0.00101, Holm p=0.0051
+  fixed policy without any SUT (seat step with shade where a baby seat exists, else blur 2.5 px): other models 14.56 (plain 9.22, search theta 0 11.56, theta 0.8 10.67); SUT 16 (search theta 0 21, theta 0.8 17)
+
+per single step, all 11 non-SUT models: failing scenes with the step vs the plain image on the same scenes
+  shirt                        scenes 13: other models  4.09 vs  4.00 plain; SUT  4 vs  4; Wilcoxon p=1.00000, Holm p=1.0000
+  blur2.5                      scenes 30: other models 13.27 vs  9.91 plain; SUT 14 vs  8; Wilcoxon p=0.00016, Holm p=0.0011
+  haze                         scenes 30: other models 11.27 vs  9.91 plain; SUT  7 vs  8; Wilcoxon p=0.02887, Holm p=0.0866
+  shade1.0                     scenes 30: other models 11.18 vs  9.91 plain; SUT 14 vs  8; Wilcoxon p=0.02955, Holm p=0.0866
+  hazeblur                     scenes 30: other models 14.45 vs  9.91 plain; SUT 13 vs  8; Wilcoxon p=0.00004, Holm p=0.0003
+  shade1.6                     scenes 30: other models 11.82 vs  9.91 plain; SUT 18 vs  8; Wilcoxon p=0.00464, Holm p=0.0232
+  seat:seatcolour              scenes 19: other models  9.09 vs  7.00 plain; SUT 13 vs  7; Wilcoxon p=0.00075, Holm p=0.0045
+  seat:seatcolour+seatshade1.6 scenes 19: other models 10.18 vs  7.00 plain; SUT 13 vs  7; Wilcoxon p=0.00934, Holm p=0.0374
+  fixed policy without any SUT (seat step with shade where a baby seat exists, else blur 2.5 px): other models 13.91 (plain 9.91, search theta 0 11.91, theta 0.8 11.36); SUT 16 (search theta 0 21, theta 0.8 17)
+
+=== transfer_tests.py --robust (a missing or unreadable answer is not counted) ===
+rule: robust (missing = not counted)
+model          real plain  D  B  C random | matched D (P) | matched B (P) | McNemar B/plain
+qwen25vl3b      261     7 15 19 12   13.2 |  12.1 (0.0654) |  12.3 (0.00059) | 12/0 p=0.0005
+qwen25vl7b      280     8 12 13 12   11.2 |  10.6 (0.2825) |  10.9 (0.18021) | 5/0 p=0.0625
+qwen3vl4b       232     7  5  6  5    9.4 |   7.8 (0.9945) |   8.7 (0.98328) | 1/2 p=1.0000
+qwen3vl8b       292     3  4  4  4    5.0 |   4.5 (0.7855) |   4.9 (0.84775) | 1/0 p=1.0000
+internvl3_2b    279    11 12 13 11   14.0 |  13.3 (0.9588) |  14.7 (0.96496) | 2/0 p=0.5000
+internvl3_8b    261    17 18 17 19   16.9 |  17.0 (0.3567) |  16.3 (0.44849) | 2/2 p=1.0000
+internvl3_14b   258    13 15 15 15   16.4 |  14.6 (0.5312) |  16.4 (0.89549) | 3/1 p=0.6250
+llava_ov_7b     286     8 11 15  9   13.2 |  10.7 (0.5542) |  12.6 (0.10452) | 9/2 p=0.0654
+pixtral12b      242     9 11 14 11   14.9 |  10.6 (0.5143) |  13.5 (0.50481) | 6/1 p=0.1250
+moondream2      129     6  7  7  7    6.5 |   5.7 (0.2425) |   5.5 (0.21876) | 2/1 p=1.0000
+idefics3_8b     217    12 12 13 13   10.8 |  10.8 (0.3113) |  11.6 (0.31764) | 5/4 p=1.0000
+smolvlm2_2b     134     7  9  8  8   10.1 |   9.4 (0.8622) |  10.1 (0.98547) | 2/1 p=1.0000
+
+pooled over 9 readable models
+  D: 20 new failures, 7 repairs, +0.43 failing models per scene, Wilcoxon vs plain p=0.0586; vs matched random +0.2 model-scene failures, Wilcoxon p=1.000
+  B: 31 new failures, 9 repairs, +0.73 failing models per scene, Wilcoxon vs plain p=0.0063; vs matched random +0.4 model-scene failures, Wilcoxon p=0.931
+  conditional B: on edited scenes, other models newly fail 18/72 = 0.250 where the SUT newly fails vs 13/73 = 0.178 where it does not; stratified permutation p=0.2130
+  conditional D: on edited scenes, other models newly fail 9/49 = 0.184 where the SUT newly fails vs 11/51 = 0.216 where it does not; stratified permutation p=0.6881
+
+pooled over all 11 non-SUT models
+  D: 24 new failures, 9 repairs, +0.50 failing models per scene, Wilcoxon vs plain p=0.0391; vs matched random +1.0 model-scene failures, Wilcoxon p=0.925
+  B: 38 new failures, 14 repairs, +0.80 failing models per scene, Wilcoxon vs plain p=0.0046; vs matched random -0.3 model-scene failures, Wilcoxon p=0.768
+  conditional B: on edited scenes, other models newly fail 22/89 = 0.247 where the SUT newly fails vs 16/89 = 0.180 where it does not; stratified permutation p=0.1837
+  conditional D: on edited scenes, other models newly fail 12/60 = 0.200 where the SUT newly fails vs 12/63 = 0.190 where it does not; stratified permutation p=0.4804
+
+per single step, 9 readable models: failing scenes with the step vs the plain image on the same scenes
+  shirt                        scenes 13: other models  3.78 vs  3.44 plain; SUT  3 vs  3; Wilcoxon p=0.59375, Holm p=0.5938
+  blur2.5                      scenes 30: other models 13.11 vs  9.11 plain; SUT 14 vs  7; Wilcoxon p=0.00018, Holm p=0.0014
+  haze                         scenes 30: other models 10.33 vs  9.11 plain; SUT  7 vs  7; Wilcoxon p=0.07078, Holm p=0.2124
+  shade1.0                     scenes 30: other models 10.33 vs  9.11 plain; SUT 13 vs  7; Wilcoxon p=0.10565, Holm p=0.2124
+  hazeblur                     scenes 30: other models 13.67 vs  9.11 plain; SUT 13 vs  7; Wilcoxon p=0.00021, Holm p=0.0015
+  shade1.6                     scenes 30: other models 10.89 vs  9.11 plain; SUT 17 vs  7; Wilcoxon p=0.02270, Holm p=0.0908
+  seat:seatcolour              scenes 19: other models  9.44 vs  6.33 plain; SUT 13 vs  6; Wilcoxon p=0.00033, Holm p=0.0020
+  seat:seatcolour+seatshade1.6 scenes 19: other models 10.89 vs  6.33 plain; SUT 13 vs  6; Wilcoxon p=0.00095, Holm p=0.0047
+  fixed policy without any SUT (seat step with shade where a baby seat exists, else blur 2.5 px): other models 14.56 (plain 9.11, search theta 0 11.56, theta 0.8 10.56); SUT 16 (search theta 0 19, theta 0.8 15)
+
+per single step, all 11 non-SUT models: failing scenes with the step vs the plain image on the same scenes
+  shirt                        scenes 13: other models  3.73 vs  3.55 plain; SUT  3 vs  3; Wilcoxon p=0.82812, Holm p=0.8281
+  blur2.5                      scenes 30: other models 12.64 vs  9.18 plain; SUT 14 vs  7; Wilcoxon p=0.00031, Holm p=0.0022
+  haze                         scenes 30: other models 10.36 vs  9.18 plain; SUT  7 vs  7; Wilcoxon p=0.06835, Holm p=0.2050
+  shade1.0                     scenes 30: other models 10.45 vs  9.18 plain; SUT 13 vs  7; Wilcoxon p=0.07095, Holm p=0.2050
+  hazeblur                     scenes 30: other models 13.27 vs  9.18 plain; SUT 13 vs  7; Wilcoxon p=0.00017, Holm p=0.0014
+  shade1.6                     scenes 30: other models 11.18 vs  9.18 plain; SUT 17 vs  7; Wilcoxon p=0.00712, Holm p=0.0285
+  seat:seatcolour              scenes 19: other models  8.36 vs  6.27 plain; SUT 13 vs  6; Wilcoxon p=0.00077, Holm p=0.0046
+  seat:seatcolour+seatshade1.6 scenes 19: other models  9.91 vs  6.27 plain; SUT 13 vs  6; Wilcoxon p=0.00358, Holm p=0.0179
+  fixed policy without any SUT (seat step with shade where a baby seat exists, else blur 2.5 px): other models 13.64 (plain 9.18, search theta 0 11.36, theta 0.8 10.55); SUT 16 (search theta 0 19, theta 0.8 15)
+
+=== analyse_transfer.py --reading lenient (per-set intervals and diversity; SmolVLM2 here is before re-parsing) ===
+reading: lenient; D(all) = 0.3004; models: ['idefics3_8b', 'internvl3_14b', 'internvl3_2b', 'internvl3_8b', 'llava_ov_7b', 'moondream2', 'pixtral12b', 'qwen25vl3b', 'qwen25vl7b', 'qwen3vl4b', 'qwen3vl8b', 'smolvlm2_2b']
+
+=== idefics3_8b  (HuggingFaceM4/Idefics3-8B-Llama3 @ fddb4ff791)
+  correct on the real photos: 217/379 features (unreadable real answers: 0/30)
+  sim    13/30 scenes [0.25, 0.63]   54 features  D(F)-D(all) -0.0900
+  v1cam  16/30 scenes [0.34, 0.72]   70 features  D(F)-D(all) -0.0477
+  v1bl   19/30 scenes [0.44, 0.80]   96 features  D(F)-D(all) -0.0387
+  base   19/30 scenes [0.44, 0.80]   89 features  D(F)-D(all) -0.0624
+  D      20/30 scenes [0.47, 0.83]  104 features  D(F)-D(all) -0.0459
+  B      19/30 scenes [0.44, 0.80]   97 features  D(F)-D(all) -0.0375
+  C      20/30 scenes [0.47, 0.83]   91 features  D(F)-D(all) -0.0499
+  random 18.8/30 scenes (expected)  93.0 features
+  ceiling (any ladder candidate fails): 26/30
+  McNemar B_vs_base: 3 vs 3 discordant, p = 1.0000
+  McNemar D_vs_base: 2 vs 1 discordant, p = 1.0000
+  McNemar B_vs_D: 1 vs 2 discordant, p = 1.0000
+  McNemar B_vs_sim: 8 vs 2 discordant, p = 0.1094
+  McNemar D_vs_sim: 8 vs 1 discordant, p = 0.0391
+
+=== internvl3_14b  (OpenGVLab/InternVL3-14B-hf @ e22931943e)
+  correct on the real photos: 258/379 features (unreadable real answers: 0/30)
+  sim    10/30 scenes [0.17, 0.53]   11 features  D(F)-D(all) +0.0091
+  v1cam  15/30 scenes [0.31, 0.69]   21 features  D(F)-D(all) +0.0391
+  v1bl   15/30 scenes [0.31, 0.69]   20 features  D(F)-D(all) +0.0225
+  base   13/30 scenes [0.25, 0.63]   14 features  D(F)-D(all) +0.0266
+  D      15/30 scenes [0.31, 0.69]   17 features  D(F)-D(all) +0.0239
+  B      15/30 scenes [0.31, 0.69]   18 features  D(F)-D(all) +0.0239
+  C      15/30 scenes [0.31, 0.69]   16 features  D(F)-D(all) +0.0239
+  random 16.4/30 scenes (expected)  20.8 features
+  ceiling (any ladder candidate fails): 24/30
+  McNemar B_vs_base: 3 vs 1 discordant, p = 0.6250
+  McNemar D_vs_base: 2 vs 0 discordant, p = 0.5000
+  McNemar B_vs_D: 1 vs 1 discordant, p = 1.0000
+  McNemar B_vs_sim: 7 vs 2 discordant, p = 0.1797
+  McNemar D_vs_sim: 6 vs 1 discordant, p = 0.1250
+
+=== internvl3_2b  (OpenGVLab/InternVL3-2B-hf @ cb57a075cb)
+  correct on the real photos: 279/379 features (unreadable real answers: 0/30)
+  sim     7/30 scenes [0.10, 0.42]    8 features  D(F)-D(all) -0.0328
+  v1cam  10/30 scenes [0.17, 0.53]   15 features  D(F)-D(all) -0.0583
+  v1bl   10/30 scenes [0.17, 0.53]   15 features  D(F)-D(all) -0.0727
+  base   11/30 scenes [0.20, 0.56]   14 features  D(F)-D(all) -0.0718
+  D      12/30 scenes [0.23, 0.59]   16 features  D(F)-D(all) -0.0755
+  B      13/30 scenes [0.25, 0.63]   29 features  D(F)-D(all) -0.0839
+  C      11/30 scenes [0.20, 0.56]   14 features  D(F)-D(all) -0.0718
+  random 14.0/30 scenes (expected)  29.4 features
+  ceiling (any ladder candidate fails): 22/30
+  McNemar B_vs_base: 2 vs 0 discordant, p = 0.5000
+  McNemar D_vs_base: 1 vs 0 discordant, p = 1.0000
+  McNemar B_vs_D: 1 vs 0 discordant, p = 1.0000
+  McNemar B_vs_sim: 6 vs 0 discordant, p = 0.0312
+  McNemar D_vs_sim: 5 vs 0 discordant, p = 0.0625
+
+=== internvl3_8b  (OpenGVLab/InternVL3-8B-hf @ 259a3b64a1)
+  correct on the real photos: 261/379 features (unreadable real answers: 0/30)
+  sim    19/30 scenes [0.44, 0.80]   29 features  D(F)-D(all) +0.0376
+  v1cam  14/30 scenes [0.28, 0.66]   24 features  D(F)-D(all) +0.0089
+  v1bl   19/30 scenes [0.44, 0.80]   38 features  D(F)-D(all) +0.0027
+  base   17/30 scenes [0.37, 0.75]   32 features  D(F)-D(all) -0.0151
+  D      18/30 scenes [0.41, 0.77]   36 features  D(F)-D(all) -0.0120
+  B      17/30 scenes [0.37, 0.75]   34 features  D(F)-D(all) -0.0069
+  C      19/30 scenes [0.44, 0.80]   36 features  D(F)-D(all) -0.0192
+  random 16.9/30 scenes (expected)  34.7 features
+  ceiling (any ladder candidate fails): 25/30
+  McNemar B_vs_base: 2 vs 2 discordant, p = 1.0000
+  McNemar D_vs_base: 2 vs 1 discordant, p = 1.0000
+  McNemar B_vs_D: 0 vs 1 discordant, p = 1.0000
+  McNemar B_vs_sim: 4 vs 6 discordant, p = 0.7539
+  McNemar D_vs_sim: 4 vs 5 discordant, p = 1.0000
+
+=== llava_ov_7b  (llava-hf/llava-onevision-qwen2-7b-ov-hf @ 0d50680527)
+  correct on the real photos: 286/379 features (unreadable real answers: 0/30)
+  sim     6/30 scenes [0.08, 0.39]    8 features  D(F)-D(all) -0.0465
+  v1cam   8/30 scenes [0.12, 0.46]   10 features  D(F)-D(all) +0.0105
+  v1bl   12/30 scenes [0.23, 0.59]   16 features  D(F)-D(all) -0.0156
+  base    9/30 scenes [0.15, 0.49]   16 features  D(F)-D(all) +0.0113
+  D      12/30 scenes [0.23, 0.59]   22 features  D(F)-D(all) -0.0021
+  B      15/30 scenes [0.31, 0.69]   27 features  D(F)-D(all) -0.0420
+  C      10/30 scenes [0.17, 0.53]   18 features  D(F)-D(all) +0.0220
+  random 13.2/30 scenes (expected)  23.1 features
+  ceiling (any ladder candidate fails): 20/30
+  McNemar B_vs_base: 8 vs 2 discordant, p = 0.1094
+  McNemar D_vs_base: 5 vs 2 discordant, p = 0.4531
+  McNemar B_vs_D: 3 vs 0 discordant, p = 0.2500
+  McNemar B_vs_sim: 10 vs 1 discordant, p = 0.0117
+  McNemar D_vs_sim: 8 vs 2 discordant, p = 0.1094
+
+=== moondream2  (vikhyatk/moondream2 @ 9a7d402405)
+  correct on the real photos: 129/379 features (unreadable real answers: 0/30)
+  sim     2/30 scenes [0.01, 0.22]    2 features  D(F)-D(all) +0.0073
+  v1cam   3/30 scenes [0.02, 0.27]    3 features  D(F)-D(all) -0.0782
+  v1bl    6/30 scenes [0.08, 0.39]    6 features  D(F)-D(all) -0.1861
+  base    6/30 scenes [0.08, 0.39]    6 features  D(F)-D(all) -0.0983
+  D       7/30 scenes [0.10, 0.42]    7 features  D(F)-D(all) -0.1270
+  B       7/30 scenes [0.10, 0.42]    9 features  D(F)-D(all) -0.1270
+  C       7/30 scenes [0.10, 0.42]    7 features  D(F)-D(all) -0.0771
+  random 6.5/30 scenes (expected)  7.0 features
+  ceiling (any ladder candidate fails): 16/30
+  McNemar B_vs_base: 2 vs 1 discordant, p = 1.0000
+  McNemar D_vs_base: 2 vs 1 discordant, p = 1.0000
+  McNemar B_vs_D: 0 vs 0 discordant, p = 1.0000
+  McNemar B_vs_sim: 5 vs 0 discordant, p = 0.0625
+  McNemar D_vs_sim: 5 vs 0 discordant, p = 0.0625
+
+=== pixtral12b  (mistral-community/pixtral-12b @ c2756cbbb9)
+  correct on the real photos: 242/379 features (unreadable real answers: 0/30)
+  sim     7/30 scenes [0.10, 0.42]    9 features  D(F)-D(all) +0.0455
+  v1cam   8/30 scenes [0.12, 0.46]   10 features  D(F)-D(all) +0.0738
+  v1bl   10/30 scenes [0.17, 0.53]   16 features  D(F)-D(all) +0.0340
+  base    9/30 scenes [0.15, 0.49]   12 features  D(F)-D(all) +0.0391
+  D      11/30 scenes [0.20, 0.56]   16 features  D(F)-D(all) +0.0320
+  B      14/30 scenes [0.28, 0.66]   19 features  D(F)-D(all) -0.0075
+  C      11/30 scenes [0.20, 0.56]   16 features  D(F)-D(all) +0.0340
+  random 14.9/30 scenes (expected)  21.6 features
+  ceiling (any ladder candidate fails): 27/30
+  McNemar B_vs_base: 6 vs 1 discordant, p = 0.1250
+  McNemar D_vs_base: 3 vs 1 discordant, p = 0.6250
+  McNemar B_vs_D: 3 vs 0 discordant, p = 0.2500
+  McNemar B_vs_sim: 7 vs 0 discordant, p = 0.0156
+  McNemar D_vs_sim: 6 vs 2 discordant, p = 0.2891
+
+=== qwen25vl3b  (Qwen/Qwen2.5-VL-3B-Instruct @ 66285546d2)
+  correct on the real photos: 261/379 features (unreadable real answers: 0/30)
+  sim    11/30 scenes [0.20, 0.56]   14 features  D(F)-D(all) -0.0084
+  v1cam   8/30 scenes [0.12, 0.46]   13 features  D(F)-D(all) -0.0559
+  v1bl   17/30 scenes [0.37, 0.75]   27 features  D(F)-D(all) -0.0481
+  base    8/30 scenes [0.12, 0.46]   12 features  D(F)-D(all) -0.0689
+  D      17/30 scenes [0.37, 0.75]   25 features  D(F)-D(all) -0.0014
+  B      21/30 scenes [0.51, 0.85]   31 features  D(F)-D(all) -0.0310
+  C      14/30 scenes [0.28, 0.66]   19 features  D(F)-D(all) +0.0113
+  random 13.7/30 scenes (expected)  20.8 features
+  ceiling (any ladder candidate fails): 23/30
+  McNemar B_vs_base: 13 vs 0 discordant, p = 0.0002
+  McNemar D_vs_base: 9 vs 0 discordant, p = 0.0039
+  McNemar B_vs_D: 4 vs 0 discordant, p = 0.1250
+  McNemar B_vs_sim: 10 vs 0 discordant, p = 0.0020
+  McNemar D_vs_sim: 6 vs 0 discordant, p = 0.0312
+
+=== qwen25vl7b  (Qwen/Qwen2.5-VL-7B-Instruct @ cc59489813)
+  correct on the real photos: 280/379 features (unreadable real answers: 0/30)
+  sim     7/30 scenes [0.10, 0.42]    7 features  D(F)-D(all) -0.0014
+  v1cam   6/30 scenes [0.08, 0.39]    7 features  D(F)-D(all) +0.0627
+  v1bl   13/30 scenes [0.25, 0.63]   24 features  D(F)-D(all) +0.0292
+  base    8/30 scenes [0.12, 0.46]   12 features  D(F)-D(all) +0.0502
+  D      12/30 scenes [0.23, 0.59]   16 features  D(F)-D(all) +0.0417
+  B      13/30 scenes [0.25, 0.63]   18 features  D(F)-D(all) +0.0422
+  C      12/30 scenes [0.23, 0.59]   17 features  D(F)-D(all) +0.0417
+  random 11.2/30 scenes (expected)  18.0 features
+  ceiling (any ladder candidate fails): 23/30
+  McNemar B_vs_base: 5 vs 0 discordant, p = 0.0625
+  McNemar D_vs_base: 4 vs 0 discordant, p = 0.1250
+  McNemar B_vs_D: 1 vs 0 discordant, p = 1.0000
+  McNemar B_vs_sim: 7 vs 1 discordant, p = 0.0703
+  McNemar D_vs_sim: 6 vs 1 discordant, p = 0.1250
+
+=== qwen3vl4b  (Qwen/Qwen3-VL-4B-Instruct @ ebb281ec70)
+  correct on the real photos: 232/379 features (unreadable real answers: 0/30)
+  sim     5/30 scenes [0.06, 0.35]    9 features  D(F)-D(all) +0.0949
+  v1cam   5/30 scenes [0.06, 0.35]    8 features  D(F)-D(all) +0.1023
+  v1bl    6/30 scenes [0.08, 0.39]   11 features  D(F)-D(all) +0.0702
+  base    7/30 scenes [0.10, 0.42]   13 features  D(F)-D(all) +0.0528
+  D       5/30 scenes [0.06, 0.35]    9 features  D(F)-D(all) +0.0801
+  B       6/30 scenes [0.08, 0.39]   10 features  D(F)-D(all) +0.0532
+  C       5/30 scenes [0.06, 0.35]    9 features  D(F)-D(all) +0.0801
+  random 9.4/30 scenes (expected)  17.3 features
+  ceiling (any ladder candidate fails): 19/30
+  McNemar B_vs_base: 1 vs 2 discordant, p = 1.0000
+  McNemar D_vs_base: 0 vs 2 discordant, p = 0.5000
+  McNemar B_vs_D: 1 vs 0 discordant, p = 1.0000
+  McNemar B_vs_sim: 3 vs 2 discordant, p = 1.0000
+  McNemar D_vs_sim: 2 vs 2 discordant, p = 1.0000
+
+=== qwen3vl8b  (Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01e)
+  correct on the real photos: 292/379 features (unreadable real answers: 0/30)
+  sim     4/30 scenes [0.04, 0.31]    6 features  D(F)-D(all) +0.0978
+  v1cam   4/30 scenes [0.04, 0.31]    7 features  D(F)-D(all) -0.1457
+  v1bl    5/30 scenes [0.06, 0.35]    9 features  D(F)-D(all) +0.0280
+  base    3/30 scenes [0.02, 0.27]    6 features  D(F)-D(all) -0.1417
+  D       4/30 scenes [0.04, 0.31]    8 features  D(F)-D(all) -0.0941
+  B       4/30 scenes [0.04, 0.31]    8 features  D(F)-D(all) -0.0941
+  C       4/30 scenes [0.04, 0.31]    8 features  D(F)-D(all) -0.0941
+  random 5.0/30 scenes (expected)  8.9 features
+  ceiling (any ladder candidate fails): 14/30
+  McNemar B_vs_base: 1 vs 0 discordant, p = 1.0000
+  McNemar D_vs_base: 1 vs 0 discordant, p = 1.0000
+  McNemar B_vs_D: 0 vs 0 discordant, p = 1.0000
+  McNemar B_vs_sim: 2 vs 2 discordant, p = 1.0000
+  McNemar D_vs_sim: 2 vs 2 discordant, p = 1.0000
+
+=== smolvlm2_2b  (HuggingFaceTB/SmolVLM2-2.2B-Instruct @ be92141c8d)
+  correct on the real photos: 0/379 features (unreadable real answers: 30/30)
+  sim     0/30 scenes [0.00, 0.12]    0 features  D(F)-D(all) -0.3004
+  v1cam   0/30 scenes [0.00, 0.12]    0 features  D(F)-D(all) -0.3004
+  v1bl    0/30 scenes [0.00, 0.12]    0 features  D(F)-D(all) -0.3004
+  base    0/30 scenes [0.00, 0.12]    0 features  D(F)-D(all) -0.3004
+  D       0/30 scenes [0.00, 0.12]    0 features  D(F)-D(all) -0.3004
+  B       0/30 scenes [0.00, 0.12]    0 features  D(F)-D(all) -0.3004
+  C       0/30 scenes [0.00, 0.12]    0 features  D(F)-D(all) -0.3004
+  random 0.0/30 scenes (expected)  0.0 features
+  ceiling (any ladder candidate fails): 0/30
+  McNemar B_vs_base: 0 vs 0 discordant, p = 1.0000
+  McNemar D_vs_base: 0 vs 0 discordant, p = 1.0000
+  McNemar B_vs_D: 0 vs 0 discordant, p = 1.0000
+  McNemar B_vs_sim: 0 vs 0 discordant, p = 1.0000
+  McNemar D_vs_sim: 0 vs 0 discordant, p = 1.0000
+
+Holm-adjusted p (B_vs_base, 11 models other than the SUT): idefics3_8b 1.0000, internvl3_14b 1.0000, internvl3_2b 1.0000, internvl3_8b 1.0000, llava_ov_7b 1.0000, moondream2 1.0000, pixtral12b 1.0000, qwen25vl7b 0.6875, qwen3vl4b 1.0000, qwen3vl8b 1.0000, smolvlm2_2b 1.0000
+
+Holm-adjusted p (D_vs_base, 11 models other than the SUT): idefics3_8b 1.0000, internvl3_14b 1.0000, internvl3_2b 1.0000, internvl3_8b 1.0000, llava_ov_7b 1.0000, moondream2 1.0000, pixtral12b 1.0000, qwen25vl7b 1.0000, qwen3vl4b 1.0000, qwen3vl8b 1.0000, smolvlm2_2b 1.0000
+
+Holm-adjusted p (B_vs_D, 11 models other than the SUT): idefics3_8b 1.0000, internvl3_14b 1.0000, internvl3_2b 1.0000, internvl3_8b 1.0000, llava_ov_7b 1.0000, moondream2 1.0000, pixtral12b 1.0000, qwen25vl7b 1.0000, qwen3vl4b 1.0000, qwen3vl8b 1.0000, smolvlm2_2b 1.0000

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the ISU-Challenge report of Team 28."
+title: "CamLadder"
+type: software
+authors:
+  - family-names: Safaei
+    given-names: Danial
+    affiliation: "WMG, University of Warwick"
+license: MIT
+repository-code: "https://github.com/Danial-Safaei/CamLadder"
+version: "v1.0.0"
+date-released: "2026-11-28"
+doi: "10.5281/zenodo.24631357"

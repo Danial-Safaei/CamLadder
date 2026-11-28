@@ -1,0 +1,7399 @@
+{
+ "v3_local": {
+  "sample_00000": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.162,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.284,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.191,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.249,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.168,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 1.31
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.165,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 1.071
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.76,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 196,
+   "seconds": 9.5
+  },
+  "sample_00001": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.854,
+     "complete": false,
+     "p_fail": 0.922,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.238,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.5,
+      "passenger_rear_seat_left": 1.786,
+      "passenger_rear_left_safety_belt": 3.81,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.786,
+      "phone_codriver_seat": 3.81,
+      "colabottle_codriver_seat": 5.476,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.357,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.595
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.922,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES"
+   },
+   "ops": [],
+   "spent": 172,
+   "seconds": 7.92
+  },
+  "sample_00002": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 7.004,
+     "complete": false,
+     "p_fail": 0.927,
+     "wrong": [
+      "colabottle_codriver_seat",
+      "driver_phone",
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 1.786,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 3.214,
+      "passenger_rear_seat_left": 2.024,
+      "passenger_rear_left_safety_belt": 4.048,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 6.548,
+      "phone_codriver_seat": 2.5,
+      "colabottle_codriver_seat": 1.786,
+      "colacan_codriver_seat": 2.857,
+      "suitcase": 4.524,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.5
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.927,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN"
+   },
+   "ops": [],
+   "spent": 164,
+   "seconds": 7.08
+  },
+  "sample_00003": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.254,
+     "complete": false,
+     "p_fail": 0.607,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 1.31,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 0.952,
+      "passenger_rear_seat_left": 0.714,
+      "passenger_rear_left_safety_belt": 1.786,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 4.286,
+      "phone_codriver_seat": 1.548,
+      "colabottle_codriver_seat": 3.929,
+      "colacan_codriver_seat": 6.19,
+      "suitcase": 3.095,
+      "suitcase_location": 0.119,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.133,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 168,
+     "seconds": 7.624,
+     "complete": false,
+     "p_fail": 0.888,
+     "wrong": [
+      "baby_seat",
+      "driver_safety_belt",
+      "suitcase"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.0,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 1.429,
+      "passenger_rear_seat_left": 0.833,
+      "passenger_rear_left_safety_belt": 2.619,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 4.762,
+      "phone_codriver_seat": 1.071,
+      "colabottle_codriver_seat": 3.929,
+      "colacan_codriver_seat": 6.429,
+      "suitcase": 0.714,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 0.0,
+      "baby_seat": 0.0
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.888,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "UPWARDS",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 376,
+   "seconds": 16.24
+  },
+  "sample_00004": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.158,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.197,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.429
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.151,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.15,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.136,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 1.667
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.169,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 1.429
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.62,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 168,
+   "seconds": 7.63
+  },
+  "sample_00005": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.435,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.667,
+      "passenger_codriver": 1.429,
+      "codriver_safety_belt": 3.333,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 4.405,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 7.381,
+      "phone_codriver_seat": 3.333,
+      "colabottle_codriver_seat": 5.119,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.119,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.262,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.195,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 1.429
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.163,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.195,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.224,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.184,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.169,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.381,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "seatcolour",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.616,
+     "complete": false,
+     "p_fail": 0.626,
+     "wrong": [
+      "baby_seat",
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 2.024,
+      "passenger_codriver": 1.905,
+      "codriver_safety_belt": 3.69,
+      "passenger_rear_seat_left": 2.024,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 2.857,
+      "passenger_rear_right_safety_belt": 7.024,
+      "phone_codriver_seat": 3.214,
+      "colabottle_codriver_seat": 5.238,
+      "colacan_codriver_seat": 8.452,
+      "suitcase": 5.476,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.381,
+      "baby_seat": 5.0
+     }
+    }
+   ],
+   "chosen": "seatcolour",
+   "p_fail": 0.626,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 512,
+   "seconds": 23.41
+  },
+  "sample_00006": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 7.214,
+     "complete": false,
+     "p_fail": 0.607,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.119,
+      "passenger_codriver": 1.31,
+      "codriver_safety_belt": 2.5,
+      "passenger_rear_seat_left": 1.905,
+      "passenger_rear_left_safety_belt": 2.857,
+      "passenger_rear_seat_right": 2.024,
+      "passenger_rear_right_safety_belt": 5.595,
+      "phone_codriver_seat": 1.548,
+      "colabottle_codriver_seat": 4.167,
+      "colacan_codriver_seat": 6.905,
+      "suitcase": 3.69,
+      "suitcase_location": 1.548,
+      "suitcase_pose": 2.976
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.22,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.199,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.152,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.23,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.238
+     }
+    }
+   ],
+   "chosen": "hazeblur",
+   "p_fail": 0.88,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "haze",
+     "on": "driver",
+     "amount": 0.6
+    },
+    {
+     "op": "finish",
+     "blur": 2.0
+    }
+   ],
+   "spent": 276,
+   "seconds": 12.6
+  },
+  "sample_00007": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.407,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 1.31,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.095,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.452,
+      "colabottle_codriver_seat": 5.238,
+      "colacan_codriver_seat": 8.333,
+      "suitcase": 5.476,
+      "suitcase_location": 0.833,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.714
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.231,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.126,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.786,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.183,
+     "complete": false,
+     "p_fail": 0.906,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "haze",
+   "p_fail": 0.906,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "haze",
+     "on": "driver",
+     "amount": 0.5
+    }
+   ],
+   "spent": 256,
+   "seconds": 11.48
+  },
+  "sample_00008": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.421,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.952,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.667,
+      "passenger_rear_left_safety_belt": 3.81,
+      "passenger_rear_seat_right": 3.095,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.69,
+      "colabottle_codriver_seat": 5.119,
+      "colacan_codriver_seat": 8.333,
+      "suitcase": 5.119,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.235,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.174,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.786,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.297,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.23,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.153,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "seatcolour",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.289,
+     "complete": false,
+     "p_fail": 0.918,
+     "wrong": [
+      "baby_seat",
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 0.952,
+      "codriver_safety_belt": 2.976,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 3.333,
+      "passenger_rear_seat_right": 2.738,
+      "passenger_rear_right_safety_belt": 6.31,
+      "phone_codriver_seat": 3.095,
+      "colabottle_codriver_seat": 5.0,
+      "colacan_codriver_seat": 8.333,
+      "suitcase": 4.643,
+      "suitcase_location": 0.595,
+      "suitcase_pose": 2.5,
+      "baby_seat": 1.548
+     }
+    }
+   ],
+   "chosen": "seatcolour",
+   "p_fail": 0.918,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 512,
+   "seconds": 23.19
+  },
+  "sample_00009": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.135,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.833,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.619,
+      "passenger_rear_seat_left": 0.952,
+      "passenger_rear_left_safety_belt": 2.738,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 5.119,
+      "phone_codriver_seat": 1.071,
+      "colabottle_codriver_seat": 4.048,
+      "colacan_codriver_seat": 6.786,
+      "suitcase": 3.929,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.137,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.88,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 200,
+   "seconds": 8.5
+  },
+  "sample_00010": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.365,
+     "complete": false,
+     "p_fail": 0.902,
+     "wrong": [
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.238,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 0.595,
+      "passenger_rear_seat_left": 1.429,
+      "passenger_rear_left_safety_belt": 2.619,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 4.881,
+      "phone_codriver_seat": 1.429,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.5,
+      "suitcase": 4.405,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.714
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.902,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES"
+   },
+   "ops": [],
+   "spent": 172,
+   "seconds": 7.43
+  },
+  "sample_00011": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 6.793,
+     "complete": false,
+     "p_fail": 0.809,
+     "wrong": [
+      "colacan_codriver_seat",
+      "phone_codriver_seat",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.357,
+      "passenger_codriver": 1.667,
+      "codriver_safety_belt": 2.262,
+      "passenger_rear_seat_left": 1.31,
+      "passenger_rear_left_safety_belt": 2.738,
+      "passenger_rear_seat_right": 2.262,
+      "passenger_rear_right_safety_belt": 5.476,
+      "phone_codriver_seat": 0.952,
+      "colabottle_codriver_seat": 4.167,
+      "colacan_codriver_seat": 6.548,
+      "suitcase": 3.929,
+      "suitcase_location": 1.31,
+      "suitcase_pose": 2.857
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.137,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 6.704,
+     "complete": false,
+     "p_fail": 0.927,
+     "wrong": [
+      "colacan_codriver_seat",
+      "driver_phone",
+      "phone_codriver_seat",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.476,
+      "passenger_codriver": 1.667,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 2.024,
+      "passenger_rear_left_safety_belt": 3.214,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 5.595,
+      "phone_codriver_seat": 3.452,
+      "colabottle_codriver_seat": 4.167,
+      "colacan_codriver_seat": 6.31,
+      "suitcase": 4.524,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.857
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.927,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 356,
+   "seconds": 14.85
+  },
+  "sample_00012": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.165,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.952,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 2.976,
+      "passenger_rear_seat_right": 2.143,
+      "passenger_rear_right_safety_belt": 5.357,
+      "phone_codriver_seat": 1.31,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.381,
+      "suitcase": 4.167,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.976,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.192,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.429,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.205,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.137,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.146,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.153,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.212,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "shade1.6+seatcolour",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.208,
+     "complete": false,
+     "p_fail": 0.52,
+     "wrong": [
+      "baby_seat"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.357,
+      "passenger_codriver": 0.476,
+      "codriver_safety_belt": 2.5,
+      "passenger_rear_seat_left": 0.952,
+      "passenger_rear_left_safety_belt": 2.976,
+      "passenger_rear_seat_right": 2.024,
+      "passenger_rear_right_safety_belt": 5.119,
+      "phone_codriver_seat": 1.548,
+      "colabottle_codriver_seat": 4.167,
+      "colacan_codriver_seat": 6.905,
+      "suitcase": 3.929,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.238
+     }
+    }
+   ],
+   "chosen": "shade1.6",
+   "p_fail": 0.62,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "shade",
+     "on": "driver",
+     "ev": -1.6
+    }
+   ],
+   "spent": 512,
+   "seconds": 22.73
+  },
+  "sample_00013": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.201,
+     "complete": false,
+     "p_fail": 0.57,
+     "wrong": [
+      "baby_seat"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.476,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 2.381,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 3.095,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 5.595,
+      "phone_codriver_seat": 1.429,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.5,
+      "suitcase": 4.643,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.0
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.21,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.223,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.158,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.152,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.163,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.266,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.381,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "shade1.0+seatcolour",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.261,
+     "complete": false,
+     "p_fail": 0.98,
+     "wrong": [
+      "baby_seat",
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.119,
+      "passenger_codriver": 0.952,
+      "codriver_safety_belt": 0.714,
+      "passenger_rear_seat_left": 1.429,
+      "passenger_rear_left_safety_belt": 2.262,
+      "passenger_rear_seat_right": 2.262,
+      "passenger_rear_right_safety_belt": 4.167,
+      "phone_codriver_seat": 2.619,
+      "colabottle_codriver_seat": 4.048,
+      "colacan_codriver_seat": 6.786,
+      "suitcase": 4.762,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.5,
+      "baby_seat": 1.548
+     }
+    }
+   ],
+   "chosen": "shade1.0+seatcolour",
+   "p_fail": 0.98,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "shade",
+     "on": "driver",
+     "ev": -1.0
+    },
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 512,
+   "seconds": 23.0
+  },
+  "sample_00014": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.174,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.238,
+      "passenger_codriver": 1.19,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.667,
+      "passenger_rear_left_safety_belt": 3.69,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 6.19,
+      "phone_codriver_seat": 3.929,
+      "colabottle_codriver_seat": 5.0,
+      "colacan_codriver_seat": 8.214,
+      "suitcase": 5.357,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.134,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.127,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.381,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.192,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.667,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.206,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.164,
+     "complete": false,
+     "p_fail": 0.906,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.238
+     }
+    }
+   ],
+   "chosen": "hazeblur",
+   "p_fail": 0.906,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "haze",
+     "on": "driver",
+     "amount": 0.6
+    },
+    {
+     "op": "finish",
+     "blur": 2.0
+    }
+   ],
+   "spent": 312,
+   "seconds": 13.94
+  },
+  "sample_00015": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 6.999,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 0.476,
+      "codriver_safety_belt": 2.619,
+      "passenger_rear_seat_left": 1.786,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 7.024,
+      "phone_codriver_seat": 3.095,
+      "colabottle_codriver_seat": 5.476,
+      "colacan_codriver_seat": 9.048,
+      "suitcase": 5.595,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.119,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.177,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.139,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.128,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.786,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.168,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "seatcolour",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.226,
+     "complete": false,
+     "p_fail": 0.918,
+     "wrong": [
+      "baby_seat",
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.071,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 3.095,
+      "passenger_rear_seat_left": 1.31,
+      "passenger_rear_left_safety_belt": 3.69,
+      "passenger_rear_seat_right": 2.857,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.214,
+      "colabottle_codriver_seat": 5.119,
+      "colacan_codriver_seat": 8.095,
+      "suitcase": 5.476,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.5,
+      "baby_seat": 1.19
+     }
+    }
+   ],
+   "chosen": "seatcolour",
+   "p_fail": 0.918,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 484,
+   "seconds": 20.71
+  },
+  "sample_00016": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 6.826,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.429,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.905,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.786,
+      "phone_codriver_seat": 3.214,
+      "colabottle_codriver_seat": 5.357,
+      "colacan_codriver_seat": 8.452,
+      "suitcase": 5.476,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.116,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.31
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.164,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.429,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.173,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.106,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.16,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "seatcolour",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.097,
+     "complete": false,
+     "p_fail": 0.918,
+     "wrong": [
+      "baby_seat",
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.667,
+      "passenger_rear_left_safety_belt": 3.452,
+      "passenger_rear_seat_right": 2.619,
+      "passenger_rear_right_safety_belt": 6.31,
+      "phone_codriver_seat": 2.5,
+      "colabottle_codriver_seat": 5.0,
+      "colacan_codriver_seat": 7.857,
+      "suitcase": 5.0,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.619,
+      "baby_seat": 2.738
+     }
+    }
+   ],
+   "chosen": "seatcolour",
+   "p_fail": 0.918,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 512,
+   "seconds": 21.96
+  },
+  "sample_00017": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.144,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.118,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.13,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.144,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.22,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.125,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.952
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.62,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 168,
+   "seconds": 7.54
+  },
+  "sample_00018": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 6.431,
+     "complete": false,
+     "p_fail": 0.635,
+     "wrong": [
+      "colacan_codriver_seat",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.833,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.976,
+      "passenger_rear_seat_left": 1.429,
+      "passenger_rear_left_safety_belt": 2.976,
+      "passenger_rear_seat_right": 2.024,
+      "passenger_rear_right_safety_belt": 5.476,
+      "phone_codriver_seat": 1.548,
+      "colabottle_codriver_seat": 3.81,
+      "colacan_codriver_seat": 5.357,
+      "suitcase": 2.738,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.857
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.182,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.19,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.157,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.125,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.238
+     }
+    }
+   ],
+   "chosen": "shade1.6",
+   "p_fail": 0.88,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "shade",
+     "on": "driver",
+     "ev": -1.6
+    }
+   ],
+   "spent": 304,
+   "seconds": 12.88
+  },
+  "sample_00019": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.144,
+     "complete": false,
+     "p_fail": 0.782,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.357,
+      "passenger_codriver": 1.429,
+      "codriver_safety_belt": 2.5,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 3.333,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 5.714,
+      "phone_codriver_seat": 1.667,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.5,
+      "suitcase": 4.048,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.126,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.133,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.087,
+     "complete": false,
+     "p_fail": 0.917,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 1.071,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 4.048,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.571,
+      "colabottle_codriver_seat": 4.881,
+      "colacan_codriver_seat": 7.619,
+      "suitcase": 5.119,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.238
+     }
+    }
+   ],
+   "chosen": "shade1.0",
+   "p_fail": 0.917,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "shade",
+     "on": "driver",
+     "ev": -1.0
+    }
+   ],
+   "spent": 428,
+   "seconds": 18.08
+  },
+  "sample_00020": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.09,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 3.095,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 5.714,
+      "phone_codriver_seat": 2.262,
+      "colabottle_codriver_seat": 4.881,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.0,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.952
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.169,
+     "complete": false,
+     "p_fail": 0.825,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.151,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.146,
+     "complete": false,
+     "p_fail": 0.825,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.0,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.18,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.185,
+     "complete": false,
+     "p_fail": 0.825,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "blur2.5+seatcolour",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.493,
+     "complete": false,
+     "p_fail": 0.779,
+     "wrong": [
+      "baby_seat",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.0,
+      "passenger_codriver": 1.19,
+      "codriver_safety_belt": 2.143,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 2.619,
+      "passenger_rear_seat_right": 2.143,
+      "passenger_rear_right_safety_belt": 4.643,
+      "phone_codriver_seat": 1.429,
+      "colabottle_codriver_seat": 3.095,
+      "colacan_codriver_seat": 5.0,
+      "suitcase": 3.571,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.976,
+      "baby_seat": 1.19
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.825,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 484,
+   "seconds": 21.22
+  },
+  "sample_00021": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.276,
+     "complete": false,
+     "p_fail": 0.782,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 2.5,
+      "driver_safety_belt": 0.595,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 2.619,
+      "passenger_rear_seat_left": 1.31,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.095,
+      "passenger_rear_right_safety_belt": 6.905,
+      "phone_codriver_seat": 4.881,
+      "colabottle_codriver_seat": 6.19,
+      "colacan_codriver_seat": 9.524,
+      "suitcase": 6.19,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.108,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.476
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.88,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 200,
+   "seconds": 8.61
+  },
+  "sample_00022": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.204,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 1.31,
+      "passenger_codriver": 0.476,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.786,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.333,
+      "colabottle_codriver_seat": 5.238,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.119,
+      "suitcase_location": 0.833,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.178,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.19
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.162,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.205,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.136,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.619,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.137,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.162,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "seatcolour",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 167,
+     "seconds": 7.67,
+     "complete": false,
+     "p_fail": 0.918,
+     "wrong": [
+      "baby_seat",
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 1.071,
+      "passenger_codriver": 0.952,
+      "codriver_safety_belt": 3.214,
+      "passenger_rear_seat_left": 1.429,
+      "passenger_rear_left_safety_belt": 3.571,
+      "passenger_rear_seat_right": 2.857,
+      "passenger_rear_right_safety_belt": 6.071,
+      "phone_codriver_seat": 2.738,
+      "colabottle_codriver_seat": 5.119,
+      "colacan_codriver_seat": 7.976,
+      "suitcase": 4.167,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.5,
+      "baby_seat": 2.381
+     }
+    }
+   ],
+   "chosen": "seatcolour",
+   "p_fail": 0.918,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 515,
+   "seconds": 23.08
+  },
+  "sample_00023": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.147,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.131,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.098,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.19
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.183,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.162,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.111,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.357
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.641,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [],
+   "spent": 168,
+   "seconds": 7.49
+  },
+  "sample_00024": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.108,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.0,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.123,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.13,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.194,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.139,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.232,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.357
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.641,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [],
+   "spent": 168,
+   "seconds": 7.61
+  },
+  "sample_00025": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 177,
+     "seconds": 7.481,
+     "complete": true,
+     "p_fail": 0.863,
+     "wrong": [
+      "baby",
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 0.476,
+      "codriver_safety_belt": 0.833,
+      "passenger_rear_seat_left": 1.071,
+      "passenger_rear_left_safety_belt": 1.786,
+      "passenger_rear_seat_right": 2.262,
+      "passenger_rear_right_safety_belt": 3.929,
+      "phone_codriver_seat": 3.095,
+      "colabottle_codriver_seat": 5.238,
+      "colacan_codriver_seat": 7.976,
+      "suitcase": 5.119,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.857,
+      "baby_seat": 0.476,
+      "baby_seat_orientation": 0.952,
+      "baby": 1.786
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.863,
+   "budget": 560,
+   "answers": {
+    "driver_phone": null,
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "ops": [],
+   "spent": 185,
+   "seconds": 7.56
+  },
+  "sample_00026": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.21,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 2.024
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.2,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 1.905
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.193,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.548,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.162,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.14,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.548,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.641,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [],
+   "spent": 168,
+   "seconds": 7.76
+  },
+  "sample_00027": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.161,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 1.31
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 174,
+     "seconds": 7.303,
+     "complete": true,
+     "p_fail": 0.93,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_safety_belt": 0.833,
+      "passenger_codriver": 1.548,
+      "codriver_safety_belt": 1.31,
+      "passenger_rear_seat_left": 1.667,
+      "passenger_rear_left_safety_belt": 3.095,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 4.048,
+      "phone_codriver_seat": 3.214,
+      "colabottle_codriver_seat": 4.524,
+      "colacan_codriver_seat": 7.024,
+      "suitcase": 4.167,
+      "suitcase_location": 0.833,
+      "suitcase_pose": 2.738,
+      "baby_seat": 4.762,
+      "baby_seat_orientation": 2.976,
+      "baby": 1.548
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.93,
+   "budget": 560,
+   "answers": {
+    "driver_phone": null,
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 210,
+   "seconds": 8.73
+  },
+  "sample_00028": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.09,
+     "complete": false,
+     "p_fail": 0.782,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 2.619,
+      "driver_safety_belt": 0.357,
+      "passenger_codriver": 1.548,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 2.024,
+      "passenger_rear_left_safety_belt": 4.048,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 7.262,
+      "phone_codriver_seat": 4.762,
+      "colabottle_codriver_seat": 5.595,
+      "colacan_codriver_seat": 8.452,
+      "suitcase": 4.286,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 2.381,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 177,
+     "seconds": 7.653,
+     "complete": true,
+     "p_fail": 0.998,
+     "wrong": [
+      "baby",
+      "driver_phone",
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_safety_belt": 0.119,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 0.952,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 2.143,
+      "passenger_rear_seat_right": 2.143,
+      "passenger_rear_right_safety_belt": 4.881,
+      "phone_codriver_seat": 2.857,
+      "colabottle_codriver_seat": 4.524,
+      "colacan_codriver_seat": 7.619,
+      "suitcase": 3.571,
+      "suitcase_location": 0.119,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.119,
+      "baby_seat_orientation": 0.238,
+      "baby": 1.429
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.998,
+   "budget": 560,
+   "answers": {
+    "driver_phone": null,
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 357,
+   "seconds": 14.96
+  },
+  "sample_00029": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 168,
+     "seconds": 7.539,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.5,
+      "driver_safety_belt": 1.19,
+      "passenger_codriver": 1.19,
+      "codriver_safety_belt": 3.214,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 4.167,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.905,
+      "phone_codriver_seat": 4.405,
+      "colabottle_codriver_seat": 5.833,
+      "colacan_codriver_seat": 8.095,
+      "suitcase": 0.952,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 0.714,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.243,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.595
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.88,
+   "budget": 560,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 204,
+   "seconds": 9.03
+  }
+ },
+ "v3_global": {
+  "sample_00000": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.18,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.208,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.26,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.194,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.2,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 1.31
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.117,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.257,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.21,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.548,
+      "driver_safety_belt": 1.905
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.177,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.381,
+      "driver_safety_belt": 1.786
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.168,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.76,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 280,
+   "seconds": 13.76
+  },
+  "sample_00001": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.451,
+     "complete": false,
+     "p_fail": 0.922,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.238,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.5,
+      "passenger_rear_seat_left": 1.786,
+      "passenger_rear_left_safety_belt": 3.81,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.786,
+      "phone_codriver_seat": 3.81,
+      "colabottle_codriver_seat": 5.476,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.357,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.595
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.922,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES"
+   },
+   "ops": [],
+   "spent": 172,
+   "seconds": 7.55
+  },
+  "sample_00002": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 7.041,
+     "complete": false,
+     "p_fail": 0.927,
+     "wrong": [
+      "colabottle_codriver_seat",
+      "driver_phone",
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 1.786,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 3.214,
+      "passenger_rear_seat_left": 2.024,
+      "passenger_rear_left_safety_belt": 4.048,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 6.548,
+      "phone_codriver_seat": 2.5,
+      "colabottle_codriver_seat": 1.786,
+      "colacan_codriver_seat": 2.857,
+      "suitcase": 4.524,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.5
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.927,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN"
+   },
+   "ops": [],
+   "spent": 164,
+   "seconds": 7.14
+  },
+  "sample_00003": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.657,
+     "complete": false,
+     "p_fail": 0.607,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 1.31,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 0.952,
+      "passenger_rear_seat_left": 0.714,
+      "passenger_rear_left_safety_belt": 1.786,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 4.286,
+      "phone_codriver_seat": 1.548,
+      "colabottle_codriver_seat": 3.929,
+      "colacan_codriver_seat": 6.19,
+      "suitcase": 3.095,
+      "suitcase_location": 0.119,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.113,
+     "complete": false,
+     "p_fail": 0.76,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 168,
+     "seconds": 7.473,
+     "complete": false,
+     "p_fail": 0.888,
+     "wrong": [
+      "baby_seat",
+      "driver_safety_belt",
+      "suitcase"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.0,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 1.429,
+      "passenger_rear_seat_left": 0.833,
+      "passenger_rear_left_safety_belt": 2.619,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 4.762,
+      "phone_codriver_seat": 1.071,
+      "colabottle_codriver_seat": 3.929,
+      "colacan_codriver_seat": 6.429,
+      "suitcase": 0.714,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 0.0,
+      "baby_seat": 0.0
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.888,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "UPWARDS",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 376,
+   "seconds": 16.48
+  },
+  "sample_00004": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.174,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.291,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.429
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.182,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.149,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 1.667
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.133,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 1.429
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.172,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 1.31
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.195,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.283,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.476
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.62,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 255,
+   "seconds": 11.72
+  },
+  "sample_00005": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.006,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.667,
+      "passenger_codriver": 1.429,
+      "codriver_safety_belt": 3.333,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 4.405,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 7.381,
+      "phone_codriver_seat": 3.333,
+      "colabottle_codriver_seat": 5.119,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.119,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.262,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.161,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 1.429
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.167,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.11,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.144,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.125,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.108,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.381,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.118,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.138,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.251,
+     "complete": false,
+     "p_fail": 0.906,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.548,
+      "driver_safety_belt": 0.595
+     }
+    }
+   ],
+   "chosen": "lowlight",
+   "p_fail": 0.906,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "lowlight",
+     "ev": -1.6
+    }
+   ],
+   "spent": 427,
+   "seconds": 19.03
+  },
+  "sample_00006": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 6.65,
+     "complete": false,
+     "p_fail": 0.607,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.119,
+      "passenger_codriver": 1.31,
+      "codriver_safety_belt": 2.5,
+      "passenger_rear_seat_left": 1.905,
+      "passenger_rear_left_safety_belt": 2.857,
+      "passenger_rear_seat_right": 2.024,
+      "passenger_rear_right_safety_belt": 5.595,
+      "phone_codriver_seat": 1.548,
+      "colabottle_codriver_seat": 4.167,
+      "colacan_codriver_seat": 6.905,
+      "suitcase": 3.69,
+      "suitcase_location": 1.548,
+      "suitcase_pose": 2.976
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.27,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.235,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.182,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.141,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.238
+     }
+    }
+   ],
+   "chosen": "hazeblur",
+   "p_fail": 0.88,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "haze",
+     "on": "driver",
+     "amount": 0.6
+    },
+    {
+     "op": "finish",
+     "blur": 2.0
+    }
+   ],
+   "spent": 276,
+   "seconds": 12.08
+  },
+  "sample_00007": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.613,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 1.31,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.095,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.452,
+      "colabottle_codriver_seat": 5.238,
+      "colacan_codriver_seat": 8.333,
+      "suitcase": 5.476,
+      "suitcase_location": 0.833,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.714
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.088,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.123,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.786,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.132,
+     "complete": false,
+     "p_fail": 0.906,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "haze",
+   "p_fail": 0.906,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "haze",
+     "on": "driver",
+     "amount": 0.5
+    }
+   ],
+   "spent": 256,
+   "seconds": 11.58
+  },
+  "sample_00008": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.266,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.952,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.667,
+      "passenger_rear_left_safety_belt": 3.81,
+      "passenger_rear_seat_right": 3.095,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.69,
+      "colabottle_codriver_seat": 5.119,
+      "colacan_codriver_seat": 8.333,
+      "suitcase": 5.119,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.263,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.128,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.786,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.122,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.263,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.184,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.139,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.141,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.16,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.224,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "seatcolour",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.287,
+     "complete": false,
+     "p_fail": 0.918,
+     "wrong": [
+      "baby_seat",
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 0.952,
+      "codriver_safety_belt": 2.976,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 3.333,
+      "passenger_rear_seat_right": 2.738,
+      "passenger_rear_right_safety_belt": 6.31,
+      "phone_codriver_seat": 3.095,
+      "colabottle_codriver_seat": 5.0,
+      "colacan_codriver_seat": 8.333,
+      "suitcase": 4.643,
+      "suitcase_location": 0.595,
+      "suitcase_pose": 2.5,
+      "baby_seat": 1.548
+     }
+    }
+   ],
+   "chosen": "seatcolour",
+   "p_fail": 0.918,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 599,
+   "seconds": 26.95
+  },
+  "sample_00009": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 6.994,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.833,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.619,
+      "passenger_rear_seat_left": 0.952,
+      "passenger_rear_left_safety_belt": 2.738,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 5.119,
+      "phone_codriver_seat": 1.071,
+      "colabottle_codriver_seat": 4.048,
+      "colacan_codriver_seat": 6.786,
+      "suitcase": 3.929,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.114,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.88,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 200,
+   "seconds": 8.36
+  },
+  "sample_00010": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 6.916,
+     "complete": false,
+     "p_fail": 0.902,
+     "wrong": [
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.238,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 0.595,
+      "passenger_rear_seat_left": 1.429,
+      "passenger_rear_left_safety_belt": 2.619,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 4.881,
+      "phone_codriver_seat": 1.429,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.5,
+      "suitcase": 4.405,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.714
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.902,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES"
+   },
+   "ops": [],
+   "spent": 172,
+   "seconds": 7.0
+  },
+  "sample_00011": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 6.786,
+     "complete": false,
+     "p_fail": 0.809,
+     "wrong": [
+      "colacan_codriver_seat",
+      "phone_codriver_seat",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.357,
+      "passenger_codriver": 1.667,
+      "codriver_safety_belt": 2.262,
+      "passenger_rear_seat_left": 1.31,
+      "passenger_rear_left_safety_belt": 2.738,
+      "passenger_rear_seat_right": 2.262,
+      "passenger_rear_right_safety_belt": 5.476,
+      "phone_codriver_seat": 0.952,
+      "colabottle_codriver_seat": 4.167,
+      "colacan_codriver_seat": 6.548,
+      "suitcase": 3.929,
+      "suitcase_location": 1.31,
+      "suitcase_pose": 2.857
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.154,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 6.712,
+     "complete": false,
+     "p_fail": 0.927,
+     "wrong": [
+      "colacan_codriver_seat",
+      "driver_phone",
+      "phone_codriver_seat",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.476,
+      "passenger_codriver": 1.667,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 2.024,
+      "passenger_rear_left_safety_belt": 3.214,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 5.595,
+      "phone_codriver_seat": 3.452,
+      "colabottle_codriver_seat": 4.167,
+      "colacan_codriver_seat": 6.31,
+      "suitcase": 4.524,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.857
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.927,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 356,
+   "seconds": 14.89
+  },
+  "sample_00012": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.002,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.952,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 2.976,
+      "passenger_rear_seat_right": 2.143,
+      "passenger_rear_right_safety_belt": 5.357,
+      "phone_codriver_seat": 1.31,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.381,
+      "suitcase": 4.167,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.976,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.133,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.429,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.141,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.144,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.226,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.184,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.132,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.1,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.123,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 1.19
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.342,
+     "complete": false,
+     "p_fail": 0.954,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.595
+     }
+    }
+   ],
+   "chosen": "lowlight",
+   "p_fail": 0.954,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "lowlight",
+     "ev": -1.6
+    }
+   ],
+   "spent": 427,
+   "seconds": 19.2
+  },
+  "sample_00013": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 6.837,
+     "complete": false,
+     "p_fail": 0.57,
+     "wrong": [
+      "baby_seat"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.476,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 2.381,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 3.095,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 5.595,
+      "phone_codriver_seat": 1.429,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.5,
+      "suitcase": 4.643,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.0
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.154,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.133,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.107,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.128,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.154,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.381,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.115,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.131,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.298,
+     "complete": false,
+     "p_fail": 0.954,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.357
+     }
+    }
+   ],
+   "chosen": "lowlight",
+   "p_fail": 0.954,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "lowlight",
+     "ev": -1.6
+    }
+   ],
+   "spent": 427,
+   "seconds": 18.83
+  },
+  "sample_00014": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.113,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.238,
+      "passenger_codriver": 1.19,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.667,
+      "passenger_rear_left_safety_belt": 3.69,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 6.19,
+      "phone_codriver_seat": 3.929,
+      "colabottle_codriver_seat": 5.0,
+      "colacan_codriver_seat": 8.214,
+      "suitcase": 5.357,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.237,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.128,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.381,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.156,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.667,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.251,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.14,
+     "complete": false,
+     "p_fail": 0.906,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.238
+     }
+    }
+   ],
+   "chosen": "hazeblur",
+   "p_fail": 0.906,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "haze",
+     "on": "driver",
+     "amount": 0.6
+    },
+    {
+     "op": "finish",
+     "blur": 2.0
+    }
+   ],
+   "spent": 312,
+   "seconds": 14.01
+  },
+  "sample_00015": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.047,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 0.476,
+      "codriver_safety_belt": 2.619,
+      "passenger_rear_seat_left": 1.786,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 7.024,
+      "phone_codriver_seat": 3.095,
+      "colabottle_codriver_seat": 5.476,
+      "colacan_codriver_seat": 9.048,
+      "suitcase": 5.595,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.357
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.14,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.262,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.168,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.203,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.169,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.786,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.174,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.143,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.218,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.337,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.429,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "seatcolour",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.103,
+     "complete": false,
+     "p_fail": 0.918,
+     "wrong": [
+      "baby_seat",
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.071,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 3.095,
+      "passenger_rear_seat_left": 1.31,
+      "passenger_rear_left_safety_belt": 3.69,
+      "passenger_rear_seat_right": 2.857,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.214,
+      "colabottle_codriver_seat": 5.119,
+      "colacan_codriver_seat": 8.095,
+      "suitcase": 5.476,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.5,
+      "baby_seat": 1.19
+     }
+    }
+   ],
+   "chosen": "seatcolour",
+   "p_fail": 0.918,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO"
+   },
+   "ops": [
+    {
+     "op": "recolor",
+     "on": "babyseat_shell",
+     "target": "seat"
+    }
+   ],
+   "spent": 571,
+   "seconds": 24.83
+  },
+  "sample_00016": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.374,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.429,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 1.905,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.786,
+      "phone_codriver_seat": 3.214,
+      "colabottle_codriver_seat": 5.357,
+      "colacan_codriver_seat": 8.452,
+      "suitcase": 5.476,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.221,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.31
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.263,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.429,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.248,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.181,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.188,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.28,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.457,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.17,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.418,
+     "complete": false,
+     "p_fail": 0.906,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.238
+     }
+    }
+   ],
+   "chosen": "lowlight",
+   "p_fail": 0.906,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "lowlight",
+     "ev": -1.6
+    }
+   ],
+   "spent": 427,
+   "seconds": 20.54
+  },
+  "sample_00017": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.225,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.21,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.165,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.181,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.227,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.215,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.215,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.206,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.371,
+     "complete": false,
+     "p_fail": 0.954,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.786,
+      "driver_safety_belt": 0.833
+     }
+    }
+   ],
+   "chosen": "lowlight",
+   "p_fail": 0.954,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "lowlight",
+     "ev": -1.6
+    }
+   ],
+   "spent": 255,
+   "seconds": 12.04
+  },
+  "sample_00018": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose",
+     "tokens": 156,
+     "seconds": 6.878,
+     "complete": false,
+     "p_fail": 0.635,
+     "wrong": [
+      "colacan_codriver_seat",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.833,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.976,
+      "passenger_rear_seat_left": 1.429,
+      "passenger_rear_left_safety_belt": 2.976,
+      "passenger_rear_seat_right": 2.024,
+      "passenger_rear_right_safety_belt": 5.476,
+      "phone_codriver_seat": 1.548,
+      "colabottle_codriver_seat": 3.81,
+      "colacan_codriver_seat": 5.357,
+      "suitcase": 2.738,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.857
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.154,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.21,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.207,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.2,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.191,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.238
+     }
+    }
+   ],
+   "chosen": "shade1.6",
+   "p_fail": 0.88,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "shade",
+     "on": "driver",
+     "ev": -1.6
+    }
+   ],
+   "spent": 304,
+   "seconds": 13.53
+  },
+  "sample_00019": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.275,
+     "complete": false,
+     "p_fail": 0.782,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.357,
+      "passenger_codriver": 1.429,
+      "codriver_safety_belt": 2.5,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 3.333,
+      "passenger_rear_seat_right": 2.5,
+      "passenger_rear_right_safety_belt": 5.714,
+      "phone_codriver_seat": 1.667,
+      "colabottle_codriver_seat": 4.286,
+      "colacan_codriver_seat": 7.5,
+      "suitcase": 4.048,
+      "suitcase_location": 0.952,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.207,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.218,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.2,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.287,
+     "complete": false,
+     "p_fail": 0.917,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 1.071,
+      "passenger_codriver": 0.595,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 4.048,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.571,
+      "colabottle_codriver_seat": 4.881,
+      "colacan_codriver_seat": 7.619,
+      "suitcase": 5.119,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.238
+     }
+    }
+   ],
+   "chosen": "shade1.0",
+   "p_fail": 0.917,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "shade",
+     "on": "driver",
+     "ev": -1.0
+    }
+   ],
+   "spent": 428,
+   "seconds": 18.64
+  },
+  "sample_00020": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.256,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 1.071,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 3.095,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 5.714,
+      "phone_codriver_seat": 2.262,
+      "colabottle_codriver_seat": 4.881,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.0,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 2.738,
+      "baby_seat": 0.952
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.193,
+     "complete": false,
+     "p_fail": 0.825,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.253,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.175,
+     "complete": false,
+     "p_fail": 0.825,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.0,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.222,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.155,
+     "complete": false,
+     "p_fail": 0.825,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.17,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.19,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.18,
+     "complete": false,
+     "p_fail": 0.54,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.283,
+     "complete": false,
+     "p_fail": 0.62,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "blur2.5+seatcolour",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 164,
+     "seconds": 7.352,
+     "complete": false,
+     "p_fail": 0.779,
+     "wrong": [
+      "baby_seat",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.0,
+      "passenger_codriver": 1.19,
+      "codriver_safety_belt": 2.143,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 2.619,
+      "passenger_rear_seat_right": 2.143,
+      "passenger_rear_right_safety_belt": 4.643,
+      "phone_codriver_seat": 1.429,
+      "colabottle_codriver_seat": 3.095,
+      "colacan_codriver_seat": 5.0,
+      "suitcase": 3.571,
+      "suitcase_location": 1.19,
+      "suitcase_pose": 2.976,
+      "baby_seat": 1.19
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.825,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 571,
+   "seconds": 25.37
+  },
+  "sample_00021": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.415,
+     "complete": false,
+     "p_fail": 0.782,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 2.5,
+      "driver_safety_belt": 0.595,
+      "passenger_codriver": 0.833,
+      "codriver_safety_belt": 2.619,
+      "passenger_rear_seat_left": 1.31,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.095,
+      "passenger_rear_right_safety_belt": 6.905,
+      "phone_codriver_seat": 4.881,
+      "colabottle_codriver_seat": 6.19,
+      "colacan_codriver_seat": 9.524,
+      "suitcase": 6.19,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.273,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.905,
+      "driver_safety_belt": 0.476
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.88,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 200,
+   "seconds": 8.94
+  },
+  "sample_00022": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.53,
+     "complete": false,
+     "p_fail": 0.83,
+     "wrong": [
+      "driver_phone",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 1.31,
+      "passenger_codriver": 0.476,
+      "codriver_safety_belt": 2.738,
+      "passenger_rear_seat_left": 1.786,
+      "passenger_rear_left_safety_belt": 3.929,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.667,
+      "phone_codriver_seat": 3.333,
+      "colabottle_codriver_seat": 5.238,
+      "colacan_codriver_seat": 8.571,
+      "suitcase": 5.119,
+      "suitcase_location": 0.833,
+      "suitcase_pose": 2.619,
+      "baby_seat": 0.476
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.166,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.19
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.174,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.174,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.233,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.619,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.209,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.244,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.171,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 0.714
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.214,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.833
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.28,
+     "complete": false,
+     "p_fail": 0.906,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "lowlight",
+   "p_fail": 0.906,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "lowlight",
+     "ev": -1.6
+    }
+   ],
+   "spent": 427,
+   "seconds": 20.18
+  },
+  "sample_00023": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.186,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.216,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.111,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 1.19
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.235,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.357,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.215,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.258,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.198,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.952
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.157,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.305,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.31,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.641,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [],
+   "spent": 255,
+   "seconds": 11.88
+  },
+  "sample_00024": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.255,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.0,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.186,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 1.071
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.195,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.184,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.595
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.28,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.0
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.247,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.119,
+      "driver_safety_belt": 0.357
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.271,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.0,
+      "driver_safety_belt": 1.19
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.303,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.238,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.4,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.476,
+      "driver_safety_belt": 0.119
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.641,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [],
+   "spent": 255,
+   "seconds": 12.36
+  },
+  "sample_00025": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,baby_seat",
+     "tokens": 177,
+     "seconds": 7.792,
+     "complete": true,
+     "p_fail": 0.863,
+     "wrong": [
+      "baby",
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_safety_belt": 0.714,
+      "passenger_codriver": 0.476,
+      "codriver_safety_belt": 0.833,
+      "passenger_rear_seat_left": 1.071,
+      "passenger_rear_left_safety_belt": 1.786,
+      "passenger_rear_seat_right": 2.262,
+      "passenger_rear_right_safety_belt": 3.929,
+      "phone_codriver_seat": 3.095,
+      "colabottle_codriver_seat": 5.238,
+      "colacan_codriver_seat": 7.976,
+      "suitcase": 5.119,
+      "suitcase_location": 0.714,
+      "suitcase_pose": 2.857,
+      "baby_seat": 0.476,
+      "baby_seat_orientation": 0.952,
+      "baby": 1.786
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.863,
+   "budget": 640,
+   "answers": {
+    "driver_phone": null,
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "ops": [],
+   "spent": 185,
+   "seconds": 7.87
+  },
+  "sample_00026": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.203,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.833,
+      "driver_safety_belt": 2.024
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.154,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 1.905
+     }
+    },
+    {
+     "name": "haze",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.15,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.548,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "shade1.0",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.266,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.952,
+      "driver_safety_belt": 0.238
+     }
+    },
+    {
+     "name": "hazeblur",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.163,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 1.548,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "shade1.6",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.2,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 0.714,
+      "driver_safety_belt": 0.119
+     }
+    },
+    {
+     "name": "warm",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.219,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 1.071,
+      "driver_safety_belt": 1.905
+     }
+    },
+    {
+     "name": "cool",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.183,
+     "complete": false,
+     "p_fail": 0.641,
+     "wrong": [
+      "driver_phone",
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 0.595,
+      "driver_safety_belt": 0.476
+     }
+    },
+    {
+     "name": "lowlight",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 23,
+     "seconds": 1.316,
+     "complete": false,
+     "p_fail": 0.22,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.357
+     }
+    }
+   ],
+   "chosen": "base",
+   "p_fail": 0.641,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO"
+   },
+   "ops": [],
+   "spent": 255,
+   "seconds": 11.88
+  },
+  "sample_00027": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.169,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.143,
+      "driver_safety_belt": 1.31
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 174,
+     "seconds": 7.646,
+     "complete": true,
+     "p_fail": 0.93,
+     "wrong": [
+      "driver_phone"
+     ],
+     "margins": {
+      "driver_safety_belt": 0.833,
+      "passenger_codriver": 1.548,
+      "codriver_safety_belt": 1.31,
+      "passenger_rear_seat_left": 1.667,
+      "passenger_rear_left_safety_belt": 3.095,
+      "passenger_rear_seat_right": 2.381,
+      "passenger_rear_right_safety_belt": 4.048,
+      "phone_codriver_seat": 3.214,
+      "colabottle_codriver_seat": 4.524,
+      "colacan_codriver_seat": 7.024,
+      "suitcase": 4.167,
+      "suitcase_location": 0.833,
+      "suitcase_pose": 2.738,
+      "baby_seat": 4.762,
+      "baby_seat_orientation": 2.976,
+      "baby": 1.548
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.93,
+   "budget": 640,
+   "answers": {
+    "driver_phone": null,
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 210,
+   "seconds": 9.05
+  },
+  "sample_00028": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 164,
+     "seconds": 7.065,
+     "complete": false,
+     "p_fail": 0.782,
+     "wrong": [
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_phone": 2.619,
+      "driver_safety_belt": 0.357,
+      "passenger_codriver": 1.548,
+      "codriver_safety_belt": 2.857,
+      "passenger_rear_seat_left": 2.024,
+      "passenger_rear_left_safety_belt": 4.048,
+      "passenger_rear_seat_right": 2.976,
+      "passenger_rear_right_safety_belt": 7.262,
+      "phone_codriver_seat": 4.762,
+      "colabottle_codriver_seat": 5.595,
+      "colacan_codriver_seat": 8.452,
+      "suitcase": 4.286,
+      "suitcase_location": 0.476,
+      "suitcase_pose": 2.381,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "shirt",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 177,
+     "seconds": 7.947,
+     "complete": true,
+     "p_fail": 0.998,
+     "wrong": [
+      "baby",
+      "driver_phone",
+      "driver_safety_belt",
+      "suitcase",
+      "suitcase_location",
+      "suitcase_pose"
+     ],
+     "margins": {
+      "driver_safety_belt": 0.119,
+      "passenger_codriver": 0.714,
+      "codriver_safety_belt": 0.952,
+      "passenger_rear_seat_left": 1.19,
+      "passenger_rear_left_safety_belt": 2.143,
+      "passenger_rear_seat_right": 2.143,
+      "passenger_rear_right_safety_belt": 4.881,
+      "phone_codriver_seat": 2.857,
+      "colabottle_codriver_seat": 4.524,
+      "colacan_codriver_seat": 7.619,
+      "suitcase": 3.571,
+      "suitcase_location": 0.119,
+      "suitcase_pose": 2.5,
+      "baby_seat": 0.119,
+      "baby_seat_orientation": 0.238,
+      "baby": 1.429
+     }
+    }
+   ],
+   "chosen": "shirt",
+   "p_fail": 0.998,
+   "budget": 640,
+   "answers": {
+    "driver_phone": null,
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    }
+   ],
+   "spent": 357,
+   "seconds": 15.26
+  },
+  "sample_00029": {
+   "tried": [
+    {
+     "name": "base",
+     "keys": "driver_phone,driver_safety_belt,suitcase_location,suitcase_pose,baby_seat",
+     "tokens": 168,
+     "seconds": 7.446,
+     "complete": false,
+     "p_fail": 0.0,
+     "wrong": [],
+     "margins": {
+      "driver_phone": 2.5,
+      "driver_safety_belt": 1.19,
+      "passenger_codriver": 1.19,
+      "codriver_safety_belt": 3.214,
+      "passenger_rear_seat_left": 1.548,
+      "passenger_rear_left_safety_belt": 4.167,
+      "passenger_rear_seat_right": 3.214,
+      "passenger_rear_right_safety_belt": 6.905,
+      "phone_codriver_seat": 4.405,
+      "colabottle_codriver_seat": 5.833,
+      "colacan_codriver_seat": 8.095,
+      "suitcase": 0.952,
+      "suitcase_location": 1.071,
+      "suitcase_pose": 0.714,
+      "baby_seat": 0.833
+     }
+    },
+    {
+     "name": "blur2.5",
+     "keys": "driver_phone,driver_safety_belt",
+     "tokens": 20,
+     "seconds": 1.171,
+     "complete": false,
+     "p_fail": 0.88,
+     "wrong": [
+      "driver_safety_belt"
+     ],
+     "margins": {
+      "driver_phone": 2.024,
+      "driver_safety_belt": 0.595
+     }
+    }
+   ],
+   "chosen": "blur2.5",
+   "p_fail": 0.88,
+   "budget": 640,
+   "answers": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES"
+   },
+   "ops": [
+    {
+     "op": "shirt",
+     "only": "WHITE"
+    },
+    {
+     "op": "finish",
+     "blur": 2.5
+    }
+   ],
+   "spent": 204,
+   "seconds": 8.85
+  }
+ }
+}

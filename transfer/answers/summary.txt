@@ -1,0 +1,39 @@
+2026-11-27 20:23 
+qwen25vl3b     strict  failing scenes (failing/testable features): sim 0/0 (0/0) | v1cam 0/0 (0/0) | v1bl 0/0 (0/0) | base 8/30 (12/261) | D 17/30 (25/261) | B 21/30 (31/261) | C 14/30 (19/261)
+qwen25vl3b     lenient failing scenes (failing/testable features): sim 0/0 (0/0) | v1cam 0/0 (0/0) | v1bl 0/0 (0/0) | base 8/30 (12/261) | D 17/30 (25/261) | B 21/30 (31/261) | C 14/30 (19/261)
+2026-11-27 20:27 
+moondream2     strict  failing scenes (failing/testable features): sim 2/30 (2/129) | v1cam 3/30 (3/129) | v1bl 6/30 (6/129) | base 6/30 (6/129) | D 7/30 (7/129) | B 7/30 (9/129) | C 7/30 (7/129)
+moondream2     lenient failing scenes (failing/testable features): sim 2/30 (2/129) | v1cam 3/30 (3/129) | v1bl 6/30 (6/129) | base 6/30 (6/129) | D 7/30 (7/129) | B 7/30 (9/129) | C 7/30 (7/129)
+2026-11-27 20:35 
+qwen25vl7b     strict  failing scenes (failing/testable features): sim 7/30 (7/280) | v1cam 6/30 (7/280) | v1bl 13/30 (24/280) | base 8/30 (12/280) | D 12/30 (16/280) | B 13/30 (18/280) | C 12/30 (17/280)
+qwen25vl7b     lenient failing scenes (failing/testable features): sim 7/30 (7/280) | v1cam 6/30 (7/280) | v1bl 13/30 (24/280) | base 8/30 (12/280) | D 12/30 (16/280) | B 13/30 (18/280) | C 12/30 (17/280)
+2026-11-27 20:42 
+internvl3_8b   strict  failing scenes (failing/testable features): sim 19/30 (29/261) | v1cam 14/30 (24/261) | v1bl 19/30 (38/261) | base 17/30 (32/261) | D 18/30 (36/261) | B 17/30 (34/261) | C 19/30 (36/261)
+internvl3_8b   lenient failing scenes (failing/testable features): sim 19/30 (29/261) | v1cam 14/30 (24/261) | v1bl 19/30 (38/261) | base 17/30 (32/261) | D 18/30 (36/261) | B 17/30 (34/261) | C 19/30 (36/261)
+2026-11-27 20:59 
+smolvlm2_2b    strict  failing scenes (failing/testable features): sim 0/0 (0/0) | v1cam 0/0 (0/0) | v1bl 0/0 (0/0) | base 0/0 (0/0) | D 0/0 (0/0) | B 0/0 (0/0) | C 0/0 (0/0)
+smolvlm2_2b    lenient failing scenes (failing/testable features): sim 0/0 (0/0) | v1cam 0/0 (0/0) | v1bl 0/0 (0/0) | base 0/0 (0/0) | D 0/0 (0/0) | B 0/0 (0/0) | C 0/0 (0/0)
+2026-11-27 21:11 
+llava_ov_7b    strict  failing scenes (failing/testable features): sim 6/30 (8/286) | v1cam 8/30 (10/286) | v1bl 12/30 (16/286) | base 9/30 (16/286) | D 12/30 (22/286) | B 15/30 (27/286) | C 10/30 (18/286)
+llava_ov_7b    lenient failing scenes (failing/testable features): sim 6/30 (8/286) | v1cam 8/30 (10/286) | v1bl 12/30 (16/286) | base 9/30 (16/286) | D 12/30 (22/286) | B 15/30 (27/286) | C 10/30 (18/286)
+2026-11-27 21:19 
+qwen3vl8b      strict  failing scenes (failing/testable features): sim 4/30 (6/292) | v1cam 4/30 (7/292) | v1bl 5/30 (9/292) | base 3/30 (6/292) | D 4/30 (8/292) | B 4/30 (8/292) | C 4/30 (8/292)
+qwen3vl8b      lenient failing scenes (failing/testable features): sim 4/30 (6/292) | v1cam 4/30 (7/292) | v1bl 5/30 (9/292) | base 3/30 (6/292) | D 4/30 (8/292) | B 4/30 (8/292) | C 4/30 (8/292)
+2026-11-27 21:49 
+qwen25vl3b     strict  failing scenes (failing/testable features): sim 11/30 (14/261) | v1cam 8/30 (13/261) | v1bl 17/30 (27/261) | base 8/30 (12/261) | D 17/30 (25/261) | B 21/30 (31/261) | C 14/30 (19/261)
+qwen25vl3b     lenient failing scenes (failing/testable features): sim 11/30 (14/261) | v1cam 8/30 (13/261) | v1bl 17/30 (27/261) | base 8/30 (12/261) | D 17/30 (25/261) | B 21/30 (31/261) | C 14/30 (19/261)
+2026-11-27 21:59 
+idefics3_8b    strict  failing scenes (failing/testable features): sim 13/30 (54/217) | v1cam 16/30 (70/217) | v1bl 19/30 (96/217) | base 19/30 (89/217) | D 20/30 (104/217) | B 19/30 (97/217) | C 20/30 (91/217)
+idefics3_8b    lenient failing scenes (failing/testable features): sim 13/30 (54/217) | v1cam 16/30 (70/217) | v1bl 19/30 (96/217) | base 19/30 (89/217) | D 20/30 (104/217) | B 19/30 (97/217) | C 20/30 (91/217)
+2026-11-27 22:15 
+internvl3_14b  strict  failing scenes (failing/testable features): sim 10/30 (11/258) | v1cam 15/30 (21/258) | v1bl 15/30 (20/258) | base 13/30 (14/258) | D 15/30 (17/258) | B 15/30 (18/258) | C 15/30 (16/258)
+internvl3_14b  lenient failing scenes (failing/testable features): sim 10/30 (11/258) | v1cam 15/30 (21/258) | v1bl 15/30 (20/258) | base 13/30 (14/258) | D 15/30 (17/258) | B 15/30 (18/258) | C 15/30 (16/258)
+2026-11-27 23:08 
+pixtral12b     strict  failing scenes (failing/testable features): sim 7/30 (9/242) | v1cam 8/30 (10/242) | v1bl 10/30 (16/242) | base 9/30 (12/242) | D 11/30 (16/242) | B 14/30 (19/242) | C 11/30 (16/242)
+pixtral12b     lenient failing scenes (failing/testable features): sim 7/30 (9/242) | v1cam 8/30 (10/242) | v1bl 10/30 (16/242) | base 9/30 (12/242) | D 11/30 (16/242) | B 14/30 (19/242) | C 11/30 (16/242)
+2026-11-27 23:13 
+qwen3vl4b      strict  failing scenes (failing/testable features): sim 5/30 (9/232) | v1cam 5/30 (8/232) | v1bl 6/30 (11/232) | base 7/30 (13/232) | D 5/30 (9/232) | B 6/30 (10/232) | C 5/30 (9/232)
+qwen3vl4b      lenient failing scenes (failing/testable features): sim 5/30 (9/232) | v1cam 5/30 (8/232) | v1bl 6/30 (11/232) | base 7/30 (13/232) | D 5/30 (9/232) | B 6/30 (10/232) | C 5/30 (9/232)
+2026-11-27 23:30 
+internvl3_2b   strict  failing scenes (failing/testable features): sim 7/30 (8/279) | v1cam 10/30 (15/279) | v1bl 10/30 (15/279) | base 11/30 (14/279) | D 12/30 (16/279) | B 13/30 (29/279) | C 11/30 (14/279)
+internvl3_2b   lenient failing scenes (failing/testable features): sim 7/30 (8/279) | v1cam 10/30 (15/279) | v1bl 10/30 (15/279) | base 11/30 (14/279) | D 12/30 (16/279) | B 13/30 (29/279) | C 11/30 (14/279)

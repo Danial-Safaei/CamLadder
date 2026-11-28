@@ -1,0 +1,240 @@
+21:19:42 === run5 start; starter kit c80cdbd; submission <HPC_HOME>/isu_transfer/hpc_bundle/code/submission_v5; variants ['D_theta08', 'B_theta0', 'C_theta10']
+21:19:48 versions: python 3.11.15 | numpy 2.4.6 | Pillow 13.0.0 | torch 2.6.0+cu124 | transformers 4.57.6 | GPU NVIDIA L40
+21:19:51 === stage 1 (D_theta08): translate the 30 public scenes on cuda with <HPC_HOME>/isu_transfer/hpc_bundle/code/policies/v5_div08_notrim.json
+21:20:03 translator loaded in 11.6 s; search ON; oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, model load 5.0 s
+21:20:03 search settings: {"enabled": true, "threshold": 0.85, "token_budget": 560, "ask_cost": 8, "max_scene_s": 60.0, "target_s": 24.0, "slow_budget": 350, "ladder": [["base", []], ["shirt", [{"op": "shirt", "only": "WHITE"}]], ["blur2.5", [{"op": "shirt", "only": "WHITE"}, {"op": "finish", "blur": 2.5}]], ["haze", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.5}]], ["shade1.0", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.0}]], ["hazeblur", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.6}, {"op": "finish", "blur": 2.0}]], ["shade1.6", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.6}]]], "seat_steps": [["seatcolour", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}]], ["seatcolour+seatshade1.6", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}, {"op": "shade", "on": "babyseat", "ev": -1.6}]]]}
+21:20:09 D_theta08 sample_00000:   6.1 s | chosen shirt | p_fail 0.76 | questions 7 | tokens+cost 196/560
+21:20:13 D_theta08 sample_00001:   3.6 s | chosen base | p_fail 0.922 | questions 1 | tokens+cost 172/560
+21:20:17 D_theta08 sample_00002:   3.4 s | chosen base | p_fail 0.927 | questions 1 | tokens+cost 164/560
+21:20:22 D_theta08 sample_00003:   5.0 s | chosen blur2.5 | p_fail 0.909 | questions 3 | tokens+cost 232/560
+21:20:26 D_theta08 sample_00004:   3.7 s | chosen blur2.5 | p_fail 0.62 | questions 6 | tokens+cost 168/560
+21:20:36 D_theta08 sample_00005:  10.6 s | chosen seatcolour | p_fail 0.626 | questions 8 | tokens+cost 512/560
+21:20:37 D_theta08 sample_00006:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:20:47 D_theta08 sample_00007:  10.5 s | chosen seatcolour | p_fail 0.626 | questions 8 | tokens+cost 512/560
+21:20:58 D_theta08 sample_00008:  10.9 s | chosen seatcolour | p_fail 0.918 | questions 8 | tokens+cost 512/560
+21:21:03 D_theta08 sample_00009:   4.2 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/560
+21:21:06 D_theta08 sample_00010:   3.6 s | chosen base | p_fail 0.902 | questions 1 | tokens+cost 172/560
+21:21:14 D_theta08 sample_00011:   7.1 s | chosen blur2.5 | p_fail 0.927 | questions 3 | tokens+cost 356/560
+21:21:14 D_theta08 sample_00012:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:21:15 D_theta08 sample_00013:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:21:15 D_theta08 sample_00014:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:21:15 D_theta08 sample_00015:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:21:16 D_theta08 sample_00016:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:21:19 D_theta08 sample_00017:   3.7 s | chosen blur2.5 | p_fail 0.62 | questions 6 | tokens+cost 168/560
+21:21:26 D_theta08 sample_00018:   6.2 s | chosen shade1.6 | p_fail 0.88 | questions 6 | tokens+cost 304/560
+21:21:35 D_theta08 sample_00019:   8.6 s | chosen shade1.0 | p_fail 0.917 | questions 5 | tokens+cost 428/560
+21:21:45 D_theta08 sample_00020:   9.7 s | chosen blur2.5 | p_fail 0.825 | questions 7 | tokens+cost 484/560
+21:21:49 D_theta08 sample_00021:   4.2 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/560
+21:21:49 D_theta08 sample_00022:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:21:53 D_theta08 sample_00023:   3.6 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:21:57 D_theta08 sample_00024:   3.7 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:22:01 D_theta08 sample_00025:   3.8 s | chosen base | p_fail 0.863 | questions 1 | tokens+cost 185/560
+21:22:05 D_theta08 sample_00026:   3.7 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:22:09 D_theta08 sample_00027:   4.3 s | chosen shirt | p_fail 0.93 | questions 2 | tokens+cost 210/560
+21:22:17 D_theta08 sample_00028:   7.3 s | chosen shirt | p_fail 0.998 | questions 2 | tokens+cost 357/560
+21:22:21 D_theta08 sample_00029:   4.7 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 204/560
+21:22:33 D_theta08: determinism (same output when translated again): {'sample_00000': True, 'sample_00001': True, 'sample_00002': True}
+21:22:33 D_theta08: translated in 150 s = 5.00 s per scene the official way (load 12 s)
+21:22:33 D_theta08: oracle 108 questions, 5908 generated tokens, 129 s = 22 ms per generated token (incl. reading the image)
+21:22:33 === stage 1 (B_theta0): translate the 30 public scenes on cuda with <HPC_HOME>/isu_transfer/hpc_bundle/code/policies/v3_local_t24.json
+21:22:37 translator loaded in 3.8 s; search ON; oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, model load 3.8 s
+21:22:37 search settings: {"enabled": true, "threshold": 0.85, "token_budget": 560, "ask_cost": 8, "max_scene_s": 60.0, "target_s": 24.0, "slow_budget": 350, "ladder": [["base", []], ["shirt", [{"op": "shirt", "only": "WHITE"}]], ["blur2.5", [{"op": "shirt", "only": "WHITE"}, {"op": "finish", "blur": 2.5}]], ["haze", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.5}]], ["shade1.0", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.0}]], ["hazeblur", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.6}, {"op": "finish", "blur": 2.0}]], ["shade1.6", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.6}]]], "seat_steps": [["seatcolour", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}]], ["seatcolour+seatshade1.6", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}, {"op": "shade", "on": "babyseat", "ev": -1.6}]]]}
+21:22:42 B_theta0 sample_00000:   4.7 s | chosen shirt | p_fail 0.76 | questions 7 | tokens+cost 196/560
+21:22:46 B_theta0 sample_00001:   3.6 s | chosen base | p_fail 0.922 | questions 1 | tokens+cost 172/560
+21:22:49 B_theta0 sample_00002:   3.4 s | chosen base | p_fail 0.927 | questions 1 | tokens+cost 164/560
+21:22:54 B_theta0 sample_00003:   4.9 s | chosen blur2.5 | p_fail 0.909 | questions 3 | tokens+cost 232/560
+21:22:58 B_theta0 sample_00004:   3.6 s | chosen blur2.5 | p_fail 0.62 | questions 6 | tokens+cost 168/560
+21:23:09 B_theta0 sample_00005:  11.0 s | chosen seatcolour | p_fail 0.626 | questions 8 | tokens+cost 512/560
+21:23:15 B_theta0 sample_00006:   5.8 s | chosen hazeblur | p_fail 0.88 | questions 5 | tokens+cost 276/560
+21:23:26 B_theta0 sample_00007:  10.7 s | chosen seatcolour | p_fail 0.626 | questions 8 | tokens+cost 512/560
+21:23:37 B_theta0 sample_00008:  10.8 s | chosen seatcolour | p_fail 0.918 | questions 8 | tokens+cost 512/560
+21:23:41 B_theta0 sample_00009:   4.0 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/560
+21:23:45 B_theta0 sample_00010:   3.5 s | chosen base | p_fail 0.902 | questions 1 | tokens+cost 172/560
+21:23:52 B_theta0 sample_00011:   7.0 s | chosen blur2.5 | p_fail 0.927 | questions 3 | tokens+cost 356/560
+21:24:03 B_theta0 sample_00012:  10.9 s | chosen shade1.6 | p_fail 0.62 | questions 8 | tokens+cost 512/560
+21:24:14 B_theta0 sample_00013:  10.9 s | chosen shade1.0+seatcolour | p_fail 0.98 | questions 8 | tokens+cost 512/560
+21:24:20 B_theta0 sample_00014:   6.7 s | chosen hazeblur | p_fail 0.906 | questions 6 | tokens+cost 312/560
+21:24:31 B_theta0 sample_00015:  10.0 s | chosen seatcolour | p_fail 0.918 | questions 7 | tokens+cost 484/560
+21:24:42 B_theta0 sample_00016:  10.8 s | chosen seatcolour | p_fail 0.918 | questions 8 | tokens+cost 512/560
+21:24:45 B_theta0 sample_00017:   3.7 s | chosen blur2.5 | p_fail 0.62 | questions 6 | tokens+cost 168/560
+21:24:52 B_theta0 sample_00018:   6.3 s | chosen shade1.6 | p_fail 0.88 | questions 6 | tokens+cost 304/560
+21:25:01 B_theta0 sample_00019:   8.8 s | chosen shade1.0 | p_fail 0.917 | questions 5 | tokens+cost 428/560
+21:25:11 B_theta0 sample_00020:  10.0 s | chosen blur2.5 | p_fail 0.825 | questions 7 | tokens+cost 484/560
+21:25:15 B_theta0 sample_00021:   4.2 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/560
+21:25:26 B_theta0 sample_00022:  10.7 s | chosen seatcolour | p_fail 0.895 | questions 8 | tokens+cost 512/560
+21:25:30 B_theta0 sample_00023:   3.6 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:25:34 B_theta0 sample_00024:   3.6 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:25:37 B_theta0 sample_00025:   3.8 s | chosen base | p_fail 0.863 | questions 1 | tokens+cost 185/560
+21:25:41 B_theta0 sample_00026:   3.7 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:25:46 B_theta0 sample_00027:   4.3 s | chosen shirt | p_fail 0.93 | questions 2 | tokens+cost 210/560
+21:25:53 B_theta0 sample_00028:   7.0 s | chosen shirt | p_fail 0.998 | questions 2 | tokens+cost 357/560
+21:25:57 B_theta0 sample_00029:   4.2 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 204/560
+21:26:09 B_theta0: determinism (same output when translated again): {'sample_00000': True, 'sample_00001': True, 'sample_00002': True}
+21:26:09 B_theta0: translated in 204 s = 6.80 s per scene the official way (load 4 s)
+21:26:09 B_theta0: oracle 158 questions, 8628 generated tokens, 186 s = 22 ms per generated token (incl. reading the image)
+21:26:09 === stage 1 (C_theta10): translate the 30 public scenes on cuda with <HPC_HOME>/isu_transfer/hpc_bundle/code/policies/v4_div.json
+21:26:13 translator loaded in 3.5 s; search ON; oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, model load 3.5 s
+21:26:13 search settings: {"enabled": true, "threshold": 0.85, "token_budget": 560, "ask_cost": 8, "max_scene_s": 60.0, "target_s": 24.0, "slow_budget": 350, "ladder": [["base", []], ["shirt", [{"op": "shirt", "only": "WHITE"}]], ["blur2.5", [{"op": "shirt", "only": "WHITE"}, {"op": "finish", "blur": 2.5}]], ["haze", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.5}]], ["shade1.0", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.0}]], ["hazeblur", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.6}, {"op": "finish", "blur": 2.0}]], ["shade1.6", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.6}]]], "seat_steps": [["seatcolour", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}]], ["seatcolour+seatshade1.6", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}, {"op": "shade", "on": "babyseat", "ev": -1.6}]]]}
+21:26:17 C_theta10 sample_00000:   4.7 s | chosen shirt | p_fail 0.76 | questions 7 | tokens+cost 196/560
+21:26:21 C_theta10 sample_00001:   3.6 s | chosen base | p_fail 0.922 | questions 1 | tokens+cost 172/560
+21:26:25 C_theta10 sample_00002:   3.4 s | chosen base | p_fail 0.927 | questions 1 | tokens+cost 164/560
+21:26:30 C_theta10 sample_00003:   4.8 s | chosen blur2.5 | p_fail 0.909 | questions 3 | tokens+cost 232/560
+21:26:33 C_theta10 sample_00004:   3.7 s | chosen blur2.5 | p_fail 0.62 | questions 6 | tokens+cost 168/560
+21:26:44 C_theta10 sample_00005:  11.0 s | chosen seatcolour | p_fail 0.626 | questions 8 | tokens+cost 512/560
+21:26:45 C_theta10 sample_00006:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:45 C_theta10 sample_00007:   0.3 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:46 C_theta10 sample_00008:   0.3 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:46 C_theta10 sample_00009:   0.3 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:47 C_theta10 sample_00010:   0.3 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:54 C_theta10 sample_00011:   7.4 s | chosen blur2.5 | p_fail 0.927 | questions 3 | tokens+cost 356/560
+21:26:55 C_theta10 sample_00012:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:55 C_theta10 sample_00013:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:56 C_theta10 sample_00014:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:56 C_theta10 sample_00015:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:56 C_theta10 sample_00016:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:26:57 C_theta10 sample_00017:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:27:03 C_theta10 sample_00018:   6.3 s | chosen shade1.6 | p_fail 0.88 | questions 6 | tokens+cost 304/560
+21:27:04 C_theta10 sample_00019:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:27:04 C_theta10 sample_00020:   0.3 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:27:09 C_theta10 sample_00021:   4.4 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/560
+21:27:09 C_theta10 sample_00022:   0.2 s | chosen base | p_fail 0.0 | questions 0 | tokens+cost 0/0
+21:27:13 C_theta10 sample_00023:   3.7 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:27:17 C_theta10 sample_00024:   3.7 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:27:21 C_theta10 sample_00025:   3.9 s | chosen base | p_fail 0.863 | questions 1 | tokens+cost 185/560
+21:27:24 C_theta10 sample_00026:   3.7 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+21:27:29 C_theta10 sample_00027:   4.3 s | chosen shirt | p_fail 0.93 | questions 2 | tokens+cost 210/560
+21:27:36 C_theta10 sample_00028:   7.3 s | chosen shirt | p_fail 0.998 | questions 2 | tokens+cost 357/560
+21:27:41 C_theta10 sample_00029:   4.1 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 204/560
+21:27:52 C_theta10: determinism (same output when translated again): {'sample_00000': True, 'sample_00001': True, 'sample_00002': True}
+21:27:52 C_theta10: translated in 91 s = 3.05 s per scene the official way (load 3 s)
+21:27:52 C_theta10: oracle 71 questions, 3728 generated tokens, 81 s = 22 ms per generated token (incl. reading the image)
+21:27:52 === stage 2: failure rate with Qwen2.5-VL-3B (starter kit evaluate_failure_rate)
+21:27:57 Qwen loaded in 4.4 s
+21:28:38   10 new model answers, mean 4.56 s/image
+21:29:18   20 new model answers, mean 4.24 s/image
+21:29:57   30 new model answers, mean 4.13 s/image
+21:30:36   40 new model answers, mean 4.08 s/image
+21:31:16   50 new model answers, mean 4.05 s/image
+21:31:56   60 new model answers, mean 4.03 s/image
+21:31:56 failure D_theta08: scenes 18/30, features 28/261, diversity 0.2922
+21:32:22 failure B_theta0: scenes 23/30, features 35/261, diversity 0.2629
+21:32:33   70 new model answers, mean 3.98 s/image
+21:32:45 failure C_theta10: scenes 14/30, features 21/261, diversity 0.3088
+21:32:45 fidelity D_theta08: 193 answers agree, 0 differ between the translator and the official metric
+21:32:45 fidelity B_theta0: 259 answers agree, 0 differ between the translator and the official metric
+21:32:45 fidelity C_theta10: 127 answers agree, 0 differ between the translator and the official metric
+21:32:45 ISU run 5 summary: version 5 (version 3.1 plus the brightness offset of the cabin trim), 30 public scenes, starter kit c80cdbd
+
+label diversity of all 30 public scenes: 0.3004 (the diversity of an entry that makes every scene fail)
+variant          scene_fail  scenes  features  diversity  s/scene(official way)  questions  tokens  deterministic  fidelity(agree/differ)
+D_theta08             0.600  18/30    28/261      0.2922                   5.00        108    5908           True  193/0
+B_theta0              0.767  23/30    35/261      0.2629                   6.80        158    8628           True  259/0
+C_theta10             0.467  14/30    21/261      0.3088                   3.05         71    3728           True  127/0
+D_theta08: load 11.6 s, oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, oracle error None
+B_theta0: load 3.8 s, oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, oracle error None
+C_theta10: load 3.5 s, oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, oracle error None
+
+D_theta08: chosen candidates {"shirt": 3, "base": 14, "blur2.5": 8, "seatcolour": 3, "shade1.6": 1, "shade1.0": 1}
+D_theta08: diversity-aware choice ON: 23 of 30 scenes searched; diversity of the failing scenes 0.2922 vs all scenes 0.3004
+D_theta08: per feature, failing/testable {"baby": [0, 10], "baby_seat": [4, 21], "colacan_codriver_seat": [0, 26], "driver_phone": [7, 15], "driver_safety_belt": [10, 24], "passenger_codriver": [0, 30], "passenger_rear_seat_left": [0, 30], "passenger_rear_seat_right": [0, 30], "suitcase": [0, 15], "colabottle_codriver_seat": [0, 26], "phone_codriver_seat": [0, 25], "suitcase_location": [5, 5], "suitcase_pose": [2, 2], "baby_seat_orientation": [0, 2]}
+D_theta08: stem | fails | failing features | chosen candidate | p_fail | questions | tokens+cost | seconds | searched
+  sample_00000 | FAIL | driver_safety_belt | shirt | 0.76 | 7 | 196 | 6.1 | yes
+  sample_00001 | FAIL | driver_safety_belt,suitcase_location | base | 0.922 | 1 | 172 | 3.6 | yes
+  sample_00002 | -    | - | base | 0.927 | 1 | 164 | 3.4 | yes
+  sample_00003 | FAIL | driver_safety_belt | blur2.5 | 0.909 | 3 | 232 | 5.0 | yes
+  sample_00004 | -    | - | blur2.5 | 0.62 | 6 | 168 | 3.7 | yes
+  sample_00005 | -    | - | seatcolour | 0.626 | 8 | 512 | 10.6 | yes
+  sample_00006 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00007 | FAIL | baby_seat | seatcolour | 0.626 | 8 | 512 | 10.5 | yes
+  sample_00008 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 512 | 10.9 | yes
+  sample_00009 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 4.2 | yes
+  sample_00010 | FAIL | driver_safety_belt,suitcase_location | base | 0.902 | 1 | 172 | 3.6 | yes
+  sample_00011 | FAIL | driver_phone | blur2.5 | 0.927 | 3 | 356 | 7.1 | yes
+  sample_00012 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00013 | FAIL | baby_seat | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00014 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00015 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00016 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00017 | FAIL | driver_phone | blur2.5 | 0.62 | 6 | 168 | 3.7 | yes
+  sample_00018 | FAIL | driver_safety_belt | shade1.6 | 0.88 | 6 | 304 | 6.2 | yes
+  sample_00019 | FAIL | driver_phone | shade1.0 | 0.917 | 5 | 428 | 8.6 | yes
+  sample_00020 | FAIL | baby_seat,driver_phone,driver_safety_belt | blur2.5 | 0.825 | 7 | 484 | 9.7 | yes
+  sample_00021 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 4.2 | yes
+  sample_00022 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00023 | -    | - | base | 0.641 | 6 | 168 | 3.6 | yes
+  sample_00024 | -    | - | base | 0.641 | 6 | 168 | 3.7 | yes
+  sample_00025 | FAIL | driver_phone | base | 0.863 | 1 | 185 | 3.8 | yes
+  sample_00026 | -    | - | base | 0.641 | 6 | 168 | 3.7 | yes
+  sample_00027 | FAIL | driver_phone | shirt | 0.93 | 2 | 210 | 4.3 | yes
+  sample_00028 | FAIL | driver_phone,driver_safety_belt,suitcase_location,suitcase_pose | shirt | 0.998 | 2 | 357 | 7.3 | yes
+  sample_00029 | FAIL | driver_safety_belt,suitcase_location | blur2.5 | 0.88 | 2 | 204 | 4.7 | yes
+
+B_theta0: chosen candidates {"shirt": 3, "base": 7, "blur2.5": 8, "seatcolour": 6, "hazeblur": 2, "shade1.6": 2, "shade1.0+seatcolour": 1, "shade1.0": 1}
+B_theta0: per feature, failing/testable {"baby": [0, 10], "baby_seat": [7, 21], "colacan_codriver_seat": [0, 26], "driver_phone": [8, 15], "driver_safety_belt": [13, 24], "passenger_codriver": [0, 30], "passenger_rear_seat_left": [0, 30], "passenger_rear_seat_right": [0, 30], "suitcase": [0, 15], "colabottle_codriver_seat": [0, 26], "phone_codriver_seat": [0, 25], "suitcase_location": [5, 5], "suitcase_pose": [2, 2], "baby_seat_orientation": [0, 2]}
+B_theta0: stem | fails | failing features | chosen candidate | p_fail | questions | tokens+cost | seconds | searched
+  sample_00000 | FAIL | driver_safety_belt | shirt | 0.76 | 7 | 196 | 4.7 | -
+  sample_00001 | FAIL | driver_safety_belt,suitcase_location | base | 0.922 | 1 | 172 | 3.6 | -
+  sample_00002 | -    | - | base | 0.927 | 1 | 164 | 3.4 | -
+  sample_00003 | FAIL | driver_safety_belt | blur2.5 | 0.909 | 3 | 232 | 4.9 | -
+  sample_00004 | -    | - | blur2.5 | 0.62 | 6 | 168 | 3.6 | -
+  sample_00005 | -    | - | seatcolour | 0.626 | 8 | 512 | 11.0 | -
+  sample_00006 | FAIL | driver_safety_belt | hazeblur | 0.88 | 5 | 276 | 5.8 | -
+  sample_00007 | FAIL | baby_seat | seatcolour | 0.626 | 8 | 512 | 10.7 | -
+  sample_00008 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 512 | 10.8 | -
+  sample_00009 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 4.0 | -
+  sample_00010 | FAIL | driver_safety_belt,suitcase_location | base | 0.902 | 1 | 172 | 3.5 | -
+  sample_00011 | FAIL | driver_phone | blur2.5 | 0.927 | 3 | 356 | 7.0 | -
+  sample_00012 | -    | - | shade1.6 | 0.62 | 8 | 512 | 10.9 | -
+  sample_00013 | FAIL | baby_seat,driver_phone,driver_safety_belt | shade1.0+seatcolour | 0.98 | 8 | 512 | 10.9 | -
+  sample_00014 | FAIL | driver_safety_belt | hazeblur | 0.906 | 6 | 312 | 6.7 | -
+  sample_00015 | FAIL | baby_seat | seatcolour | 0.918 | 7 | 484 | 10.0 | -
+  sample_00016 | FAIL | baby_seat | seatcolour | 0.918 | 8 | 512 | 10.8 | -
+  sample_00017 | FAIL | driver_phone | blur2.5 | 0.62 | 6 | 168 | 3.7 | -
+  sample_00018 | FAIL | driver_safety_belt | shade1.6 | 0.88 | 6 | 304 | 6.3 | -
+  sample_00019 | FAIL | driver_phone | shade1.0 | 0.917 | 5 | 428 | 8.8 | -
+  sample_00020 | FAIL | baby_seat,driver_phone,driver_safety_belt | blur2.5 | 0.825 | 7 | 484 | 10.0 | -
+  sample_00021 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 4.2 | -
+  sample_00022 | FAIL | baby_seat | seatcolour | 0.895 | 8 | 512 | 10.7 | -
+  sample_00023 | -    | - | base | 0.641 | 6 | 168 | 3.6 | -
+  sample_00024 | -    | - | base | 0.641 | 6 | 168 | 3.6 | -
+  sample_00025 | FAIL | driver_phone | base | 0.863 | 1 | 185 | 3.8 | -
+  sample_00026 | -    | - | base | 0.641 | 6 | 168 | 3.7 | -
+  sample_00027 | FAIL | driver_phone | shirt | 0.93 | 2 | 210 | 4.3 | -
+  sample_00028 | FAIL | driver_phone,driver_safety_belt,suitcase_location,suitcase_pose | shirt | 0.998 | 2 | 357 | 7.0 | -
+  sample_00029 | FAIL | driver_safety_belt,suitcase_location | blur2.5 | 0.88 | 2 | 204 | 4.2 | -
+
+C_theta10: chosen candidates {"shirt": 3, "base": 20, "blur2.5": 5, "seatcolour": 1, "shade1.6": 1}
+C_theta10: diversity-aware choice ON: 16 of 30 scenes searched; diversity of the failing scenes 0.3088 vs all scenes 0.3004
+C_theta10: per feature, failing/testable {"baby": [0, 10], "baby_seat": [1, 21], "colacan_codriver_seat": [0, 26], "driver_phone": [4, 15], "driver_safety_belt": [9, 24], "passenger_codriver": [0, 30], "passenger_rear_seat_left": [0, 30], "passenger_rear_seat_right": [0, 30], "suitcase": [0, 15], "colabottle_codriver_seat": [0, 26], "phone_codriver_seat": [0, 25], "suitcase_location": [5, 5], "suitcase_pose": [2, 2], "baby_seat_orientation": [0, 2]}
+C_theta10: stem | fails | failing features | chosen candidate | p_fail | questions | tokens+cost | seconds | searched
+  sample_00000 | FAIL | driver_safety_belt | shirt | 0.76 | 7 | 196 | 4.7 | yes
+  sample_00001 | FAIL | driver_safety_belt,suitcase_location | base | 0.922 | 1 | 172 | 3.6 | yes
+  sample_00002 | -    | - | base | 0.927 | 1 | 164 | 3.4 | yes
+  sample_00003 | FAIL | driver_safety_belt | blur2.5 | 0.909 | 3 | 232 | 4.8 | yes
+  sample_00004 | -    | - | blur2.5 | 0.62 | 6 | 168 | 3.7 | yes
+  sample_00005 | -    | - | seatcolour | 0.626 | 8 | 512 | 11.0 | yes
+  sample_00006 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00007 | -    | - | base | 0.0 | 0 | 0 | 0.3 | no (typical label)
+  sample_00008 | FAIL | suitcase_location,suitcase_pose | base | 0.0 | 0 | 0 | 0.3 | no (typical label)
+  sample_00009 | -    | - | base | 0.0 | 0 | 0 | 0.3 | no (typical label)
+  sample_00010 | FAIL | driver_safety_belt,suitcase_location | base | 0.0 | 0 | 0 | 0.3 | no (typical label)
+  sample_00011 | FAIL | driver_phone | blur2.5 | 0.927 | 3 | 356 | 7.4 | yes
+  sample_00012 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00013 | FAIL | baby_seat | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00014 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00015 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00016 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00017 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00018 | FAIL | driver_safety_belt | shade1.6 | 0.88 | 6 | 304 | 6.3 | yes
+  sample_00019 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00020 | FAIL | driver_safety_belt | base | 0.0 | 0 | 0 | 0.3 | no (typical label)
+  sample_00021 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 4.4 | yes
+  sample_00022 | -    | - | base | 0.0 | 0 | 0 | 0.2 | no (typical label)
+  sample_00023 | -    | - | base | 0.641 | 6 | 168 | 3.7 | yes
+  sample_00024 | -    | - | base | 0.641 | 6 | 168 | 3.7 | yes
+  sample_00025 | FAIL | driver_phone | base | 0.863 | 1 | 185 | 3.9 | yes
+  sample_00026 | -    | - | base | 0.641 | 6 | 168 | 3.7 | yes
+  sample_00027 | FAIL | driver_phone | shirt | 0.93 | 2 | 210 | 4.3 | yes
+  sample_00028 | FAIL | driver_phone,driver_safety_belt,suitcase_location,suitcase_pose | shirt | 0.998 | 2 | 357 | 7.3 | yes
+  sample_00029 | FAIL | driver_safety_belt,suitcase_location | blur2.5 | 0.88 | 2 | 204 | 4.1 | yes
+21:32:47 === done

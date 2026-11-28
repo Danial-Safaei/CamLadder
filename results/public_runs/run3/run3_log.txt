@@ -1,0 +1,167 @@
+08:46:28 === run3 start; starter kit c80cdbd; submission C:\isu_work\code3\submission_v3; variants ['v3_local', 'v3_global']
+08:46:49 versions: python 3.11.18 | numpy 2.4.6 | Pillow 13.0.0 | torch 2.6.0+cu124 | transformers 4.57.6 | GPU NVIDIA RTX 4000 Ada Generation
+08:46:49 answers re-used from C:\isu_work\runs\run2\answers_cache.json (542)
+08:46:49 answers re-used from C:\isu_work\runs\run1\answers_cache.json (219)
+08:46:55 === stage 1 (v3_local): translate the 30 public scenes on cuda with C:\isu_work\code3\policies\v3_local.json
+08:47:05 translator loaded in 10.2 s; search ON; oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, model load 5.9 s
+08:47:05 search settings: {"enabled": true, "threshold": 0.85, "token_budget": 560, "ask_cost": 8, "max_scene_s": 25.0, "target_s": 1000000000.0, "slow_budget": 350, "ladder": [["base", []], ["shirt", [{"op": "shirt", "only": "WHITE"}]], ["blur2.5", [{"op": "shirt", "only": "WHITE"}, {"op": "finish", "blur": 2.5}]], ["haze", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.5}]], ["shade1.0", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.0}]], ["hazeblur", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.6}, {"op": "finish", "blur": 2.0}]], ["shade1.6", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.6}]]], "seat_steps": [["seatcolour", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}]], ["seatcolour+seatshade1.6", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}, {"op": "shade", "on": "babyseat", "ev": -1.6}]]]}
+08:47:16 v3_local sample_00000:  10.7 s | chosen shirt | p_fail 0.76 | questions 7 | tokens+cost 196/560
+08:47:24 v3_local sample_00001:   7.5 s | chosen base | p_fail 0.922 | questions 1 | tokens+cost 172/560
+08:47:31 v3_local sample_00002:   7.2 s | chosen base | p_fail 0.927 | questions 1 | tokens+cost 164/560
+08:47:47 v3_local sample_00003:  16.6 s | chosen shirt | p_fail 0.888 | questions 3 | tokens+cost 376/560
+08:47:55 v3_local sample_00004:   7.9 s | chosen blur2.5 | p_fail 0.62 | questions 6 | tokens+cost 168/560
+08:48:19 v3_local sample_00005:  23.7 s | chosen seatcolour | p_fail 0.626 | questions 8 | tokens+cost 512/560
+08:48:32 v3_local sample_00006:  12.9 s | chosen hazeblur | p_fail 0.88 | questions 5 | tokens+cost 276/560
+08:48:44 v3_local sample_00007:  11.8 s | chosen haze | p_fail 0.906 | questions 4 | tokens+cost 256/560
+08:49:08 v3_local sample_00008:  23.5 s | chosen seatcolour | p_fail 0.918 | questions 8 | tokens+cost 512/560
+08:49:17 v3_local sample_00009:   8.8 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/560
+08:49:24 v3_local sample_00010:   7.7 s | chosen base | p_fail 0.902 | questions 1 | tokens+cost 172/560
+08:49:40 v3_local sample_00011:  15.1 s | chosen blur2.5 | p_fail 0.927 | questions 3 | tokens+cost 356/560
+08:50:03 v3_local sample_00012:  23.0 s | chosen shade1.6 | p_fail 0.62 | questions 8 | tokens+cost 512/560
+08:50:26 v3_local sample_00013:  23.3 s | chosen shade1.0+seatcolour | p_fail 0.98 | questions 8 | tokens+cost 512/560
+08:50:41 v3_local sample_00014:  14.3 s | chosen hazeblur | p_fail 0.906 | questions 6 | tokens+cost 312/560
+08:51:02 v3_local sample_00015:  21.0 s | chosen seatcolour | p_fail 0.918 | questions 7 | tokens+cost 484/560
+08:51:24 v3_local sample_00016:  22.3 s | chosen seatcolour | p_fail 0.918 | questions 8 | tokens+cost 512/560
+08:51:32 v3_local sample_00017:   7.8 s | chosen blur2.5 | p_fail 0.62 | questions 6 | tokens+cost 168/560
+08:51:45 v3_local sample_00018:  13.2 s | chosen shade1.6 | p_fail 0.88 | questions 6 | tokens+cost 304/560
+08:52:04 v3_local sample_00019:  18.4 s | chosen shade1.0 | p_fail 0.917 | questions 5 | tokens+cost 428/560
+08:52:25 v3_local sample_00020:  21.5 s | chosen blur2.5 | p_fail 0.825 | questions 7 | tokens+cost 484/560
+08:52:34 v3_local sample_00021:   8.9 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/560
+08:52:58 v3_local sample_00022:  23.4 s | chosen seatcolour | p_fail 0.918 | questions 8 | tokens+cost 515/560
+08:53:06 v3_local sample_00023:   7.8 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+08:53:14 v3_local sample_00024:   7.9 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+08:53:22 v3_local sample_00025:   7.8 s | chosen base | p_fail 0.863 | questions 1 | tokens+cost 185/560
+08:53:30 v3_local sample_00026:   8.1 s | chosen base | p_fail 0.641 | questions 6 | tokens+cost 168/560
+08:53:39 v3_local sample_00027:   9.0 s | chosen shirt | p_fail 0.93 | questions 2 | tokens+cost 210/560
+08:53:54 v3_local sample_00028:  15.3 s | chosen shirt | p_fail 0.998 | questions 2 | tokens+cost 357/560
+08:54:04 v3_local sample_00029:   9.3 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 204/560
+08:54:29 v3_local: determinism (same output when translated again): {'sample_00000': True, 'sample_00001': True, 'sample_00002': True}
+08:54:29 v3_local: translated in 429 s = 14.29 s per scene the official way (load 10 s)
+08:54:29 v3_local: oracle 154 questions, 8551 generated tokens, 411 s = 48 ms per generated token (incl. reading the image)
+08:54:30 === stage 1 (v3_global): translate the 30 public scenes on cuda with C:\isu_work\code3\policies\v3_global.json
+08:54:34 translator loaded in 4.6 s; search ON; oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, model load 4.6 s
+08:54:34 search settings: {"enabled": true, "threshold": 0.85, "token_budget": 640, "ask_cost": 8, "max_scene_s": 25.0, "target_s": 1000000000.0, "slow_budget": 350, "ladder": [["base", []], ["shirt", [{"op": "shirt", "only": "WHITE"}]], ["blur2.5", [{"op": "shirt", "only": "WHITE"}, {"op": "finish", "blur": 2.5}]], ["haze", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.5}]], ["shade1.0", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.0}]], ["hazeblur", [{"op": "shirt", "only": "WHITE"}, {"op": "haze", "on": "driver", "amount": 0.6}, {"op": "finish", "blur": 2.0}]], ["shade1.6", [{"op": "shirt", "only": "WHITE"}, {"op": "shade", "on": "driver", "ev": -1.6}]], ["warm", [{"op": "shirt", "only": "WHITE"}, {"op": "temperature", "warm": 0.8}]], ["cool", [{"op": "shirt", "only": "WHITE"}, {"op": "temperature", "warm": -0.8}]], ["lowlight", [{"op": "shirt", "only": "WHITE"}, {"op": "lowlight", "ev": -1.6}]]], "seat_steps": [["seatcolour", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}]], ["seatcolour+seatshade1.6", [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}, {"op": "shade", "on": "babyseat", "ev": -1.6}]]]}
+08:54:48 v3_global sample_00000:  14.3 s | chosen shirt | p_fail 0.76 | questions 10 | tokens+cost 280/640
+08:54:56 v3_global sample_00001:   7.7 s | chosen base | p_fail 0.922 | questions 1 | tokens+cost 172/640
+08:55:04 v3_global sample_00002:   7.3 s | chosen base | p_fail 0.927 | questions 1 | tokens+cost 164/640
+08:55:21 v3_global sample_00003:  16.8 s | chosen shirt | p_fail 0.888 | questions 3 | tokens+cost 376/640
+08:55:33 v3_global sample_00004:  12.0 s | chosen blur2.5 | p_fail 0.62 | questions 9 | tokens+cost 255/640
+08:55:52 v3_global sample_00005:  19.3 s | chosen lowlight | p_fail 0.906 | questions 10 | tokens+cost 427/640
+08:56:04 v3_global sample_00006:  12.4 s | chosen hazeblur | p_fail 0.88 | questions 5 | tokens+cost 276/640
+08:56:16 v3_global sample_00007:  11.9 s | chosen haze | p_fail 0.906 | questions 4 | tokens+cost 256/640
+08:56:44 v3_global sample_00008:  27.3 s | chosen seatcolour | p_fail 0.918 | questions 11 | tokens+cost 599/640
+08:56:53 v3_global sample_00009:   8.7 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/640
+08:57:00 v3_global sample_00010:   7.3 s | chosen base | p_fail 0.902 | questions 1 | tokens+cost 172/640
+08:57:15 v3_global sample_00011:  15.2 s | chosen blur2.5 | p_fail 0.927 | questions 3 | tokens+cost 356/640
+08:57:35 v3_global sample_00012:  19.5 s | chosen lowlight | p_fail 0.954 | questions 10 | tokens+cost 427/640
+08:57:54 v3_global sample_00013:  19.1 s | chosen lowlight | p_fail 0.954 | questions 10 | tokens+cost 427/640
+08:58:08 v3_global sample_00014:  14.3 s | chosen hazeblur | p_fail 0.906 | questions 6 | tokens+cost 312/640
+08:58:34 v3_global sample_00015:  25.1 s | chosen seatcolour | p_fail 0.918 | questions 10 | tokens+cost 571/640
+08:58:55 v3_global sample_00016:  20.9 s | chosen lowlight | p_fail 0.906 | questions 10 | tokens+cost 427/640
+08:59:07 v3_global sample_00017:  12.4 s | chosen lowlight | p_fail 0.954 | questions 9 | tokens+cost 255/640
+08:59:21 v3_global sample_00018:  13.8 s | chosen shade1.6 | p_fail 0.88 | questions 6 | tokens+cost 304/640
+08:59:40 v3_global sample_00019:  18.9 s | chosen shade1.0 | p_fail 0.917 | questions 5 | tokens+cost 428/640
+09:00:06 v3_global sample_00020:  25.7 s | chosen blur2.5 | p_fail 0.825 | questions 10 | tokens+cost 571/640
+09:00:15 v3_global sample_00021:   9.3 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 200/640
+09:00:36 v3_global sample_00022:  20.5 s | chosen lowlight | p_fail 0.906 | questions 10 | tokens+cost 427/640
+09:00:48 v3_global sample_00023:  12.2 s | chosen base | p_fail 0.641 | questions 9 | tokens+cost 255/640
+09:01:01 v3_global sample_00024:  12.7 s | chosen base | p_fail 0.641 | questions 9 | tokens+cost 255/640
+09:01:09 v3_global sample_00025:   8.2 s | chosen base | p_fail 0.863 | questions 1 | tokens+cost 185/640
+09:01:21 v3_global sample_00026:  12.2 s | chosen base | p_fail 0.641 | questions 9 | tokens+cost 255/640
+09:01:31 v3_global sample_00027:   9.4 s | chosen shirt | p_fail 0.93 | questions 2 | tokens+cost 210/640
+09:01:46 v3_global sample_00028:  15.6 s | chosen shirt | p_fail 0.998 | questions 2 | tokens+cost 357/640
+09:01:55 v3_global sample_00029:   9.2 s | chosen blur2.5 | p_fail 0.88 | questions 2 | tokens+cost 204/640
+09:02:25 v3_global: determinism (same output when translated again): {'sample_00000': True, 'sample_00001': True, 'sample_00002': True}
+09:02:25 v3_global: translated in 446 s = 14.87 s per scene the official way (load 5 s)
+09:02:25 v3_global: oracle 194 questions, 8667 generated tokens, 431 s = 50 ms per generated token (incl. reading the image)
+09:02:25 === stage 2: failure rate with Qwen2.5-VL-3B (starter kit evaluate_failure_rate)
+09:02:31 Qwen loaded in 4.6 s
+09:02:55 failure v3_local: scenes 25/30, features 43/268, diversity 0.2902
+09:03:50 failure v3_global: scenes 27/30, features 44/268, diversity 0.2837
+09:03:50 fidelity v3_local: 259 answers agree, 0 differ between the translator and the official metric
+09:03:50 fidelity v3_global: 207 answers agree, 0 differ between the translator and the official metric
+09:03:50 === stage 4: realism (starter kit evaluate_public_realism) and SAM structure
+09:04:39 realism v3_local: {"correlation_coefficient": 0.7847, "exact_match": 0.0, "fid": 130.4548, "fractal_dimension_similarity": 0.9944, "glcm_texture_distance": 7.1292, "histogram_intersection": 0.8954, "inception_score_mean": 1.2745, "kid_mean": 0.102, "kl_divergence": 0.0521, "lbp_histogram_similarity": 0.8879, "mse": 2029.2575, "normalized_mutual_information": 0.1364, "psnr": 15.0853, "ssim": 0.5466, "vgg_perceptual_distance": 0.5628, "wasserstein_distance": 6.3643}
+09:05:25 realism v3_global: {"correlation_coefficient": 0.7826, "exact_match": 0.0, "fid": 139.0732, "fractal_dimension_similarity": 0.9933, "glcm_texture_distance": 10.5506, "histogram_intersection": 0.82, "inception_score_mean": 1.462, "kid_mean": 0.1027, "kl_divergence": 0.2241, "lbp_histogram_similarity": 0.8822, "mse": 2846.4693, "normalized_mutual_information": 0.1334, "psnr": 14.1422, "ssim": 0.5276, "vgg_perceptual_distance": 0.5467, "wasserstein_distance": 17.3462}
+09:08:16 SAM v3_local: done
+09:11:03 SAM v3_global: done
+09:11:03 ISU run 3 summary: version 3 (search with Qwen2.5-VL-3B in the loop), 30 public scenes, starter kit c80cdbd
+
+variant          scene_fail  scenes  features  diversity  s/scene(official way)  questions  tokens  deterministic  fidelity(agree/differ)
+v3_local              0.833  25/30    43/268      0.2902                  14.29        154    8551           True  259/0
+v3_global             0.900  27/30    44/268      0.2837                  14.87        194    8667           True  207/0
+v3_local: load 10.2 s, oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, oracle error None
+v3_global: load 4.6 s, oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, oracle error None
+realism v3_local: {"correlation_coefficient": 0.7847, "exact_match": 0.0, "fid": 130.4548, "fractal_dimension_similarity": 0.9944, "glcm_texture_distance": 7.1292, "histogram_intersection": 0.8954, "inception_score_mean": 1.2745, "kid_mean": 0.102, "kl_divergence": 0.0521, "lbp_histogram_similarity": 0.8879, "mse": 2029.2575, "normalized_mutual_information": 0.1364, "psnr": 15.0853, "ssim": 0.5466, "vgg_perceptual_distance": 0.5628, "wasserstein_distance": 6.3643}
+SAM v3_local: {"partition": {"adjusted_rand": 0.4890499069246513, "normalized_mutual_info": 0.7337009187031608, "matched_iou": 0.6563769929044949, "symmetric_region_covering": 0.6616744166349112, "boundary_f1": 0.7344501978074168}, "semantic_segmentation_score": 0.3436}
+realism v3_global: {"correlation_coefficient": 0.7826, "exact_match": 0.0, "fid": 139.0732, "fractal_dimension_similarity": 0.9933, "glcm_texture_distance": 10.5506, "histogram_intersection": 0.82, "inception_score_mean": 1.462, "kid_mean": 0.1027, "kl_divergence": 0.2241, "lbp_histogram_similarity": 0.8822, "mse": 2846.4693, "normalized_mutual_information": 0.1334, "psnr": 14.1422, "ssim": 0.5276, "vgg_perceptual_distance": 0.5467, "wasserstein_distance": 17.3462}
+SAM v3_global: {"partition": {"adjusted_rand": 0.45779743363479797, "normalized_mutual_info": 0.7142981241484503, "matched_iou": 0.6339332114848745, "symmetric_region_covering": 0.6361340384787018, "boundary_f1": 0.7085934912919506}, "semantic_segmentation_score": 0.3661}
+
+v3_local: chosen candidates {"shirt": 4, "base": 7, "blur2.5": 7, "seatcolour": 5, "hazeblur": 2, "haze": 1, "shade1.6": 2, "shade1.0+seatcolour": 1, "shade1.0": 1}
+v3_local: per feature, failing/testable {"baby": [0, 9], "baby_seat": [6, 21], "colacan_codriver_seat": [0, 26], "driver_phone": [9, 16], "driver_safety_belt": [15, 25], "passenger_codriver": [0, 30], "passenger_rear_seat_left": [0, 30], "passenger_rear_seat_right": [0, 30], "suitcase": [0, 15], "colabottle_codriver_seat": [0, 26], "phone_codriver_seat": [0, 25], "suitcase_location": [8, 8], "suitcase_pose": [5, 5], "baby_seat_orientation": [0, 2]}
+v3_local: stem | fails | failing features | chosen candidate | p_fail | questions | tokens+cost | seconds
+  sample_00000 | FAIL | driver_safety_belt | shirt | 0.76 | 7 | 196 | 10.7
+  sample_00001 | FAIL | driver_safety_belt,suitcase_location | base | 0.922 | 1 | 172 | 7.5
+  sample_00002 | FAIL | suitcase_location,suitcase_pose | base | 0.927 | 1 | 164 | 7.2
+  sample_00003 | FAIL | driver_safety_belt | shirt | 0.888 | 3 | 376 | 16.6
+  sample_00004 | -    | - | blur2.5 | 0.62 | 6 | 168 | 7.9
+  sample_00005 | -    | - | seatcolour | 0.626 | 8 | 512 | 23.7
+  sample_00006 | FAIL | driver_safety_belt | hazeblur | 0.88 | 5 | 276 | 12.9
+  sample_00007 | FAIL | driver_safety_belt | haze | 0.906 | 4 | 256 | 11.8
+  sample_00008 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 512 | 23.5
+  sample_00009 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 8.8
+  sample_00010 | FAIL | driver_safety_belt,suitcase_location | base | 0.902 | 1 | 172 | 7.7
+  sample_00011 | FAIL | driver_phone | blur2.5 | 0.927 | 3 | 356 | 15.1
+  sample_00012 | -    | - | shade1.6 | 0.62 | 8 | 512 | 23.0
+  sample_00013 | FAIL | baby_seat,driver_phone,driver_safety_belt | shade1.0+seatcolour | 0.98 | 8 | 512 | 23.3
+  sample_00014 | FAIL | driver_safety_belt | hazeblur | 0.906 | 6 | 312 | 14.3
+  sample_00015 | FAIL | baby_seat,driver_phone | seatcolour | 0.918 | 7 | 484 | 21.0
+  sample_00016 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 512 | 22.3
+  sample_00017 | FAIL | driver_phone | blur2.5 | 0.62 | 6 | 168 | 7.8
+  sample_00018 | FAIL | driver_safety_belt | shade1.6 | 0.88 | 6 | 304 | 13.2
+  sample_00019 | FAIL | driver_phone | shade1.0 | 0.917 | 5 | 428 | 18.4
+  sample_00020 | FAIL | baby_seat,driver_phone,driver_safety_belt | blur2.5 | 0.825 | 7 | 484 | 21.5
+  sample_00021 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 8.9
+  sample_00022 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 515 | 23.4
+  sample_00023 | -    | - | base | 0.641 | 6 | 168 | 7.8
+  sample_00024 | -    | - | base | 0.641 | 6 | 168 | 7.9
+  sample_00025 | FAIL | driver_phone | base | 0.863 | 1 | 185 | 7.8
+  sample_00026 | FAIL | driver_safety_belt | base | 0.641 | 6 | 168 | 8.1
+  sample_00027 | FAIL | driver_phone | shirt | 0.93 | 2 | 210 | 9.0
+  sample_00028 | FAIL | driver_phone,driver_safety_belt,suitcase_location,suitcase_pose | shirt | 0.998 | 2 | 357 | 15.3
+  sample_00029 | FAIL | driver_safety_belt,suitcase_location | blur2.5 | 0.88 | 2 | 204 | 9.3
+
+v3_global: chosen candidates {"shirt": 4, "base": 7, "blur2.5": 6, "lowlight": 6, "hazeblur": 2, "haze": 1, "seatcolour": 2, "shade1.6": 1, "shade1.0": 1}
+v3_global: per feature, failing/testable {"baby": [0, 9], "baby_seat": [6, 21], "colacan_codriver_seat": [0, 26], "driver_phone": [9, 16], "driver_safety_belt": [18, 25], "passenger_codriver": [0, 30], "passenger_rear_seat_left": [0, 30], "passenger_rear_seat_right": [0, 30], "suitcase": [0, 15], "colabottle_codriver_seat": [0, 26], "phone_codriver_seat": [0, 25], "suitcase_location": [7, 8], "suitcase_pose": [4, 5], "baby_seat_orientation": [0, 2]}
+v3_global: stem | fails | failing features | chosen candidate | p_fail | questions | tokens+cost | seconds
+  sample_00000 | FAIL | driver_safety_belt | shirt | 0.76 | 10 | 280 | 14.3
+  sample_00001 | FAIL | driver_safety_belt,suitcase_location | base | 0.922 | 1 | 172 | 7.7
+  sample_00002 | FAIL | suitcase_location,suitcase_pose | base | 0.927 | 1 | 164 | 7.3
+  sample_00003 | FAIL | driver_safety_belt | shirt | 0.888 | 3 | 376 | 16.8
+  sample_00004 | -    | - | blur2.5 | 0.62 | 9 | 255 | 12.0
+  sample_00005 | FAIL | driver_safety_belt | lowlight | 0.906 | 10 | 427 | 19.3
+  sample_00006 | FAIL | driver_safety_belt | hazeblur | 0.88 | 5 | 276 | 12.4
+  sample_00007 | FAIL | driver_safety_belt | haze | 0.906 | 4 | 256 | 11.9
+  sample_00008 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 11 | 599 | 27.3
+  sample_00009 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 8.7
+  sample_00010 | FAIL | driver_safety_belt,suitcase_location | base | 0.902 | 1 | 172 | 7.3
+  sample_00011 | FAIL | driver_phone | blur2.5 | 0.927 | 3 | 356 | 15.2
+  sample_00012 | FAIL | driver_safety_belt | lowlight | 0.954 | 10 | 427 | 19.5
+  sample_00013 | FAIL | baby_seat,driver_phone,driver_safety_belt | lowlight | 0.954 | 10 | 427 | 19.1
+  sample_00014 | FAIL | driver_safety_belt | hazeblur | 0.906 | 6 | 312 | 14.3
+  sample_00015 | FAIL | baby_seat,driver_phone | seatcolour | 0.918 | 10 | 571 | 25.1
+  sample_00016 | FAIL | baby_seat | lowlight | 0.906 | 10 | 427 | 20.9
+  sample_00017 | FAIL | driver_phone | lowlight | 0.954 | 9 | 255 | 12.4
+  sample_00018 | FAIL | driver_safety_belt | shade1.6 | 0.88 | 6 | 304 | 13.8
+  sample_00019 | FAIL | driver_phone | shade1.0 | 0.917 | 5 | 428 | 18.9
+  sample_00020 | FAIL | baby_seat,driver_phone,driver_safety_belt | blur2.5 | 0.825 | 10 | 571 | 25.7
+  sample_00021 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 9.3
+  sample_00022 | FAIL | baby_seat,driver_safety_belt,suitcase_location,suitcase_pose | lowlight | 0.906 | 10 | 427 | 20.5
+  sample_00023 | -    | - | base | 0.641 | 9 | 255 | 12.2
+  sample_00024 | -    | - | base | 0.641 | 9 | 255 | 12.7
+  sample_00025 | FAIL | driver_phone | base | 0.863 | 1 | 185 | 8.2
+  sample_00026 | FAIL | driver_safety_belt | base | 0.641 | 9 | 255 | 12.2
+  sample_00027 | FAIL | driver_phone | shirt | 0.93 | 2 | 210 | 9.4
+  sample_00028 | FAIL | driver_phone,driver_safety_belt,suitcase_location,suitcase_pose | shirt | 0.998 | 2 | 357 | 15.6
+  sample_00029 | FAIL | driver_safety_belt,suitcase_location | blur2.5 | 0.88 | 2 | 204 | 9.2
+09:11:04 === done

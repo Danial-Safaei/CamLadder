@@ -1,0 +1,1763 @@
+{
+ "meta": {
+  "model_name": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "main",
+  "seed": 0,
+  "DETERMINISTIC_SETTINGS": {
+   "temperature": 0.0,
+   "top_p": 0.0,
+   "max_tokens": 512
+  }
+ },
+ "answers": {
+  "1be11dfdac037087a4b389eb50d44811913649d3aefcec91a0886861e157adc5": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "bf77b0f18829bcd00d85c847e5c77fdc01a66736b2d38e8b7f8ac0549f02276a": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "2510b38809f2c91f0ebdebef2e08750ab0d4110d5c0ffac62c37cd918dc5774a": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "UPWARDS",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"UPWARDS\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "b242b0aca6d52922fd9f0260231e4d702e0f3d3a9cbd15b15f17eb21b917d6b9": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "3cb485f46994d5c5e6ccf454ec7ba288aad22adbc8746028801ab004199a05ab": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "688de6da8d68b4fa8bb86fbef1c81dcbe369e314eb1cfa97efea3a83477e6e99": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "8a8aedf505ae6ed7242e0e784ae72a8cde871f31e5230854d7943d10843e4f28": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "af395e1c419ae7abc9e2e0fdbd15d9d130aa9a998a5aaa4e75e3e168e0187853": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "2bff2671ecebf52767b033bb742caaacb4c96a119bfcd8e0abe16f95fa542c5d": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "f55a1ebf3e1505c1ba8aa3fa08027dfed0cb055ebb6914e65c7940a74e6fdbfe": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "e69ff7d1a8180c3bb60c37e07286c87878690b7b1cb2e95214097c07cc50101d": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "a04c4e0953d27e982befaaa071e66f8ebe5080b0474863cd6e48995f0592a893": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "c2b5f8c3f21706846389a32988509a4d7345ac85401dab4faa4e4c4663b65323": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n    \"driver_phone\": [\"YES\"],\n    \"driver_safety_belt\": [\"NO\"],\n    \"passenger_codriver\": [\"NO\"],\n    \"codriver_safety_belt\": [\"NO\"],\n    \"passenger_rear_seat_left\": [\"NO\"],\n    \"passenger_rear_left_safety_belt\": [\"NO\"],\n    \"passenger_rear_seat_right\": [\"NO\"],\n    \"passenger_rear_right_safety_belt\": [\"NO\"],\n    \"phone_codriver_seat\": [\"NO\"],\n    \"colabottle_codriver_seat\": [\"NO\"],\n    \"colacan_codriver_seat\": [\"NO\"],\n    \"suitcase\": [\"NO\"],\n    \"suitcase_location\": [\"UNKNOWN\"],\n    \"suitcase_pose\": [\"UNKNOWN\"],\n    \"baby_seat\": [\"NO\"],\n    \"baby_seat_orientation\": [\"UNKNOWN\"],\n    \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "6dcaf0856a0e1bd22c21ca0775da46ed12a638604106ff2a7d26f8e48a058c1e": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "4afd6f85022d9fb634cb017b9ac27c4b59acc4662e139904267f9c98d398d309": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "1a2297933c7948725e161b556709812ea8146b342cf061b9b762965a5cec21c2": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "f03ed5b40ddea0ae2165c96c160a77be13435d21c3321bfe81bf59ec79ecbf9d": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "f981b57037774840e1309ec459ded6039319b523e848177e11d8c19ae5a76ee5": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "8379b7209240566f62ef8989d53abda77faa11252ab478cba03ad0632542557c": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n    \"driver_phone\": [\"YES\"],\n    \"driver_safety_belt\": [\"NO\"],\n    \"passenger_codriver\": [\"NO\"],\n    \"codriver_safety_belt\": [\"NO\"],\n    \"passenger_rear_seat_left\": [\"NO\"],\n    \"passenger_rear_left_safety_belt\": [\"NO\"],\n    \"passenger_rear_seat_right\": [\"NO\"],\n    \"passenger_rear_right_safety_belt\": [\"NO\"],\n    \"phone_codriver_seat\": [\"NO\"],\n    \"colabottle_codriver_seat\": [\"NO\"],\n    \"colacan_codriver_seat\": [\"NO\"],\n    \"suitcase\": [\"NO\"],\n    \"suitcase_location\": [\"REAR_SEAT\"],\n    \"suitcase_pose\": [\"FLAT\"],\n    \"baby_seat\": [\"NO\"],\n    \"baby_seat_orientation\": [\"REAR_FACING\"],\n    \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "31f848c325c5c86c322e6b279fb00dbb8b8503eb6bb8d39329673856a647ddac": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "e416eef781cd8c3ef78138ff91227eccff272b1ea12fba8568c6b54669740c4b": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "b34938f80cfe94021fa4d1a44a55ec25761070c14fafb596e2536b7445ea8884": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "a84641591b1d138d516967f741f2268d33300b570867d6b66106d1e2591496ac": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "d94505b009d1c5f1147acbd5dd9db83176b031a21b9781f677e20966bce85231": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "f61cf60bfb8ce95682d4f0b02b4f9d2ff925b3e32d3eff1ad78e001026e77980": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "7bd1f78ab1a0bcdda9c4213ded4e2b384b6c206c3c44ed77c310d3b7ff27bd76": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "06f3565d043778bf02c318623c914ca0eded2b99cb2248e3d888d11157cc9ea0": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n    \"driver_phone\": [\"YES\"],\n    \"driver_safety_belt\": [\"NO\"],\n    \"passenger_codriver\": [\"NO\"],\n    \"codriver_safety_belt\": [\"NO\"],\n    \"passenger_rear_seat_left\": [\"NO\"],\n    \"passenger_rear_left_safety_belt\": [\"NO\"],\n    \"passenger_rear_seat_right\": [\"NO\"],\n    \"passenger_rear_right_safety_belt\": [\"NO\"],\n    \"phone_codriver_seat\": [\"NO\"],\n    \"colabottle_codriver_seat\": [\"NO\"],\n    \"colacan_codriver_seat\": [\"NO\"],\n    \"suitcase\": [\"NO\"],\n    \"suitcase_location\": [\"REAR_SEAT\"],\n    \"suitcase_pose\": [\"FLAT\"],\n    \"baby_seat\": [\"YES\"],\n    \"baby_seat_orientation\": [\"REAR_FACING\"],\n    \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "1790ef4b6e3014403f9a16beb9c8deaea3c73bf4abe2bfb5ba647ead9b9a869c": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "6e791229199b9c75828e85ba3eb3644ff7341b7725641c0e780cdcaf500ab8a9": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "16062dc71d473dde6110008e0e1a192d7c48fa1c791b0a0c2b04686853e1c9f8": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "c5bdbd6a9b4495a04b76eba9f21b2aea2e980c98523275017d65fe2dac326c8e": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "79ccff0858e1a69751ad955ec7613084ec1acbfe1387860b894b8fce4ec94473": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "200a5242d896eed4bd8ab63ffc6a79052db4c902a258509baf9b3d56f40d91bc": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "843fba86db0ad3d39e1d05ca716908c09001bd038ed5b8385fb98a88d19a20ed": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "c4d433ad7b4f2e269fdb06ce3b778afed6a2064befc3126863b60b2631ff8200": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "fe1fdd568d439716f97689f1353d00a02f72c187607f12d2600bf1c202c0bee6": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "8d01a6d6ca99e6148115181093dc1f3ce5fdf5c7235b20042f7efc53c696b6d5": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "1a7e9a2c6ce1043d4c3fc3a5d50d0ee28a90ea8616900235811e38b83ac9ebc5": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "65d91443c79d2a4345c78228dd80e697d6f5ab57ee5e6388fe1b72387beb355a": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "3ec17ce7a8cd9e4fdc85c40e5ac3a97eeff3a86472ce0bd1ec7fc18a61112c72": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "992b8c4abdae5e57b9e6624a959314ec2ba65b0fb9610d0ed3ed945426429194": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "4c327d27ce8641358a06e8ceeeed41d48f3e448955c5ec90c69b860b03abd158": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "2e7d5f038e6bb8e2952dba0961bdd326626829018b414863ad38a46f84e9bcf0": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "e8ff2fb7428bde03e2480afbd8559355f9023ace797adc08ed8da0e0bd842202": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "30d5345afe92bc2f7fa07a6a459e6aa7efbda4e155c6516d3e76b535ae542f83": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "96b78f2ecd4eab3b6914673a89713537b00ba985c0e6c51227c5df695a180fe5": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "53ed8f62710fd006d67b0cf243f4a6e4ba4503c6b204b523d133e7effae35d14": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "13538bfd4b4ae28255803c7c965d5311f176618b864fd0c3a5a56ae47cfa4699": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "24f06d0563f987911251585e82d6333021b59ecbab3fdc66dd3f60646ba36fea": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "7c0c4ffaaec917a25b7c5f55b8810a72a5fd3f980b4aba3af5c7ef4005d0d49c": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "4e30e074d302579704c7bdb363bd0215627ad815cd4aa169a4f93206bc4a5e19": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "13fce61b4f7a789dde73f543e1af0282715b25b0466a4e8e20e5611640c90364": {
+   "pred": {
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "010cb3a21b9c0abf71164a9e3c0e7af112fb950febcdc424ec7ebba8b10a984d": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "NO"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"NO\"]\n}\n```"
+   }
+  },
+  "c33bb793186adbcef77b04c34f8c1bcb475b4948819ec2c93c3252c4fb59f450": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "4c430d50f590bb00b73ef42403398ab1ccb94af7989ff18eb440f8c4747de2ef": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "bd6acc47382e9d0f2be01fed9808cac3554bd8360015f5c627975ca92c2a05a9": {
+   "pred": {
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "2735a346b2598afaad3c1e320778b5aca94b7ed79e89fd817f4f6841065926c9": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "e45e58d1e5200c0ed939b3e98d15121af33bb0068601276456d7f837913fd6ad": {
+   "pred": {
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "a6c08eca77efe254e115289a40cec2fd7f9d5399e5fa910ec6e35bd4e47fba80": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "REAR_SEAT",
+    "suitcase_pose": "FLAT",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "```json\n{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"REAR_SEAT\"],\n  \"suitcase_pose\": [\"FLAT\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}\n```"
+   }
+  },
+  "e86978b343e35b4daadd4b30518ee78740293592551c5f0f8a8ff831428d3dae": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "9f9d8560ba637b10818938f2f473fbb5cef871c0db8ada1bf3e3f4f8ac73f34a": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "d7328a10031559ce8b529fa42ea1df80255e96a5fecb4ee56e265aa45277d1ea": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "5cbd7a0646f9ffde8956589d42a22cbaf3901ec32bcfbde88d3d6b002cbaec5b": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "0514ebbd4c3259967984c953df7b76014bda241312ba3d01d02887b2f4ae640d": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "YES",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"YES\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "8abc3f2be4381f4fef851fe5ce9e1ea8ffe87350822dde4626061cf216e999f0": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "8b8af5693c2e878da4bb0b7b2742dcd5a2a516aff04ae651b9d186107b339981": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "1ecc7aab4cfc30dce88ef163ecc08c7e4198476d743fb607fcb9e929f4afb843": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "7360645380791a2e0a5df7c7b80c4c8da27bdabf0c6696c4d7413fd3a3321c22": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "8cf33176b89ff3efa50da7e848dc77772a6a53101e36daa65a9ea5547e05f495": {
+   "pred": {
+    "driver_phone": "NO",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"NO\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "eaf261e68e0aa05419aa3b69f7065b1104bc8df70019192ad363d7c7a7d3334f": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "4482fdf371efd00752c7a0f8ca3cda06b91a08bb1f7607e62939a02906a8382d": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "NO",
+    "baby_seat_orientation": "UNKNOWN",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"NO\"],\n  \"baby_seat_orientation\": [\"UNKNOWN\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "39eee001b34925780b841049d6c7067d95b663274710eb93fce0ca58250f1a6a": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  },
+  "afa774d4c389e626f414c0a16154b5e382fb71787c845c3a807ae30eacf41481": {
+   "pred": {
+    "driver_phone": "YES",
+    "driver_safety_belt": "NO",
+    "passenger_codriver": "NO",
+    "codriver_safety_belt": "NO",
+    "passenger_rear_seat_left": "NO",
+    "passenger_rear_left_safety_belt": "NO",
+    "passenger_rear_seat_right": "NO",
+    "passenger_rear_right_safety_belt": "NO",
+    "phone_codriver_seat": "NO",
+    "colabottle_codriver_seat": "NO",
+    "colacan_codriver_seat": "NO",
+    "suitcase": "NO",
+    "suitcase_location": "UNKNOWN",
+    "suitcase_pose": "UNKNOWN",
+    "baby_seat": "YES",
+    "baby_seat_orientation": "REAR_FACING",
+    "baby": "UNKNOWN"
+   },
+   "raw": {
+    "answer": "{\n  \"driver_phone\": [\"YES\"],\n  \"driver_safety_belt\": [\"NO\"],\n  \"passenger_codriver\": [\"NO\"],\n  \"codriver_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_left\": [\"NO\"],\n  \"passenger_rear_left_safety_belt\": [\"NO\"],\n  \"passenger_rear_seat_right\": [\"NO\"],\n  \"passenger_rear_right_safety_belt\": [\"NO\"],\n  \"phone_codriver_seat\": [\"NO\"],\n  \"colabottle_codriver_seat\": [\"NO\"],\n  \"colacan_codriver_seat\": [\"NO\"],\n  \"suitcase\": [\"NO\"],\n  \"suitcase_location\": [\"UNKNOWN\"],\n  \"suitcase_pose\": [\"UNKNOWN\"],\n  \"baby_seat\": [\"YES\"],\n  \"baby_seat_orientation\": [\"REAR_FACING\"],\n  \"baby\": [\"UNKNOWN\"]\n}"
+   }
+  }
+ }
+}

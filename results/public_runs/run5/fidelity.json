@@ -1,0 +1,17 @@
+{
+ "v5_div": {
+  "agree": 125,
+  "disagree": 0,
+  "examples": []
+ },
+ "v5_base": {
+  "agree": 0,
+  "disagree": 0,
+  "examples": []
+ },
+ "v5_plain": {
+  "agree": 230,
+  "disagree": 0,
+  "examples": []
+ }
+}

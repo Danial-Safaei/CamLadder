@@ -1,0 +1,91 @@
+{
+ "policy": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE",
+     "driver_safety_belt": "YES"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE",
+     "driver_safety_belt": "NO"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {
+     "driver_safety_belt": "NO"
+    },
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -2.2
+     }
+    ]
+   },
+   {
+    "when": {
+     "baby_seat": "YES"
+    },
+    "do": [
+     {
+      "op": "recolor",
+      "on": "babyseat_shell",
+      "target": "seat"
+     }
+    ]
+   }
+  ]
+ },
+ "how_chosen": {
+  "driver, belt YES": {
+   "chosen": "v2_bs",
+   "scenes_failing": {
+    "v2_base": 4,
+    "v2_bs": 6,
+    "v2_bs_haze": 2,
+    "v2_bs_hazeblur": 2,
+    "v2_bs_sh10": 4,
+    "v2_bs_sh16": 4,
+    "v2_bs_sh22": 5
+   }
+  },
+  "driver, belt NO": {
+   "chosen": "v2_bs_sh22",
+   "scenes_failing": {
+    "v2_base": 2,
+    "v2_bs": 3,
+    "v2_bs_haze": 2,
+    "v2_bs_hazeblur": 6,
+    "v2_bs_sh10": 4,
+    "v2_bs_sh16": 10,
+    "v2_bs_sh22": 11
+   }
+  },
+  "baby seat": {
+   "chosen": "v2_seatcol",
+   "ev": "recolor",
+   "scenes_failing": {
+    "v2_base": 1,
+    "v2_seatcol": 11,
+    "v2_bs_sh10": 1,
+    "v2_bs_sh16": 4,
+    "v2_bs_sh22": 7
+   }
+  }
+ }
+}

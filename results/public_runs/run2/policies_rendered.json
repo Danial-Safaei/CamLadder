@@ -1,0 +1,420 @@
+{
+ "v2_base": {
+  "field": 1.0,
+  "hist": 1.0
+ },
+ "v2_bs": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   }
+  ]
+ },
+ "v2_bs_sh10": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -1.0
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -1.0
+     }
+    ]
+   }
+  ]
+ },
+ "v2_bs_sh16": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -1.6
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -1.6
+     }
+    ]
+   }
+  ]
+ },
+ "v2_bs_sh22": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -2.2
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -2.2
+     }
+    ]
+   }
+  ]
+ },
+ "v2_bs_sh30": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -3.0
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -3.0
+     }
+    ]
+   }
+  ]
+ },
+ "v2_sh16": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -1.6
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -1.6
+     }
+    ]
+   }
+  ]
+ },
+ "v2_bs_haze": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "haze",
+      "on": "driver",
+      "amount": 0.5
+     }
+    ]
+   }
+  ]
+ },
+ "v2_bs_hazeblur": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "haze",
+      "on": "driver",
+      "amount": 0.6
+     },
+     {
+      "op": "finish",
+      "blur": 2.0
+     }
+    ]
+   }
+  ]
+ },
+ "v2_seatcol": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "baby_seat": "YES"
+    },
+    "do": [
+     {
+      "op": "recolor",
+      "on": "babyseat_shell",
+      "target": "seat"
+     }
+    ]
+   }
+  ]
+ },
+ "v2_blur25": {
+  "field": 1.0,
+  "hist": 1.0,
+  "finish": {
+   "blur": 2.5
+  }
+ },
+ "v2_bs_blur25": {
+  "field": 1.0,
+  "hist": 1.0,
+  "finish": {
+   "blur": 2.5
+  },
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   }
+  ]
+ },
+ "v2_polA": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {
+     "driver_safety_belt": "NO"
+    },
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -1.6
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -1.6
+     }
+    ]
+   }
+  ]
+ },
+ "v2_polB": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {
+     "driver_safety_belt": "NO"
+    },
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -2.2
+     }
+    ]
+   },
+   {
+    "when": {},
+    "do": [
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -2.2
+     }
+    ]
+   }
+  ]
+ },
+ "v2_auto": {
+  "field": 1.0,
+  "hist": 1.0,
+  "rules": [
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE",
+     "driver_safety_belt": "YES"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {
+     "driver_tshirt_color": "WHITE",
+     "driver_safety_belt": "NO"
+    },
+    "do": [
+     {
+      "op": "shirt"
+     }
+    ]
+   },
+   {
+    "when": {
+     "driver_safety_belt": "NO"
+    },
+    "do": [
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -2.2
+     }
+    ]
+   },
+   {
+    "when": {
+     "baby_seat": "YES"
+    },
+    "do": [
+     {
+      "op": "recolor",
+      "on": "babyseat_shell",
+      "target": "seat"
+     }
+    ]
+   }
+  ]
+ }
+}

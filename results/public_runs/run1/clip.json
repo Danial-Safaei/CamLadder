@@ -1,0 +1,146 @@
+{
+ "sim": {
+  "stems": [
+   "sample_00001",
+   "sample_00002",
+   "sample_00008",
+   "sample_00010",
+   "sample_00011",
+   "sample_00013",
+   "sample_00015",
+   "sample_00016",
+   "sample_00018",
+   "sample_00019",
+   "sample_00020",
+   "sample_00022",
+   "sample_00025",
+   "sample_00027",
+   "sample_00028"
+  ],
+  "mean_cosine_distance": 0.07305912673473358
+ },
+ "cam": {
+  "stems": [
+   "sample_00001",
+   "sample_00002",
+   "sample_00008",
+   "sample_00010",
+   "sample_00013",
+   "sample_00015",
+   "sample_00016",
+   "sample_00020",
+   "sample_00022",
+   "sample_00025",
+   "sample_00027",
+   "sample_00028"
+  ],
+  "mean_cosine_distance": 0.060371994972229004
+ },
+ "cam_shadows": {
+  "stems": [
+   "sample_00001",
+   "sample_00002",
+   "sample_00008",
+   "sample_00010",
+   "sample_00013",
+   "sample_00015",
+   "sample_00016",
+   "sample_00018",
+   "sample_00020",
+   "sample_00022",
+   "sample_00025",
+   "sample_00026",
+   "sample_00028"
+  ],
+  "mean_cosine_distance": 0.07241250574588776
+ },
+ "cam_temp": {
+  "stems": [
+   "sample_00002",
+   "sample_00007",
+   "sample_00008",
+   "sample_00010",
+   "sample_00012",
+   "sample_00013",
+   "sample_00016",
+   "sample_00020",
+   "sample_00022",
+   "sample_00025",
+   "sample_00026",
+   "sample_00028"
+  ],
+  "mean_cosine_distance": 0.06523365527391434
+ },
+ "cam_lowlight": {
+  "stems": [
+   "sample_00000",
+   "sample_00001",
+   "sample_00002",
+   "sample_00006",
+   "sample_00007",
+   "sample_00008",
+   "sample_00009",
+   "sample_00010",
+   "sample_00011",
+   "sample_00012",
+   "sample_00013",
+   "sample_00015",
+   "sample_00016",
+   "sample_00017",
+   "sample_00018",
+   "sample_00019",
+   "sample_00020",
+   "sample_00021",
+   "sample_00022",
+   "sample_00025",
+   "sample_00028",
+   "sample_00029"
+  ],
+  "mean_cosine_distance": 0.06996374577283859
+ },
+ "cam_backlight": {
+  "stems": [
+   "sample_00001",
+   "sample_00002",
+   "sample_00007",
+   "sample_00008",
+   "sample_00009",
+   "sample_00010",
+   "sample_00011",
+   "sample_00013",
+   "sample_00015",
+   "sample_00016",
+   "sample_00017",
+   "sample_00018",
+   "sample_00019",
+   "sample_00020",
+   "sample_00022",
+   "sample_00025",
+   "sample_00026",
+   "sample_00027",
+   "sample_00028",
+   "sample_00029"
+  ],
+  "mean_cosine_distance": 0.08475160598754883
+ },
+ "cam_mix": {
+  "stems": [
+   "sample_00002",
+   "sample_00007",
+   "sample_00008",
+   "sample_00009",
+   "sample_00010",
+   "sample_00012",
+   "sample_00013",
+   "sample_00015",
+   "sample_00016",
+   "sample_00018",
+   "sample_00020",
+   "sample_00022",
+   "sample_00025",
+   "sample_00026",
+   "sample_00028"
+  ],
+  "mean_cosine_distance": 0.1208961084485054
+ }
+}

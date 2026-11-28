@@ -1,0 +1,79 @@
+ISU run 3 summary: version 3 (search with Qwen2.5-VL-3B in the loop), 30 public scenes, starter kit c80cdbd
+
+variant          scene_fail  scenes  features  diversity  s/scene(official way)  questions  tokens  deterministic  fidelity(agree/differ)
+v3_local              0.833  25/30    43/268      0.2902                  14.29        154    8551           True  259/0
+v3_global             0.900  27/30    44/268      0.2837                  14.87        194    8667           True  207/0
+v3_local: load 10.2 s, oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, oracle error None
+v3_global: load 4.6 s, oracle revision 66285546d2b821cf421d4f5eb2576359d3770cd3, oracle error None
+realism v3_local: {"correlation_coefficient": 0.7847, "exact_match": 0.0, "fid": 130.4548, "fractal_dimension_similarity": 0.9944, "glcm_texture_distance": 7.1292, "histogram_intersection": 0.8954, "inception_score_mean": 1.2745, "kid_mean": 0.102, "kl_divergence": 0.0521, "lbp_histogram_similarity": 0.8879, "mse": 2029.2575, "normalized_mutual_information": 0.1364, "psnr": 15.0853, "ssim": 0.5466, "vgg_perceptual_distance": 0.5628, "wasserstein_distance": 6.3643}
+SAM v3_local: {"partition": {"adjusted_rand": 0.4890499069246513, "normalized_mutual_info": 0.7337009187031608, "matched_iou": 0.6563769929044949, "symmetric_region_covering": 0.6616744166349112, "boundary_f1": 0.7344501978074168}, "semantic_segmentation_score": 0.3436}
+realism v3_global: {"correlation_coefficient": 0.7826, "exact_match": 0.0, "fid": 139.0732, "fractal_dimension_similarity": 0.9933, "glcm_texture_distance": 10.5506, "histogram_intersection": 0.82, "inception_score_mean": 1.462, "kid_mean": 0.1027, "kl_divergence": 0.2241, "lbp_histogram_similarity": 0.8822, "mse": 2846.4693, "normalized_mutual_information": 0.1334, "psnr": 14.1422, "ssim": 0.5276, "vgg_perceptual_distance": 0.5467, "wasserstein_distance": 17.3462}
+SAM v3_global: {"partition": {"adjusted_rand": 0.45779743363479797, "normalized_mutual_info": 0.7142981241484503, "matched_iou": 0.6339332114848745, "symmetric_region_covering": 0.6361340384787018, "boundary_f1": 0.7085934912919506}, "semantic_segmentation_score": 0.3661}
+
+v3_local: chosen candidates {"shirt": 4, "base": 7, "blur2.5": 7, "seatcolour": 5, "hazeblur": 2, "haze": 1, "shade1.6": 2, "shade1.0+seatcolour": 1, "shade1.0": 1}
+v3_local: per feature, failing/testable {"baby": [0, 9], "baby_seat": [6, 21], "colacan_codriver_seat": [0, 26], "driver_phone": [9, 16], "driver_safety_belt": [15, 25], "passenger_codriver": [0, 30], "passenger_rear_seat_left": [0, 30], "passenger_rear_seat_right": [0, 30], "suitcase": [0, 15], "colabottle_codriver_seat": [0, 26], "phone_codriver_seat": [0, 25], "suitcase_location": [8, 8], "suitcase_pose": [5, 5], "baby_seat_orientation": [0, 2]}
+v3_local: stem | fails | failing features | chosen candidate | p_fail | questions | tokens+cost | seconds
+  sample_00000 | FAIL | driver_safety_belt | shirt | 0.76 | 7 | 196 | 10.7
+  sample_00001 | FAIL | driver_safety_belt,suitcase_location | base | 0.922 | 1 | 172 | 7.5
+  sample_00002 | FAIL | suitcase_location,suitcase_pose | base | 0.927 | 1 | 164 | 7.2
+  sample_00003 | FAIL | driver_safety_belt | shirt | 0.888 | 3 | 376 | 16.6
+  sample_00004 | -    | - | blur2.5 | 0.62 | 6 | 168 | 7.9
+  sample_00005 | -    | - | seatcolour | 0.626 | 8 | 512 | 23.7
+  sample_00006 | FAIL | driver_safety_belt | hazeblur | 0.88 | 5 | 276 | 12.9
+  sample_00007 | FAIL | driver_safety_belt | haze | 0.906 | 4 | 256 | 11.8
+  sample_00008 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 512 | 23.5
+  sample_00009 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 8.8
+  sample_00010 | FAIL | driver_safety_belt,suitcase_location | base | 0.902 | 1 | 172 | 7.7
+  sample_00011 | FAIL | driver_phone | blur2.5 | 0.927 | 3 | 356 | 15.1
+  sample_00012 | -    | - | shade1.6 | 0.62 | 8 | 512 | 23.0
+  sample_00013 | FAIL | baby_seat,driver_phone,driver_safety_belt | shade1.0+seatcolour | 0.98 | 8 | 512 | 23.3
+  sample_00014 | FAIL | driver_safety_belt | hazeblur | 0.906 | 6 | 312 | 14.3
+  sample_00015 | FAIL | baby_seat,driver_phone | seatcolour | 0.918 | 7 | 484 | 21.0
+  sample_00016 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 512 | 22.3
+  sample_00017 | FAIL | driver_phone | blur2.5 | 0.62 | 6 | 168 | 7.8
+  sample_00018 | FAIL | driver_safety_belt | shade1.6 | 0.88 | 6 | 304 | 13.2
+  sample_00019 | FAIL | driver_phone | shade1.0 | 0.917 | 5 | 428 | 18.4
+  sample_00020 | FAIL | baby_seat,driver_phone,driver_safety_belt | blur2.5 | 0.825 | 7 | 484 | 21.5
+  sample_00021 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 8.9
+  sample_00022 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 8 | 515 | 23.4
+  sample_00023 | -    | - | base | 0.641 | 6 | 168 | 7.8
+  sample_00024 | -    | - | base | 0.641 | 6 | 168 | 7.9
+  sample_00025 | FAIL | driver_phone | base | 0.863 | 1 | 185 | 7.8
+  sample_00026 | FAIL | driver_safety_belt | base | 0.641 | 6 | 168 | 8.1
+  sample_00027 | FAIL | driver_phone | shirt | 0.93 | 2 | 210 | 9.0
+  sample_00028 | FAIL | driver_phone,driver_safety_belt,suitcase_location,suitcase_pose | shirt | 0.998 | 2 | 357 | 15.3
+  sample_00029 | FAIL | driver_safety_belt,suitcase_location | blur2.5 | 0.88 | 2 | 204 | 9.3
+
+v3_global: chosen candidates {"shirt": 4, "base": 7, "blur2.5": 6, "lowlight": 6, "hazeblur": 2, "haze": 1, "seatcolour": 2, "shade1.6": 1, "shade1.0": 1}
+v3_global: per feature, failing/testable {"baby": [0, 9], "baby_seat": [6, 21], "colacan_codriver_seat": [0, 26], "driver_phone": [9, 16], "driver_safety_belt": [18, 25], "passenger_codriver": [0, 30], "passenger_rear_seat_left": [0, 30], "passenger_rear_seat_right": [0, 30], "suitcase": [0, 15], "colabottle_codriver_seat": [0, 26], "phone_codriver_seat": [0, 25], "suitcase_location": [7, 8], "suitcase_pose": [4, 5], "baby_seat_orientation": [0, 2]}
+v3_global: stem | fails | failing features | chosen candidate | p_fail | questions | tokens+cost | seconds
+  sample_00000 | FAIL | driver_safety_belt | shirt | 0.76 | 10 | 280 | 14.3
+  sample_00001 | FAIL | driver_safety_belt,suitcase_location | base | 0.922 | 1 | 172 | 7.7
+  sample_00002 | FAIL | suitcase_location,suitcase_pose | base | 0.927 | 1 | 164 | 7.3
+  sample_00003 | FAIL | driver_safety_belt | shirt | 0.888 | 3 | 376 | 16.8
+  sample_00004 | -    | - | blur2.5 | 0.62 | 9 | 255 | 12.0
+  sample_00005 | FAIL | driver_safety_belt | lowlight | 0.906 | 10 | 427 | 19.3
+  sample_00006 | FAIL | driver_safety_belt | hazeblur | 0.88 | 5 | 276 | 12.4
+  sample_00007 | FAIL | driver_safety_belt | haze | 0.906 | 4 | 256 | 11.9
+  sample_00008 | FAIL | baby_seat,suitcase_location,suitcase_pose | seatcolour | 0.918 | 11 | 599 | 27.3
+  sample_00009 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 8.7
+  sample_00010 | FAIL | driver_safety_belt,suitcase_location | base | 0.902 | 1 | 172 | 7.3
+  sample_00011 | FAIL | driver_phone | blur2.5 | 0.927 | 3 | 356 | 15.2
+  sample_00012 | FAIL | driver_safety_belt | lowlight | 0.954 | 10 | 427 | 19.5
+  sample_00013 | FAIL | baby_seat,driver_phone,driver_safety_belt | lowlight | 0.954 | 10 | 427 | 19.1
+  sample_00014 | FAIL | driver_safety_belt | hazeblur | 0.906 | 6 | 312 | 14.3
+  sample_00015 | FAIL | baby_seat,driver_phone | seatcolour | 0.918 | 10 | 571 | 25.1
+  sample_00016 | FAIL | baby_seat | lowlight | 0.906 | 10 | 427 | 20.9
+  sample_00017 | FAIL | driver_phone | lowlight | 0.954 | 9 | 255 | 12.4
+  sample_00018 | FAIL | driver_safety_belt | shade1.6 | 0.88 | 6 | 304 | 13.8
+  sample_00019 | FAIL | driver_phone | shade1.0 | 0.917 | 5 | 428 | 18.9
+  sample_00020 | FAIL | baby_seat,driver_phone,driver_safety_belt | blur2.5 | 0.825 | 10 | 571 | 25.7
+  sample_00021 | FAIL | driver_safety_belt | blur2.5 | 0.88 | 2 | 200 | 9.3
+  sample_00022 | FAIL | baby_seat,driver_safety_belt,suitcase_location,suitcase_pose | lowlight | 0.906 | 10 | 427 | 20.5
+  sample_00023 | -    | - | base | 0.641 | 9 | 255 | 12.2
+  sample_00024 | -    | - | base | 0.641 | 9 | 255 | 12.7
+  sample_00025 | FAIL | driver_phone | base | 0.863 | 1 | 185 | 8.2
+  sample_00026 | FAIL | driver_safety_belt | base | 0.641 | 9 | 255 | 12.2
+  sample_00027 | FAIL | driver_phone | shirt | 0.93 | 2 | 210 | 9.4
+  sample_00028 | FAIL | driver_phone,driver_safety_belt,suitcase_location,suitcase_pose | shirt | 0.998 | 2 | 357 | 15.6
+  sample_00029 | FAIL | driver_safety_belt,suitcase_location | blur2.5 | 0.88 | 2 | 204 | 9.2

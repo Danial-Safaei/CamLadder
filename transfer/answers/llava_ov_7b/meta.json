@@ -1,0 +1,20 @@
+{
+ "slug": "llava_ov_7b",
+ "repo": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+ "revision_requested": null,
+ "sha": "0d50680527681998e456c7b78950205bedd8a068",
+ "kind": "generic",
+ "gpu": "NVIDIA L40",
+ "transformers": "4.57.6",
+ "torch": "2.6.0+cu124",
+ "load_seconds": 30.9,
+ "batch_test": {
+  "identical": 8,
+  "of": 8,
+  "single_s": 46.9,
+  "batch_s": 18.5
+ },
+ "batch_size": 8,
+ "seconds": 689.1,
+ "answered": 352
+}

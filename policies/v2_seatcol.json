@@ -1,0 +1,1 @@
+{"field": 1.0, "hist": 1.0, "rules": [{"when": {"baby_seat": "YES"}, "do": [{"op": "recolor", "on": "babyseat_shell", "target": "seat"}]}]}

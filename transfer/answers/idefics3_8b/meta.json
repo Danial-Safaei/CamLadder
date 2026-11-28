@@ -1,0 +1,20 @@
+{
+ "slug": "idefics3_8b",
+ "repo": "HuggingFaceM4/Idefics3-8B-Llama3",
+ "revision_requested": null,
+ "sha": "fddb4ff79181e55a994674777e06cd5456ce3dc3",
+ "kind": "generic",
+ "gpu": "NVIDIA L40",
+ "transformers": "4.57.6",
+ "torch": "2.6.0+cu124",
+ "load_seconds": 26.7,
+ "batch_test": {
+  "identical": 7,
+  "of": 8,
+  "single_s": 36.7,
+  "batch_s": 11.6
+ },
+ "batch_size": 8,
+ "seconds": 563.8,
+ "answered": 352
+}

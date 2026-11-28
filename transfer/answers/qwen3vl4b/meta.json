@@ -1,0 +1,20 @@
+{
+ "slug": "qwen3vl4b",
+ "repo": "Qwen/Qwen3-VL-4B-Instruct",
+ "revision_requested": null,
+ "sha": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "kind": "generic",
+ "gpu": "NVIDIA L40",
+ "transformers": "4.57.6",
+ "torch": "2.6.0+cu124",
+ "load_seconds": 15.6,
+ "batch_test": {
+  "identical": 7,
+  "of": 8,
+  "single_s": 35.7,
+  "batch_s": 9.4
+ },
+ "batch_size": 8,
+ "seconds": 306.4,
+ "answered": 352
+}

@@ -1,0 +1,22 @@
+{
+ "cam": {
+  "partition": {
+   "adjusted_rand": 0.5792357282556563,
+   "normalized_mutual_info": 0.7880775291753466,
+   "matched_iou": 0.7089580684807407,
+   "symmetric_region_covering": 0.7153176265063538,
+   "boundary_f1": 0.7938952902853357
+  },
+  "semantic_segmentation_score": 0.2910419315192593
+ },
+ "cam_mix": {
+  "partition": {
+   "adjusted_rand": 0.48963057968046797,
+   "normalized_mutual_info": 0.7364888593137557,
+   "matched_iou": 0.6613981096317201,
+   "symmetric_region_covering": 0.649615972613533,
+   "boundary_f1": 0.7470586929447816
+  },
+  "semantic_segmentation_score": 0.3386018903682801
+ }
+}

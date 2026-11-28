@@ -1,0 +1,167 @@
+{
+ "field": 1.0,
+ "hist": 1.0,
+ "rules": [
+  {
+   "when": {
+    "driver_tshirt_color": "WHITE"
+   },
+   "do": [
+    {
+     "op": "shirt"
+    }
+   ]
+  },
+  {
+   "when": {
+    "driver_safety_belt": "NO"
+   },
+   "do": [
+    {
+     "op": "shade",
+     "on": "driver",
+     "ev": -1.6
+    }
+   ]
+  },
+  {
+   "when": {},
+   "do": [
+    {
+     "op": "shade",
+     "on": "babyseat",
+     "ev": -1.6
+    }
+   ]
+  }
+ ],
+ "search": {
+  "enabled": true,
+  "threshold": 0.85,
+  "token_budget": 560,
+  "max_scene_s": 60.0,
+  "target_s": 24.0,
+  "slow_budget": 350,
+  "ladder": [
+   [
+    "base",
+    []
+   ],
+   [
+    "shirt",
+    [
+     {
+      "op": "shirt",
+      "only": "WHITE"
+     }
+    ]
+   ],
+   [
+    "blur2.5",
+    [
+     {
+      "op": "shirt",
+      "only": "WHITE"
+     },
+     {
+      "op": "finish",
+      "blur": 2.5
+     }
+    ]
+   ],
+   [
+    "haze",
+    [
+     {
+      "op": "shirt",
+      "only": "WHITE"
+     },
+     {
+      "op": "haze",
+      "on": "driver",
+      "amount": 0.5
+     }
+    ]
+   ],
+   [
+    "shade1.0",
+    [
+     {
+      "op": "shirt",
+      "only": "WHITE"
+     },
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -1.0
+     }
+    ]
+   ],
+   [
+    "hazeblur",
+    [
+     {
+      "op": "shirt",
+      "only": "WHITE"
+     },
+     {
+      "op": "haze",
+      "on": "driver",
+      "amount": 0.6
+     },
+     {
+      "op": "finish",
+      "blur": 2.0
+     }
+    ]
+   ],
+   [
+    "shade1.6",
+    [
+     {
+      "op": "shirt",
+      "only": "WHITE"
+     },
+     {
+      "op": "shade",
+      "on": "driver",
+      "ev": -1.6
+     }
+    ]
+   ]
+  ],
+  "seat_steps": [
+   [
+    "seatcolour",
+    [
+     {
+      "op": "recolor",
+      "on": "babyseat_shell",
+      "target": "seat"
+     }
+    ]
+   ],
+   [
+    "seatcolour+seatshade1.6",
+    [
+     {
+      "op": "recolor",
+      "on": "babyseat_shell",
+      "target": "seat"
+     },
+     {
+      "op": "shade",
+      "on": "babyseat",
+      "ev": -1.6
+     }
+    ]
+   ]
+  ]
+ },
+ "diversity": {
+  "enabled": true,
+  "theta": 1.1,
+  "warm": 4
+ },
+ "region_field": 1.0
+}

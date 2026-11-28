@@ -1,0 +1,1 @@
+{"field": 1.0, "hist": 1.0, "rules": [{"when": {"driver_tshirt_color": "WHITE"}, "do": [{"op": "shirt"}]}, {"when": {}, "do": [{"op": "haze", "on": "driver", "amount": 0.5}]}]}

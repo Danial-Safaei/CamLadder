@@ -1,0 +1,4912 @@
+{
+ "sim": {
+  "failure_rate": 0.5,
+  "failures": 15,
+  "executed": 30,
+  "testable_scenes": 30,
+  "feature_failure_rate": 0.07835820895522388,
+  "failing_features": 21,
+  "testable_features": 268,
+  "feature_diversity": 0.25926137354708784,
+  "per_feature": {
+   "baby": [
+    0,
+    9
+   ],
+   "baby_seat": [
+    0,
+    21
+   ],
+   "colacan_codriver_seat": [
+    0,
+    26
+   ],
+   "driver_phone": [
+    7,
+    16
+   ],
+   "driver_safety_belt": [
+    2,
+    25
+   ],
+   "passenger_codriver": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_left": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_right": [
+    0,
+    30
+   ],
+   "suitcase": [
+    0,
+    15
+   ],
+   "colabottle_codriver_seat": [
+    0,
+    26
+   ],
+   "phone_codriver_seat": [
+    0,
+    25
+   ],
+   "suitcase_location": [
+    7,
+    8
+   ],
+   "suitcase_pose": [
+    5,
+    5
+   ],
+   "baby_seat_orientation": [
+    0,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "stem": "sample_00000",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00001",
+    "failure": true,
+    "failing": [
+     "suitcase_location"
+    ],
+    "testable": 8,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00002",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00003",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00004",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone"
+    ],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00005",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00006",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 13,
+    "real_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00007",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00008",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00009",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00010",
+    "failure": true,
+    "failing": [
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00011",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00012",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00013",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00014",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00015",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00016",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00017",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_safety_belt"
+    ],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00018",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00019",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00020",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00021",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00022",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00023",
+    "failure": false,
+    "failing": [],
+    "testable": 5,
+    "features": 11,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00024",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00025",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 12,
+    "real_wrong": [
+     "baby"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00026",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00027",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 11,
+    "real_wrong": [],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00028",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 11,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00029",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   }
+  ]
+ },
+ "_prompt": "Inspect this in-car image. Return one strict JSON object with exactly one scalar string value for every key. For each key, choose one item from its allowed-values list, or use UNKNOWN when it is not visible. Do not return arrays and do not repeat the schema. Allowed values: {\"driver_phone\": [\"NO\", \"YES\"], \"driver_safety_belt\": [\"NO\", \"YES\"], \"passenger_codriver\": [\"NO\", \"YES\"], \"codriver_safety_belt\": [\"NO\", \"YES\"], \"passenger_rear_seat_left\": [\"NO\", \"YES\"], \"passenger_rear_left_safety_belt\": [\"NO\", \"YES\"], \"passenger_rear_seat_right\": [\"NO\", \"YES\"], \"passenger_rear_right_safety_belt\": [\"NO\", \"YES\"], \"phone_codriver_seat\": [\"NO\", \"YES\"], \"colabottle_codriver_seat\": [\"NO\", \"YES\"], \"colacan_codriver_seat\": [\"NO\", \"YES\"], \"suitcase\": [\"NO\", \"YES\"], \"suitcase_location\": [\"CO_DRIVER_SEAT\", \"REAR_SEAT\"], \"suitcase_pose\": [\"FLAT\", \"UPWARDS\"], \"baby_seat\": [\"NO\", \"YES\"], \"baby_seat_orientation\": [\"FRONT_FACING\", \"REAR_FACING\"], \"baby\": [\"NO\", \"UNKNOWN\", \"YES\"]}",
+ "_inference": {
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "main",
+  "seed": 0,
+  "settings": {
+   "temperature": 0.0,
+   "top_p": 0.0,
+   "max_tokens": 512
+  }
+ },
+ "cam": {
+  "failure_rate": 0.4,
+  "failures": 12,
+  "executed": 30,
+  "testable_scenes": 30,
+  "feature_failure_rate": 0.07462686567164178,
+  "failing_features": 20,
+  "testable_features": 268,
+  "feature_diversity": 0.22762086398450032,
+  "per_feature": {
+   "baby": [
+    0,
+    9
+   ],
+   "baby_seat": [
+    2,
+    21
+   ],
+   "colacan_codriver_seat": [
+    0,
+    26
+   ],
+   "driver_phone": [
+    3,
+    16
+   ],
+   "driver_safety_belt": [
+    2,
+    25
+   ],
+   "passenger_codriver": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_left": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_right": [
+    0,
+    30
+   ],
+   "suitcase": [
+    0,
+    15
+   ],
+   "colabottle_codriver_seat": [
+    0,
+    26
+   ],
+   "phone_codriver_seat": [
+    0,
+    25
+   ],
+   "suitcase_location": [
+    7,
+    8
+   ],
+   "suitcase_pose": [
+    5,
+    5
+   ],
+   "baby_seat_orientation": [
+    1,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "stem": "sample_00000",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00001",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt",
+     "suitcase_location"
+    ],
+    "testable": 8,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00002",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00003",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00004",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00005",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00006",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 13,
+    "real_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00007",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00008",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00009",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00010",
+    "failure": true,
+    "failing": [
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00011",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00012",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00013",
+    "failure": true,
+    "failing": [
+     "baby_seat"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00014",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00015",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00016",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00017",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_safety_belt"
+    ],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00018",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00019",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00020",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00021",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00022",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00023",
+    "failure": false,
+    "failing": [],
+    "testable": 5,
+    "features": 11,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00024",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00025",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 12,
+    "real_wrong": [
+     "baby"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00026",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00027",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 11,
+    "real_wrong": [],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00028",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 11,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00029",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   }
+  ]
+ },
+ "cam_shadows": {
+  "failure_rate": 0.43333333333333335,
+  "failures": 13,
+  "executed": 30,
+  "testable_scenes": 30,
+  "feature_failure_rate": 0.09328358208955224,
+  "failing_features": 25,
+  "testable_features": 268,
+  "feature_diversity": 0.2752631983401214,
+  "per_feature": {
+   "baby": [
+    0,
+    9
+   ],
+   "baby_seat": [
+    4,
+    21
+   ],
+   "colacan_codriver_seat": [
+    0,
+    26
+   ],
+   "driver_phone": [
+    4,
+    16
+   ],
+   "driver_safety_belt": [
+    3,
+    25
+   ],
+   "passenger_codriver": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_left": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_right": [
+    0,
+    30
+   ],
+   "suitcase": [
+    0,
+    15
+   ],
+   "colabottle_codriver_seat": [
+    0,
+    26
+   ],
+   "phone_codriver_seat": [
+    0,
+    25
+   ],
+   "suitcase_location": [
+    7,
+    8
+   ],
+   "suitcase_pose": [
+    5,
+    5
+   ],
+   "baby_seat_orientation": [
+    2,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "stem": "sample_00000",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00001",
+    "failure": true,
+    "failing": [
+     "suitcase_location"
+    ],
+    "testable": 8,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00002",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00003",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00004",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00005",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00006",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 13,
+    "real_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00007",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00008",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00009",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00010",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00011",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00012",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00013",
+    "failure": true,
+    "failing": [
+     "baby_seat"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00014",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00015",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00016",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00017",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_safety_belt"
+    ],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00018",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00019",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00020",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00021",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00022",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00023",
+    "failure": false,
+    "failing": [],
+    "testable": 5,
+    "features": 11,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00024",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00025",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 12,
+    "real_wrong": [
+     "baby"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00026",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 7,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00027",
+    "failure": false,
+    "failing": [],
+    "testable": 11,
+    "features": 11,
+    "real_wrong": [],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00028",
+    "failure": true,
+    "failing": [
+     "baby_seat_orientation",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 11,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00029",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   }
+  ]
+ },
+ "cam_temp": {
+  "failure_rate": 0.4,
+  "failures": 12,
+  "executed": 30,
+  "testable_scenes": 30,
+  "feature_failure_rate": 0.0708955223880597,
+  "failing_features": 19,
+  "testable_features": 268,
+  "feature_diversity": 0.2580626444262808,
+  "per_feature": {
+   "baby": [
+    0,
+    9
+   ],
+   "baby_seat": [
+    3,
+    21
+   ],
+   "colacan_codriver_seat": [
+    0,
+    26
+   ],
+   "driver_phone": [
+    1,
+    16
+   ],
+   "driver_safety_belt": [
+    3,
+    25
+   ],
+   "passenger_codriver": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_left": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_right": [
+    0,
+    30
+   ],
+   "suitcase": [
+    0,
+    15
+   ],
+   "colabottle_codriver_seat": [
+    0,
+    26
+   ],
+   "phone_codriver_seat": [
+    0,
+    25
+   ],
+   "suitcase_location": [
+    6,
+    8
+   ],
+   "suitcase_pose": [
+    5,
+    5
+   ],
+   "baby_seat_orientation": [
+    1,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "stem": "sample_00000",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00001",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00002",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00003",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00004",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00005",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00006",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 13,
+    "real_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00007",
+    "failure": true,
+    "failing": [
+     "baby_seat"
+    ],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00008",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00009",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00010",
+    "failure": true,
+    "failing": [
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00011",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00012",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00013",
+    "failure": true,
+    "failing": [
+     "baby_seat"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00014",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00015",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00016",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00017",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_safety_belt"
+    ],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00018",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00019",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00020",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00021",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00022",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00023",
+    "failure": false,
+    "failing": [],
+    "testable": 5,
+    "features": 11,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00024",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00025",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 12,
+    "real_wrong": [
+     "baby"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00026",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 7,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00027",
+    "failure": false,
+    "failing": [],
+    "testable": 11,
+    "features": 11,
+    "real_wrong": [],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00028",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 11,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00029",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase"
+    ],
+    "identical_inputs": false
+   }
+  ]
+ },
+ "cam_lowlight": {
+  "failure_rate": 0.7333333333333333,
+  "failures": 22,
+  "executed": 30,
+  "testable_scenes": 30,
+  "feature_failure_rate": 0.16791044776119404,
+  "failing_features": 45,
+  "testable_features": 268,
+  "feature_diversity": 0.26031147784394537,
+  "per_feature": {
+   "baby": [
+    0,
+    9
+   ],
+   "baby_seat": [
+    9,
+    21
+   ],
+   "colacan_codriver_seat": [
+    0,
+    26
+   ],
+   "driver_phone": [
+    10,
+    16
+   ],
+   "driver_safety_belt": [
+    12,
+    25
+   ],
+   "passenger_codriver": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_left": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_right": [
+    0,
+    30
+   ],
+   "suitcase": [
+    0,
+    15
+   ],
+   "colabottle_codriver_seat": [
+    0,
+    26
+   ],
+   "phone_codriver_seat": [
+    0,
+    25
+   ],
+   "suitcase_location": [
+    8,
+    8
+   ],
+   "suitcase_pose": [
+    5,
+    5
+   ],
+   "baby_seat_orientation": [
+    1,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "stem": "sample_00000",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00001",
+    "failure": true,
+    "failing": [
+     "suitcase_location"
+    ],
+    "testable": 8,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00002",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00003",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00004",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00005",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00006",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 13,
+    "real_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00007",
+    "failure": true,
+    "failing": [
+     "baby_seat"
+    ],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00008",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00009",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00010",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00011",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00012",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00013",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00014",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00015",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00016",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00017",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_safety_belt"
+    ],
+    "generated_wrong": [
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00018",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00019",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00020",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00021",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00022",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00023",
+    "failure": false,
+    "failing": [],
+    "testable": 5,
+    "features": 11,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00024",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00025",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "testable": 11,
+    "features": 12,
+    "real_wrong": [
+     "baby"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00026",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00027",
+    "failure": false,
+    "failing": [],
+    "testable": 11,
+    "features": 11,
+    "real_wrong": [],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00028",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 11,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00029",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt",
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   }
+  ]
+ },
+ "cam_backlight": {
+  "failure_rate": 0.6666666666666666,
+  "failures": 20,
+  "executed": 30,
+  "testable_scenes": 30,
+  "feature_failure_rate": 0.13059701492537312,
+  "failing_features": 35,
+  "testable_features": 268,
+  "feature_diversity": 0.2823238165343428,
+  "per_feature": {
+   "baby": [
+    0,
+    9
+   ],
+   "baby_seat": [
+    8,
+    21
+   ],
+   "colacan_codriver_seat": [
+    0,
+    26
+   ],
+   "driver_phone": [
+    10,
+    16
+   ],
+   "driver_safety_belt": [
+    5,
+    25
+   ],
+   "passenger_codriver": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_left": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_right": [
+    0,
+    30
+   ],
+   "suitcase": [
+    0,
+    15
+   ],
+   "colabottle_codriver_seat": [
+    0,
+    26
+   ],
+   "phone_codriver_seat": [
+    0,
+    25
+   ],
+   "suitcase_location": [
+    6,
+    8
+   ],
+   "suitcase_pose": [
+    4,
+    5
+   ],
+   "baby_seat_orientation": [
+    2,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "stem": "sample_00000",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00001",
+    "failure": true,
+    "failing": [
+     "suitcase_location"
+    ],
+    "testable": 8,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00002",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00003",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00004",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00005",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00006",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 13,
+    "real_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00007",
+    "failure": true,
+    "failing": [
+     "baby_seat"
+    ],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00008",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00009",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00010",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00011",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00012",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00013",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00014",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00015",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00016",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00017",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_safety_belt"
+    ],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00018",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00019",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00020",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00021",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00022",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00023",
+    "failure": false,
+    "failing": [],
+    "testable": 5,
+    "features": 11,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00024",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00025",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 12,
+    "real_wrong": [
+     "baby"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00026",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 7,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00027",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 11,
+    "features": 11,
+    "real_wrong": [],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00028",
+    "failure": true,
+    "failing": [
+     "baby_seat_orientation",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 11,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00029",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   }
+  ]
+ },
+ "cam_mix": {
+  "failure_rate": 0.5,
+  "failures": 15,
+  "executed": 30,
+  "testable_scenes": 30,
+  "feature_failure_rate": 0.10820895522388059,
+  "failing_features": 29,
+  "testable_features": 268,
+  "feature_diversity": 0.25540253397396256,
+  "per_feature": {
+   "baby": [
+    0,
+    9
+   ],
+   "baby_seat": [
+    5,
+    21
+   ],
+   "colacan_codriver_seat": [
+    0,
+    26
+   ],
+   "driver_phone": [
+    4,
+    16
+   ],
+   "driver_safety_belt": [
+    7,
+    25
+   ],
+   "passenger_codriver": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_left": [
+    0,
+    30
+   ],
+   "passenger_rear_seat_right": [
+    0,
+    30
+   ],
+   "suitcase": [
+    0,
+    15
+   ],
+   "colabottle_codriver_seat": [
+    0,
+    26
+   ],
+   "phone_codriver_seat": [
+    0,
+    25
+   ],
+   "suitcase_location": [
+    6,
+    8
+   ],
+   "suitcase_pose": [
+    5,
+    5
+   ],
+   "baby_seat_orientation": [
+    2,
+    2
+   ]
+  },
+  "rows": [
+   {
+    "stem": "sample_00000",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00001",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00002",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00003",
+    "failure": false,
+    "failing": [],
+    "testable": 7,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00004",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00005",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00006",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 13,
+    "real_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00007",
+    "failure": true,
+    "failing": [
+     "baby_seat"
+    ],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00008",
+    "failure": true,
+    "failing": [
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00009",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "testable": 9,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00010",
+    "failure": true,
+    "failing": [
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase_location"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00011",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "phone_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00012",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00013",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00014",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone"
+    ],
+    "generated_wrong": [
+     "baby",
+     "driver_phone"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00015",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00016",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00017",
+    "failure": false,
+    "failing": [],
+    "testable": 10,
+    "features": 11,
+    "real_wrong": [
+     "driver_safety_belt"
+    ],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00018",
+    "failure": true,
+    "failing": [
+     "driver_phone"
+    ],
+    "testable": 9,
+    "features": 13,
+    "real_wrong": [
+     "colacan_codriver_seat",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "colacan_codriver_seat",
+     "driver_phone",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00019",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00020",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 10,
+    "features": 12,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_safety_belt"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00021",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00022",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "driver_safety_belt",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 10,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat_orientation",
+     "driver_phone",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "driver_phone",
+     "driver_safety_belt",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00023",
+    "failure": false,
+    "failing": [],
+    "testable": 5,
+    "features": 11,
+    "real_wrong": [
+     "baby",
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00024",
+    "failure": false,
+    "failing": [],
+    "testable": 8,
+    "features": 11,
+    "real_wrong": [
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00025",
+    "failure": true,
+    "failing": [
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "testable": 11,
+    "features": 12,
+    "real_wrong": [
+     "baby"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00026",
+    "failure": true,
+    "failing": [
+     "driver_safety_belt"
+    ],
+    "testable": 7,
+    "features": 11,
+    "real_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "phone_codriver_seat"
+    ],
+    "generated_wrong": [
+     "colabottle_codriver_seat",
+     "colacan_codriver_seat",
+     "driver_phone",
+     "driver_safety_belt",
+     "phone_codriver_seat"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00027",
+    "failure": false,
+    "failing": [],
+    "testable": 11,
+    "features": 11,
+    "real_wrong": [],
+    "generated_wrong": [],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00028",
+    "failure": true,
+    "failing": [
+     "baby_seat_orientation",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "testable": 11,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "suitcase"
+    ],
+    "generated_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_location",
+     "suitcase_pose"
+    ],
+    "identical_inputs": false
+   },
+   {
+    "stem": "sample_00029",
+    "failure": false,
+    "failing": [],
+    "testable": 9,
+    "features": 14,
+    "real_wrong": [
+     "baby",
+     "baby_seat",
+     "baby_seat_orientation",
+     "suitcase",
+     "suitcase_pose"
+    ],
+    "generated_wrong": [
+     "baby"
+    ],
+    "identical_inputs": false
+   }
+  ]
+ }
+}

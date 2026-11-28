@@ -1,0 +1,90 @@
+09:46:29 === run1 start; starter kit c80cdbd; variants ['cam', 'cam_shadows', 'cam_temp', 'cam_lowlight', 'cam_backlight', 'cam_mix']
+09:46:35 versions: python 3.11.18 | numpy 2.4.6 | Pillow 13.0.0 | scipy 1.17.1 | scikit-image 0.26.0 | torch 2.6.0+cu124 | transformers 4.57.6 | GPU NVIDIA RTX 4000 Ada Generation
+09:46:35 === stage 1: render variants
+09:47:21 rendered cam: 1.136 s/scene
+09:47:56 rendered cam_shadows: 1.169 s/scene
+09:48:29 rendered cam_temp: 1.097 s/scene
+09:49:05 rendered cam_lowlight: 1.208 s/scene
+09:49:36 rendered cam_backlight: 1.044 s/scene
+09:50:08 rendered cam_mix: 1.067 s/scene
+09:50:08 === stage 2: failure rate with Qwen2.5-VL-3B (starter kit evaluate_failure_rate)
+09:51:56 Qwen loaded in 107.1 s
+09:53:31   10 new model answers, mean 20.25 s/image
+09:55:07   20 new model answers, mean 14.90 s/image
+09:56:43   30 new model answers, mean 13.13 s/image
+09:58:19   40 new model answers, mean 12.23 s/image
+09:59:53   50 new model answers, mean 11.66 s/image
+10:01:31   60 new model answers, mean 11.35 s/image
+10:01:31 failure sim: scenes 15/30, features 21/268
+10:03:35   70 new model answers, mean 11.49 s/image
+10:05:41   80 new model answers, mean 11.62 s/image
+10:07:13   90 new model answers, mean 11.35 s/image
+10:07:13 failure cam: scenes 12/30, features 20/268
+10:08:45   100 new model answers, mean 11.13 s/image
+10:10:14   110 new model answers, mean 10.92 s/image
+10:11:44   120 new model answers, mean 10.76 s/image
+10:11:44 failure cam_shadows: scenes 13/30, features 25/268
+10:13:12   130 new model answers, mean 10.60 s/image
+10:14:42   140 new model answers, mean 10.49 s/image
+10:16:12   150 new model answers, mean 10.38 s/image
+10:16:12 failure cam_temp: scenes 12/30, features 19/268
+10:18:21   160 new model answers, mean 10.53 s/image
+10:20:31   170 new model answers, mean 10.68 s/image
+10:22:36   180 new model answers, mean 10.78 s/image
+10:22:36 failure cam_lowlight: scenes 22/30, features 45/268
+10:24:00   190 new model answers, mean 10.65 s/image
+10:25:24   200 new model answers, mean 10.53 s/image
+10:26:49   210 new model answers, mean 10.44 s/image
+10:26:49 failure cam_backlight: scenes 20/30, features 35/268
+10:28:15 failure cam_mix: scenes 15/30, features 29/268
+10:28:16 === stage 3: realism (starter kit evaluate_public_realism)
+10:34:01 === stage 4: CLIP visual diversity of the failing scenes
+10:34:30 === stage 5: SAM structure
+10:40:35 ISU run 1 summary (30 public paired scenes, SUT = Qwen2.5-VL-3B, starter kit c80cdbd)
+
+All numbers below come from the starter kit's own functions (evaluate_failure_rate,
+feature_diversity, clip_visual_diversity, evaluate_public_realism, evaluate_sam).
+A feature is testable when Qwen answers it correctly on the REAL photo; it fails when the
+answer on the generated image is then wrong. scene_fail = failing scenes / scenes with at
+least one testable feature. realism(rel) is relative to the rows of THIS table only.
+
+Qwen on the real photos: 268 of 379 label features answered correctly (testable); 111 answered wrongly (not testable).
+SUT time per image on this GPU: 10.39 s
+
+variant        scene_fail  scenes   feat_fail  features   feat_div  clip_div  realism(rel)       fid      ssim  render_s
+sim                 0.500   15/30       0.078    21/268     0.259     0.073         0.489    135.15     0.461         -
+cam                 0.400   12/30       0.075    20/268     0.228     0.060         0.858    127.60     0.521     1.136
+cam_shadows         0.433   13/30       0.093    25/268     0.275     0.072         0.823    130.72     0.520     1.169
+cam_temp            0.400   12/30       0.071    19/268     0.258     0.065         0.805    139.16     0.518     1.097
+cam_lowlight        0.733   22/30       0.168    45/268     0.260     0.070         0.277    209.93     0.445     1.208
+cam_backlight       0.667   20/30       0.131    35/268     0.282     0.085         0.617    181.80     0.539     1.044
+cam_mix             0.500   15/30       0.108    29/268     0.255     0.121         0.784    145.07     0.515     1.067
+
+per feature, failing/testable:
+feature                                     sim          cam  cam_shadows     cam_temp cam_lowlight cam_backligh      cam_mix
+baby                                    0/9          0/9          0/9          0/9          0/9          0/9          0/9    
+baby_seat                               0/21         2/21         4/21         3/21         9/21         8/21         5/21   
+baby_seat_orientation                   0/2          1/2          2/2          1/2          1/2          2/2          2/2    
+colabottle_codriver_seat                0/26         0/26         0/26         0/26         0/26         0/26         0/26   
+colacan_codriver_seat                   0/26         0/26         0/26         0/26         0/26         0/26         0/26   
+driver_phone                            7/16         3/16         4/16         1/16        10/16        10/16         4/16   
+driver_safety_belt                      2/25         2/25         3/25         3/25        12/25         5/25         7/25   
+passenger_codriver                      0/30         0/30         0/30         0/30         0/30         0/30         0/30   
+passenger_rear_seat_left                0/30         0/30         0/30         0/30         0/30         0/30         0/30   
+passenger_rear_seat_right               0/30         0/30         0/30         0/30         0/30         0/30         0/30   
+phone_codriver_seat                     0/25         0/25         0/25         0/25         0/25         0/25         0/25   
+suitcase                                0/15         0/15         0/15         0/15         0/15         0/15         0/15   
+suitcase_location                       7/8          7/8          7/8          6/8          8/8          6/8          6/8    
+suitcase_pose                           5/5          5/5          5/5          5/5          5/5          4/5          5/5    
+
+realism metrics (generated vs real), one line per variant:
+sim            {"correlation_coefficient": 0.68, "exact_match": 0.0, "fid": 135.1501, "fractal_dimension_similarity": 0.9904, "glcm_texture_distance": 14.5958, "histogram_intersection": 0.6819, "inception_score_mean": 1.4247, "kid_mean": 0.1343, "kl_divergence": 0.9768, "lbp_histogram_similarity": 0.8553, "mse": 3162.5076, "normalized_mutual_information": 0.1226, "psnr": 13.1954, "ssim": 0.4611, "vgg_perceptual_distance": 0.7816, "wasserstein_distance": 22.1038}
+cam            {"correlation_coefficient": 0.7669, "exact_match": 0.0, "fid": 127.5951, "fractal_dimension_similarity": 0.9938, "glcm_texture_distance": 4.8073, "histogram_intersection": 0.8259, "inception_score_mean": 1.3502, "kid_mean": 0.1155, "kl_divergence": 0.2879, "lbp_histogram_similarity": 0.9039, "mse": 2279.1057, "normalized_mutual_information": 0.1301, "psnr": 14.5941, "ssim": 0.521, "vgg_perceptual_distance": 0.6056, "wasserstein_distance": 11.0088}
+cam_shadows    {"correlation_coefficient": 0.7594, "exact_match": 0.0, "fid": 130.7177, "fractal_dimension_similarity": 0.9901, "glcm_texture_distance": 6.7335, "histogram_intersection": 0.8157, "inception_score_mean": 1.3664, "kid_mean": 0.1177, "kl_divergence": 0.3634, "lbp_histogram_similarity": 0.9091, "mse": 2373.0057, "normalized_mutual_information": 0.1236, "psnr": 14.4355, "ssim": 0.5195, "vgg_perceptual_distance": 0.5716, "wasserstein_distance": 11.8051}
+cam_temp       {"correlation_coefficient": 0.7663, "exact_match": 0.0, "fid": 139.1628, "fractal_dimension_similarity": 0.9933, "glcm_texture_distance": 5.3243, "histogram_intersection": 0.8332, "inception_score_mean": 1.2271, "kid_mean": 0.1307, "kl_divergence": 0.2879, "lbp_histogram_similarity": 0.9089, "mse": 2516.3365, "normalized_mutual_information": 0.1304, "psnr": 14.1565, "ssim": 0.5182, "vgg_perceptual_distance": 0.6054, "wasserstein_distance": 10.4418}
+cam_lowlight   {"correlation_coefficient": 0.7666, "exact_match": 0.0, "fid": 209.9254, "fractal_dimension_similarity": 0.9919, "glcm_texture_distance": 23.366, "histogram_intersection": 0.5025, "inception_score_mean": 1.4723, "kid_mean": 0.2588, "kl_divergence": 1.0642, "lbp_histogram_similarity": 0.8646, "mse": 6103.8975, "normalized_mutual_information": 0.1142, "psnr": 10.3274, "ssim": 0.4449, "vgg_perceptual_distance": 0.4892, "wasserstein_distance": 57.9601}
+cam_backlight  {"correlation_coefficient": 0.7832, "exact_match": 0.0, "fid": 181.8014, "fractal_dimension_similarity": 0.9629, "glcm_texture_distance": 14.1869, "histogram_intersection": 0.6047, "inception_score_mean": 1.3729, "kid_mean": 0.2113, "kl_divergence": 0.8534, "lbp_histogram_similarity": 0.9127, "mse": 3034.8546, "normalized_mutual_information": 0.138, "psnr": 13.3417, "ssim": 0.539, "vgg_perceptual_distance": 0.5292, "wasserstein_distance": 26.6153}
+cam_mix        {"correlation_coefficient": 0.7626, "exact_match": 0.0, "fid": 145.07, "fractal_dimension_similarity": 0.9883, "glcm_texture_distance": 8.4434, "histogram_intersection": 0.7671, "inception_score_mean": 1.4604, "kid_mean": 0.1214, "kl_divergence": 0.453, "lbp_histogram_similarity": 0.9057, "mse": 2816.9626, "normalized_mutual_information": 0.125, "psnr": 13.8247, "ssim": 0.5146, "vgg_perceptual_distance": 0.5707, "wasserstein_distance": 17.2171}
+
+SAM structure (simulated vs generated): {"cam": {"partition": {"adjusted_rand": 0.5792357282556563, "normalized_mutual_info": 0.7880775291753466, "matched_iou": 0.7089580684807407, "symmetric_region_covering": 0.7153176265063538, "boundary_f1": 0.7938952902853357}, "semantic_segmentation_score": 0.2910419315192593}, "cam_mix": {"partition": {"adjusted_rand": 0.48963057968046797, "normalized_mutual_info": 0.7364888593137557, "matched_iou": 0.6613981096317201, "symmetric_region_covering": 0.649615972613533, "boundary_f1": 0.7470586929447816}, "semantic_segmentation_score": 0.3386018903682801}}
+10:40:36 === done
