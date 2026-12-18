@@ -4,6 +4,7 @@ Label-preserving test generation for an in-cabin vision-language model, with the
 Entry of Team 28 (Danial Safaei, WMG, University of Warwick) in Track A of the ISU-Challenge at ICSE 2027.
 
 Version v1.0.0 (28 Nov 2026). Archived on Zenodo: https://doi.org/10.5281/zenodo.24631357
+`transfer/revision_tests.py` and its output were added on 18 Dec 2026, after v1.0.0, for the revision of the report.
 
 CamLadder translates a simulated cabin image into a camera-like image with a region-aware camera model that is
 fitted once on the 30 public image pairs. It then tries a short ladder of appearance variations, asks the system
@@ -81,6 +82,14 @@ The three outputs are stored, in this order, in `transfer/transfer_tests_output_
 SciPy 1.18.1 and NumPy 2.5.3 all three are reproduced exactly. With SciPy 1.17.1, three p-values in each of the
 first two outputs differ in the second decimal. All of them belong to the comparison with the matched random
 baseline (for example 0.945 instead of 0.931). Nothing else changes.
+
+**Numbers added in the revision of the report (CPU only, a few seconds).** With `transfer/labels` in place (step 1):
+`python transfer/revision_tests.py --bundle transfer --results transfer/answers --runs results/public_runs`.
+It reproduces the column "Fixed" of Table III and its tests (RQ4), the scenes each selection changed
+(Section III) and the cross-check of the five questioned scenes (Threats to Validity). From the logged results of
+runs 2 and 3 it also reproduces the new row of Table II, the worked example of Section II-E, the 10,000 random
+scene orders of RQ2 and the in-sample check of the failure estimate (Section II-D). The output is stored in
+`transfer/revision_tests_output_18Dec.txt` (Python 3.13.18, SciPy 1.18.1, NumPy 2.5.3).
 
 **Table II and the other numbers on the public scenes (GPU).** The run scripts in `experiments/` were called like
 this: `python experiments/run5/run5.py --kit <starter kit> --data <public data> --sub <translator folder>

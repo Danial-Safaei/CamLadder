@@ -1,0 +1,45 @@
+ISU report #25, numbers added in the revision (18 Dec 2026)
+all-label diversity of the 30 public labels: 0.3004
+
+1. TRANSFER STUDY (L40 answers, starter-kit rule)
+fixed policy (chosen after seeing the per-step results): seat step with -1.6 EV shade on 19 scenes with a baby seat, 2.5 px blur on the other 11
+model          plain  D(0.8)  B(0)  Fixed
+qwen25vl3b         8      17    21     16
+qwen25vl7b         8      12    13     16
+qwen3vl4b          7       5     6     10
+qwen3vl8b          3       4     4      6
+internvl3_2b      11      12    13     18
+internvl3_8b      17      18    17     22
+internvl3_14b     13      15    15     19
+llava_ov_7b        9      12    15     20
+pixtral12b         9      11    14     15
+moondream2         6       7     7      5
+scenes the selection D changed: 16 of 30
+scenes the selection B changed: 23 of 30
+SUT exact McNemar B vs fixed: 6 vs 1 discordant scenes, p = 0.1250
+SUT exact McNemar D vs fixed: 5 vs 4 discordant scenes, p = 1.0000
+SUT exact McNemar fixed vs plain: 9 vs 1 discordant scenes, p = 0.0215
+SUT fixed: failing scenes 16, failing-label diversity 0.2259
+SUT D    : failing scenes 17, failing-label diversity 0.2990
+SUT B    : failing scenes 21, failing-label diversity 0.2694
+SUT plain: failing scenes  8, failing-label diversity 0.2316
+nine other VLMs, fixed vs plain: mean failing scenes 14.56 vs 9.22, Wilcoxon over scenes p = 0.0002
+nine other VLMs, fixed vs B: mean failing scenes 14.56 vs 11.56, Wilcoxon over scenes p = 0.0180
+nine other VLMs, fixed vs D: mean failing scenes 14.56 vs 10.67, Wilcoxon over scenes p = 0.0028
+questioned scenes (Threats to Validity): other models with the labelled answer, plain -> selected (D)
+  sample_00000 driver_safety_belt label YES      : 8 -> 8 of 9; SUT on D: NO
+  sample_00008 baby_seat          label YES      : 9 -> 8 of 9; SUT on D: NO
+  sample_00008 suitcase_location  label REAR_SEAT: 1 -> 0 of 9; SUT on D: UNKNOWN
+  sample_00008 suitcase_pose      label FLAT     : 1 -> 1 of 9; SUT on D: UNKNOWN
+  sample_00011 driver_phone       label YES      : 6 -> 6 of 9; SUT on D: NO
+  sample_00017 driver_phone       label YES      : 6 -> 6 of 9; SUT on D: NO
+  sample_00019 driver_phone       label YES      : 7 -> 6 of 9; SUT on D: NO
+
+2. PUBLIC RUNS (RTX 4000 Ada, logged results)
+theta 0.8: default order searches 23 scenes -> failing 23/30, failing features 36, diversity 0.2964
+theta 1.0: default order searches 16 scenes -> failing 19/30, failing features 29, diversity 0.3101
+worked example, theta 0.8: sample_00006 is scene 7 in the order; a = 0.265, D = 0.335, 0.8 D = 0.268 -> not searched
+theta 0.8, 10000 random orders: failing scenes 5th-95th percentile 22 to 25 (median 24); diversity above all labels (0.3004) in 9.3% of orders
+theta 1.0, 10000 random orders: failing scenes 5th-95th percentile 16 to 21 (median 18); diversity above all labels (0.3004) in 95.9% of orders
+failure estimate, run 3 (theta 0, every scene searched; in-sample): picks with P >= 0.85: 21, failed 21; picks below: 9, failed 4; sum of P 25.1 vs 25 failing; Brier 0.084
+theta 0 kept the plain image on 7 scenes: 01, 02, 10, 23, 24, 25, 26
